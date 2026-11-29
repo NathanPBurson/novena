@@ -12,6 +12,10 @@ for(const [d,day,b,ch,m] of cases){const r=L.compute(d,site,books);t(r.day===day
  const tot=books.reduce((a,b)=>a+b.chapters,0),last=L.addDays("2026-10-21",tot-46+0);
  const w=c(L.addDays("2026-10-21",tot-45));t(tot===1334&&c(L.addDays("2026-10-21",tot-46)).reading.book==="rev"&&c(L.addDays("2026-10-21",tot-46)).reading.chapter===22&&w.reading.book==="gen"&&w.reading.chapter===1,"Scripture loops: Revelation 22 is followed by Genesis 1 (1334 chapters)");
  t(L.todayNY(new Date("2026-11-04T10:59:00Z"))==="2026-11-03"&&c(L.todayNY(new Date("2026-11-04T10:59:00Z"))).day===54&&c(L.todayNY(new Date("2026-11-04T11:00:00Z"))).day===1,"Day 1 begins at 6 AM ET on Nov 4 (11:00Z EST): 5:59 AM is still Day 54");}
+// 1b. Mary, Undoer of Knots (Nathan, Nov 29 2026 3:11 AM): continual 9-day loop, Day 1 = 2026-11-29, nothing before
+{const K=require("./data/undoer_knots.json");let okk=true;for(let i=0;i<400;i++){if(L.knotsDay(L.addDays("2026-11-29",i))!==i%9+1)okk=false}
+ t(okk&&L.knotsDay("2026-11-28")===null&&L.knotsDay("2026-11-29")===1&&L.knotsDay("2026-12-07")===9&&L.knotsDay("2026-12-08")===1&&L.compute("2026-12-08",site,books).knotsDay===1,"Undoer of Knots: Nov 29 = Day 1, Dec 7 = Day 9, Dec 8 = Day 1 again, none on Nov 28; 400-day loop");
+ t(K.days.length===9&&K.days.every(x=>x.length>=2)&&JSON.stringify(K.days[5])!==JSON.stringify(K.days[6])&&/broken relationships/.test(K.intention)&&/\bwe\b|\bus\b/.test(K.intention)&&/https?:\/\//.test(K._comment),"Undoer of Knots data: 9 distinct days, plural intention, source noted");}
 // 2. generator: re-run twice from a fixed date, output must be identical (idempotent)
 const from=process.env.FROM||"2026-11-04",run=()=>cp.execFileSync("node",["build_pages.js","--from",from,"--days","1"],{cwd:__dirname}); // prebuilt window: today and tomorrow only (art exists for these); later days are computed in the browser
 run();const snap=()=>{const o={};for(let i=0;i<=1;i++){const d=L.addDays(from,i);o[d]=fs.readFileSync(path.join(__dirname,"day",d,"index.html"),"utf8")}return o};
@@ -66,6 +70,7 @@ const NT=require("./data/novena_traditional.json");
 for(const d of fs.readdirSync(path.join(__dirname,"day")).filter(x=>/^\d{4}-\d\d-\d\d$/.test(x))){
   const h=fs.readFileSync(path.join(__dirname,"day",d,"index.html"),"utf8"),T=L.compute(d,site,books),i=k=>h.indexOf(k);
   t(i('id="pray"')>0&&i('id="surrender"')>i('id="pray"')&&i('id="scripture"')>i('id="surrender"')&&i('class="lu-verses"')>i('id="scripture"'),`${d} order: Rosary prayers -> Surrender -> Scripture`);
+  {const kn=L.knotsDay(d),k=i('id="undoer-knots"');t(kn?(k>i('id="surrender"')&&k<i('id="scripture"')&&h.includes("Mary, Undoer of Knots Novena &middot; Day "+kn+" of 9")):k<0,`${d} Undoer of Knots: ${kn?"Day "+kn+" of 9 after Surrender, before Scripture":"none before 2026-11-29"}`);}
   if(T.status!=="active")continue;const pet=T.phase==="petition",ph=T.phase;
   const off=esc((pet?NT.petitionOffering:NT.thanksOffering).split("{bouquet}")[0]),other=esc((pet?NT.thanksOffering:NT.petitionOffering).split("{bouquet}")[0]);
   const o=i('class="novena-offering" data-phase="'+ph+'"'),cr=i("The Apostles\u2019 Creed"),d1=i('data-step="decade"');

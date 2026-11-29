@@ -22,6 +22,12 @@ const purityBox=()=>`<div class="lu-prayer" id="purity-prayer"><h4>Prayer for Pu
 const CMP=require("./js/compline.js"),CD=J("data/compline.json");
 const complineBox=d=>`<div class="lu-prayer" id="night-prayer"><h4>Night Prayer (Compline)</h4><details class="cmp" open><summary>Full text &middot; public-domain Douay/CPDV</summary>${CMP.html(CD,"cmp-box")}</details><p><a class="lu-btn blue" data-compline="${d}" href="https://universalis.com/USA/${d.replace(/-/g,"")}/compline.htm" rel="noopener">Official modern text for this day on Universalis &rarr;</a></p><p class="lu-muted">The modern Liturgy of the Hours text is provided by <a href="https://universalis.com/" rel="noopener">Universalis</a>; this site only links to it.</p></div>`;
 const pr=(t,x)=>`<div class="lu-prayer"><h4>${esc(t)}</h4><p>${esc(x)}</p></div>`;
+const KN=fs.existsSync(path.join(R,"data/undoer_knots.json"))?J("data/undoer_knots.json"):null;
+const prs=(t,xs)=>`<div class="lu-prayer"><h4>${esc(t)}</h4>${xs.map(x=>"<p>"+esc(x)+"</p>").join("")}</div>`;
+const knotsBox=T=>{const n=T.knotsDay;if(!KN||!n)return "";return `<section class="lu-panel" id="undoer-knots"><div class="lu-tabhead">${esc(KN.title)} &middot; Day ${n} of 9</div>`+
+  `<p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(KN.intention)}</i></p><p class="lu-muted">${esc(KN.intentionNote)}</p>`+
+  pr("Begin: Sign of the Cross",KN.sign)+pr("Act of Contrition",KN.contrition)+`<p class="lu-muted">${esc(KN.rosaryNote)}</p>`+
+  prs("Meditation for Day "+n,KN.days[n-1])+prs(KN.closingTitle,KN.closing)+pr("End: Sign of the Cross",KN.sign)+`</section>`};
 function credit(t){const m=ART[t],c=CR[t]||{};return `<li><b>${esc(c.title||m.title)}</b> &mdash; ${esc(c.artist||m.artist)}${c.date?" ("+esc(c.date)+")":""} &middot; ${esc(m.license)} &middot; <a href="${esc(m.source)}" rel="noopener">source</a></li>`}
 function imgv(f){const p=path.join(R,f);return f+(fs.existsSync(p)?"?v="+require("crypto").createHash("sha1").update(fs.readFileSync(p)).digest("hex").slice(0,10):"")}
 const BY=fs.existsSync(path.join(R,"data/biay.json"))?J("data/biay.json"):{chapters:{}};
@@ -113,6 +119,7 @@ ${active?`<p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(i
   h+=`<p><a class="lu-btn gold" href="../../novena/#pray">Novena section &raquo;</a></p></section>`;
   if(active)h+=`<section class="lu-panel" id="surrender"><div class="lu-tabhead">Surrender Novena (Don Dolindo Ruotolo) &middot; Day ${T.surrenderDay} of 9</div>`+pr("Day "+T.surrenderDay,C.surrender[T.surrenderDay-1])+pr("Ten times",C.surrenderRefrain)+pr("To Our Lady",C.surrenderMarian)+`</section>`;
   else h+=`<section class="lu-panel" id="surrender"><div class="lu-tabhead">Surrender Novena</div><p>${T.status==="done"?"The 54 day novena is finished. Deo gratias! You may begin the Surrender Novena again at any time:":""}</p>`+pr("Day 1",C.surrender[0])+pr("Ten times",C.surrenderRefrain)+`</section>`;
+  h+=knotsBox(T);
   // ---- 2. SCRIPTURE SECOND ----
   h+=`<section class="lu-panel" id="scripture"><div class="lu-tabhead">Scripture &middot; ${esc(r.name)} ${r.chapter} (CPDV)</div><p><a class="lu-btn blue" href="${nl.url}" rel="noopener">Read ${esc(r.name)} ${r.chapter} in the NABRE &rarr;</a></p>${nl.note?`<p class="lu-muted">${esc(nl.note)}</p>`:""}<p class="lu-verses">${vh}</p>${rf&&!BY.chapters[r.book+":"+r.chapter]?`<div class="lu-note"><b>Reflection</b><p>${esc(rf.reflection)}</p><ol>${rf.questions.map(q=>"<li>"+esc(q)+"</li>").join("")}</ol></div>`:""}</section>`+biay(r.book+":"+r.chapter)+trivia(r.book+":"+r.chapter,r.name,r.chapter);
   h+=`<script src="${root}js/logic.js?v=${GV}"></script><script>(function(){var p=document.querySelector("main [data-date]"),f=document.getElementById("today-flag");if(!p||!f||!window.NovenaLogic)return;if(p.getAttribute("data-date")===NovenaLogic.todayNY())f.removeAttribute("hidden");else f.setAttribute("hidden","");})();</script>`;
