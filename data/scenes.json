@@ -597,6 +597,106 @@
    "image": "images/scenes/exo-12-10.jpg",
    "pop": true,
    "reused": true
+  },
+  {
+   "ref": "exo:38",
+   "after": 1,
+   "scene": "Hard labour in clay and brick; the midwives fear God",
+   "art": [
+    "File:1867 Edward Poynter - Israel in Egypt.jpg",
+    "File:Tissot Drawing 101 Pharaoh and the midwives (Exodus 1 15) for Brunoff 095 Pharaon et les sages-femmes.jpg"
+   ],
+   "callout": "“The midwives feared God” · 1:17",
+   "image": "images/scenes/exo-1-20.jpg",
+   "pop": true,
+   "cameos": [
+    {
+     "file": "images/cameos/freddie.png",
+     "cx": 0.266,
+     "cy": 0.585,
+     "h": 0.09,
+     "gag": "Freddie's LEGO movie he was trying to produce (Jim, Oct 21 stream)",
+     "match": "the man standing up directing the brick-and-clay labor crew (Ex 1:14)"
+    }
+   ],
+   "reused": true
+  },
+  {
+   "ref": "exo:39",
+   "after": 1,
+   "scene": "Moses in the bulrushes, found by Pharaoh's daughter",
+   "art": [
+    "File:Tissot Drawing 104 Moses laid amid the flags (Exodus 2 3) for Brunoff 096 Moïse exposé parmi les roseaux.jpg",
+    "File:1904 Lawrence Alma-Tadema - The Finding of Moses.jpg",
+    "File:Tissot Drawing 100 Pharaoh's daughter receives the mother of Moses (Exodus 2 8) for Brunoff 098 La fille de Pharaon acueille la vraie mère de Moïse.jpg"
+   ],
+   "callout": "“I took him from the water” · 2:10",
+   "image": "images/scenes/exo-2-10.jpg",
+   "pop": true,
+   "reused": true
+  },
+  {
+   "ref": "exo:40",
+   "after": 1,
+   "scene": "Moses slays the Egyptian, flees, and defends Jethro's daughters at the well",
+   "art": [
+    "File:Tissot Drawing 102 Moses slays an Egyptian (Exodus 2 12) for Brunoff 099 Moïse tue un Égyptien.jpg",
+    "File:Rosso Fiorentino - Moses defending the Daughters of Jethro - Web Gallery of Art.jpg",
+    "File:Tissot Drawing 107 Moses at the well at Midian (Exodus 2 15) for Brunoff 100 Moïse à la fontaine.jpg"
+   ],
+   "callout": "“Moses rose up, defending the girls” · 2:17",
+   "image": "images/scenes/exo-2-20.jpg",
+   "pop": true,
+   "reused": true
+  },
+  {
+   "ref": "lev:1",
+   "after": 1,
+   "scene": "Moses and the burning bush",
+   "art": [
+    "File:Tissot Drawing 115 Moses and the burning bush (Exodus 3 2) for Brunoff 102 Moïse et le buisson ardent.jpg",
+    "File:Pedro Orrente (1580-1645) - Moses and the Burning Bush - 1257137 - National Trust.jpg"
+   ],
+   "callout": "“Remove the shoes from your feet” · 3:5",
+   "image": "images/scenes/exo-3-10.jpg",
+   "pop": true,
+   "reused": true
+  },
+  {
+   "ref": "lev:2",
+   "after": 1,
+   "scene": "“I AM WHO AM”: Moses before God in the bush",
+   "art": [
+    "File:Tissot Drawing 108 Moses adores God in the burning bush (Exodus 3 5) for Brunoff 103 Moïse adore le buisson ardent.jpg"
+   ],
+   "callout": "“I AM WHO AM” · 3:14",
+   "image": "images/scenes/exo-3-20.jpg",
+   "pop": true,
+   "reused": true
+  },
+  {
+   "ref": "lev:3",
+   "after": 1,
+   "scene": "Moses' rod is turned into a serpent",
+   "art": [
+    "File:Tissot Drawing 106 Moses' rod Is turned into a serpent (Exodus 4 3) for Brunoff 104 La verge de Moïse changée en serpent.jpg"
+   ],
+   "callout": "“Turned into a snake” · 4:3",
+   "image": "images/scenes/exo-4-10.jpg",
+   "pop": true,
+   "reused": true
+  },
+  {
+   "ref": "lev:4",
+   "after": 1,
+   "scene": "Aaron will be your mouth; Moses sets out for Egypt",
+   "art": [
+    "File:Tissot Drawing 122 Aaron (Exodus 4 16) for Brunoff 116 Aaron.jpg"
+   ],
+   "callout": "“He will be your mouth” · 4:16",
+   "image": "images/scenes/exo-4-20.jpg",
+   "pop": true,
+   "reused": true
   }
  ]
 }
