@@ -49,6 +49,8 @@ body.lu:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18
 .lu-quest summary{cursor:pointer;font:18px "Lilita One",sans-serif;color:var(--gold)}
 .lu-prayer{margin:10px 0;padding:10px 16px;border-radius:14px;background:rgba(244,236,216,.96);color:#2a1f12;border-left:8px solid var(--gold)}
 .lu-prayer h4{color:#7a2e08;font-size:18px}.lu-prayer p{white-space:pre-line;margin:.3em 0;font:16px/1.7 Georgia,serif}
+.lu-prayer ul{margin:.4em 0 .5em 1.25em;padding:0;font:16px/1.7 Georgia,serif}.lu-prayer li{margin:.45em 0}
+.lu-prayer li.knot-today{background:rgba(255,232,180,.6);margin-left:-8px;padding:6px 10px;border-radius:8px}.lu-prayer li.knot-today .lu-chip{margin-right:6px}
 .lu-note{margin-top:12px;padding:10px 16px;border-radius:14px;background:rgba(106,44,140,.35);border:2px solid #b07ad6}
 .lu-intent{font-size:18px}.lu-pager{margin-top:12px}
 .lu-list li,.lu-links li{margin:8px 0}.lu-links{list-style:none;padding:0}

@@ -15,7 +15,9 @@ for(const [d,day,b,ch,m] of cases){const r=L.compute(d,site,books);t(r.day===day
 // 1b. Mary, Undoer of Knots (Nathan, Nov 29 2026 3:11 AM): continual 9-day loop, Day 1 = 2026-11-29, nothing before
 {const K=require("./data/undoer_knots.json");let okk=true;for(let i=0;i<400;i++){if(L.knotsDay(L.addDays("2026-11-29",i))!==i%9+1)okk=false}
  t(okk&&L.knotsDay("2026-11-28")===null&&L.knotsDay("2026-11-29")===1&&L.knotsDay("2026-12-07")===9&&L.knotsDay("2026-12-08")===1&&L.compute("2026-12-08",site,books).knotsDay===1,"Undoer of Knots: Nov 29 = Day 1, Dec 7 = Day 9, Dec 8 = Day 1 again, none on Nov 28; 400-day loop");
- t(K.days.length===9&&K.days.every(x=>x.length>=2)&&JSON.stringify(K.days[5])!==JSON.stringify(K.days[6])&&/broken relationships/.test(K.intention)&&/\bwe\b|\bus\b/.test(K.intention)&&/https?:\/\//.test(K._comment),"Undoer of Knots data: 9 distinct days, plural intention, source noted");}
+ t(K.days.length===9&&K.days.every(x=>x.length>=2)&&JSON.stringify(K.days[5])!==JSON.stringify(K.days[6])&&/broken relationships/.test(K.intention)&&/\bwe\b|\bus\b/.test(K.intention)&&/https?:\/\//.test(K._comment),"Undoer of Knots data: 9 distinct days, plural intention, source noted");
+ t(K.intention==="For the healing of all broken relationships: we entrust this knot to Our Lady for all of us, all the lost sheep.","Undoer of Knots: existing broken-relationships intention unchanged");
+ t(K.intentionsTitle==="Intentions to Mary, Undoer of Knots"&&K.intentions.length>=6&&K.shortPrayerTitle&&K.shortPrayer.length>=3&&K.intentions.every(x=>/\b(all who|all whose|we|us|those who)\b/i.test(x))&&!/Genevieve|Genny/i.test(JSON.stringify(K.intentions)+JSON.stringify(K.shortPrayer)+K.shortPrayerNote),"Undoer of Knots: added general, nameless spiritual-trauma intentions and original short prayer");}
 // 2. generator: re-run twice from a fixed date, output must be identical (idempotent)
 const from=process.env.FROM||"2026-11-04",run=()=>cp.execFileSync("node",["build_pages.js","--from",from,"--days","1"],{cwd:__dirname}); // prebuilt window: today and tomorrow only (art exists for these); later days are computed in the browser
 run();const snap=()=>{const o={};for(let i=0;i<=1;i++){const d=L.addDays(from,i);o[d]=fs.readFileSync(path.join(__dirname,"day",d,"index.html"),"utf8")}return o};
@@ -70,7 +72,10 @@ const NT=require("./data/novena_traditional.json");
 for(const d of fs.readdirSync(path.join(__dirname,"day")).filter(x=>/^\d{4}-\d\d-\d\d$/.test(x))){
   const h=fs.readFileSync(path.join(__dirname,"day",d,"index.html"),"utf8"),T=L.compute(d,site,books),i=k=>h.indexOf(k);
   t(i('id="pray"')>0&&i('id="surrender"')>i('id="pray"')&&i('id="scripture"')>i('id="surrender"')&&i('class="lu-verses"')>i('id="scripture"'),`${d} order: Rosary prayers -> Surrender -> Scripture`);
-  {const kn=L.knotsDay(d),k=i('id="undoer-knots"');t(kn?(k>i('id="surrender"')&&k<i('id="scripture"')&&h.includes("Mary, Undoer of Knots Novena &middot; Day "+kn+" of 9")):k<0,`${d} Undoer of Knots: ${kn?"Day "+kn+" of 9 after Surrender, before Scripture":"none before 2026-11-29"}`);}
+  {const kn=L.knotsDay(d),k=i('id="undoer-knots"');t(kn?(k>i('id="surrender"')&&k<i('id="scripture"')&&h.includes("Mary, Undoer of Knots Novena &middot; Day "+kn+" of 9")):k<0,`${d} Undoer of Knots: ${kn?"Day "+kn+" of 9 after Surrender, before Scripture":"none before 2026-11-29"}`);
+   const K=require("./data/undoer_knots.json"),ki=i('id="knots-intentions"'),cr=i("The Apostles\u2019 Creed"),ib=i('id="intentions"');
+   const focus=((L.diffDays("2026-10-23",d)%K.intentions.length)+K.intentions.length)%K.intentions.length;
+   t(ki>0&&(ib<0||ki>ib)&&ki<cr&&[K.intentionsTitle,K.intentionsOpening,K.focusNote,K.shortPrayerTitle,...K.intentions,...K.shortPrayer,K.shortPrayerNote].every(x=>h.includes(esc(x)))&&h.includes('class="knot-today"')&&h.includes(esc(K.intentions[focus])),`${d}: Intentions to Mary, Undoer of Knots block with original prayer, after Prayer of Intentions, before the Creed`);}
   if(T.status!=="active")continue;const pet=T.phase==="petition",ph=T.phase;
   const off=esc((pet?NT.petitionOffering:NT.thanksOffering).split("{bouquet}")[0]),other=esc((pet?NT.thanksOffering:NT.petitionOffering).split("{bouquet}")[0]);
   const o=i('class="novena-offering" data-phase="'+ph+'"'),cr=i("The Apostles\u2019 Creed"),d1=i('data-step="decade"');

@@ -24,6 +24,11 @@ const complineBox=d=>`<div class="lu-prayer" id="night-prayer"><h4>Night Prayer 
 const pr=(t,x)=>`<div class="lu-prayer"><h4>${esc(t)}</h4><p>${esc(x)}</p></div>`;
 const KN=fs.existsSync(path.join(R,"data/undoer_knots.json"))?J("data/undoer_knots.json"):null;
 const prs=(t,xs)=>`<div class="lu-prayer"><h4>${esc(t)}</h4>${xs.map(x=>"<p>"+esc(x)+"</p>").join("")}</div>`;
+const knotsFocus=d=>{if(!KN||!KN.intentions||!KN.intentions.length)return 0;const k=L.diffDays("2026-10-23",d);return ((k%KN.intentions.length)+KN.intentions.length)%KN.intentions.length};
+const knotsIntentionsBox=d=>{if(!KN||!KN.intentions)return "";const focus=knotsFocus(d);
+  const items=KN.intentions.map((x,i)=>`<li${i===focus?' class="knot-today"':""}>${i===focus?'<span class="lu-chip">Today</span> ':""}${esc(x)}</li>`).join("");
+  return `<div class="lu-prayer" id="knots-intentions"><h4>${esc(KN.intentionsTitle)}</h4><p>${esc(KN.intentionsOpening)}</p><p class="lu-muted">${esc(KN.focusNote)}</p><ul>${items}</ul>`+
+    `<h4>${esc(KN.shortPrayerTitle)}</h4>${[].concat(KN.shortPrayer).map(x=>"<p>"+esc(x)+"</p>").join("")}`+(KN.shortPrayerNote?`<p class="lu-muted">${esc(KN.shortPrayerNote)}</p>`:"")+`</div>`};
 const knotsBox=T=>{const n=T.knotsDay;if(!KN||!n)return "";return `<section class="lu-panel" id="undoer-knots"><div class="lu-tabhead">${esc(KN.title)} &middot; Day ${n} of 9</div>`+
   `<p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(KN.intention)}</i></p><p class="lu-muted">${esc(KN.intentionNote)}</p>`+
   pr("Begin: Sign of the Cross",KN.sign)+pr("Act of Contrition",KN.contrition)+`<p class="lu-muted">${esc(KN.rosaryNote)}</p>`+
@@ -107,7 +112,7 @@ ${active?`<p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(i
   h+=`<section class="lu-panel" id="pray"><div class="lu-tabhead">Prayers &middot; The Rosary${active?` Novena &middot; Day ${T.day} &middot; ${pet?"Petition":"Thanksgiving"}`:""}</div>
 <p class="lu-muted">${active?(pet?"Days 1&ndash;27: prayed in petition.":"Days 28&ndash;54: prayed in thanksgiving.")+` <span class="m-${T.mystery}">${MN[T.mystery]} Mysteries</span>.`:`<span class="m-${T.mystery}">${MN[T.mystery]} Mysteries</span>.`}</p>
 <h3 class="lu-step" data-step="opening">Opening</h3>`+pr("The Sign of the Cross",P.sign)+
-   (active?`<div class="novena-offering" data-phase="${T.phase}">`+pr(pet?"Novena Opening Offering (in Petition)":"Novena Opening Offering (in Thanksgiving)",fill(pet?NT.petitionOffering:NT.thanksOffering))+`</div>`:"")+(date>="2026-10-24"?intentionsBox():"")+
+   (active?`<div class="novena-offering" data-phase="${T.phase}">`+pr(pet?"Novena Opening Offering (in Petition)":"Novena Opening Offering (in Thanksgiving)",fill(pet?NT.petitionOffering:NT.thanksOffering))+`</div>`:"")+(date>="2026-10-24"?intentionsBox():"")+knotsIntentionsBox(date)+
    pr("The Apostles\u2019 Creed",P.creed)+pr("Our Father",P.ourFather)+pr("Hail Mary (three times, for faith, hope and charity)",P.hailMary)+tail;
   m.decades.forEach((d,i)=>{const rd=C.mysteryReadings[T.mystery][i];
     h+=`<h3 class="lu-step" data-step="decade">Decade ${i+1} &middot; ${esc(d.title)}</h3><p class="lu-muted">Fruit: ${esc(d.fruit)} &middot; ${esc(rd.reading)}</p><p>${esc(d.meditation)}</p>`+pr("Our Father",P.ourFather)+hm10+tail+

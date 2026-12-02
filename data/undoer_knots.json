@@ -1,5 +1,5 @@
 {
-  "_comment": "Traditional Novena to Mary, Undoer of Knots (Nihil Obstat/Imprimatur noted by the source). Text verified 2026-11-29 against https://www.theholyrosary.org/maryundoerknots/ (Days 1-6, 8-9, closing prayer, Act of Contrition); Day 7 from https://www.triparishes.org/documents/2019/5/Novena%20to%20Our%20Lady%20Undoer%20of%20Knots%20with%20Rosary%20Guide.pdf and https://marianprayersinlatin.com/prayers/ourladyundoerofknots/ (theholyrosary.org repeats Day 6 as Day 7). Continual: Day 1 = 2026-11-29, loops every 9 days (js/logic.js knotsDay). Intention is selfless and plural; no names.",
+  "_comment": "Traditional Novena to Mary, Undoer of Knots (Nihil Obstat/Imprimatur noted by the source). Text verified 2026-11-29 against https://www.theholyrosary.org/maryundoerknots/ (Days 1-6, 8-9, closing prayer, Act of Contrition); Day 7 from https://www.triparishes.org/documents/2019/5/Novena%20to%20Our%20Lady%20Undoer%20of%20Knots%20with%20Rosary%20Guide.pdf and https://marianprayersinlatin.com/prayers/ourladyundoerofknots/ (theholyrosary.org repeats Day 6 as Day 7). Continual: Day 1 = 2026-11-29, loops every 9 days (js/logic.js knotsDay). Intention is selfless and plural; no names. Added Dec 2 2026: original short prayer and general intentions for the healing of spiritual trauma; existing novena text and broken-relationships intention are unchanged.",
   "startDate": "2026-11-29",
   "title": "Mary, Undoer of Knots Novena",
   "intention": "For the healing of all broken relationships: we entrust this knot to Our Lady for all of us, all the lost sheep.",
@@ -76,5 +76,24 @@
     "Hear my plea.",
     "Keep me, guide me, protect me, o safe refuge!",
     "Mary, Undoer of Knots, pray for me."
-  ]
+  ],
+  "intentionsTitle": "Intentions to Mary, Undoer of Knots",
+  "intentionsOpening": "We entrust to Mary, Undoer of Knots, these intentions for the healing of spiritual trauma — for all of us lost sheep, and for all who carry such knots.",
+  "focusNote": "Each day one intention is marked for special prayer; all are offered together.",
+  "intentions": [
+    "For all who carry the knots of spiritual trauma, that Mary, Undoer of Knots, may place these wounds in the hands of her Son, and that He may give healing, peace, and freedom.",
+    "For all whose relationships have been broken, and for all who still bear the fallout and the scars they leave, that those knots may be undone, and that mercy, forgiveness, and true peace may take their place.",
+    "For all who desire the vocation of holy marriage, and who wait upon the Lord for a faithful spouse and a Christian home, that they may trust His timing and not lose hope.",
+    "For all who feel crazy or wrong, or who doubt their own worth, that they may know they are known and loved by God, and that confusion may give way to clarity and peace of heart.",
+    "For all who, after years of trying to follow the Lord, feel fear or anxiety toward God, and who have been scarred by wandering with no clear direction, that the knots of fear may be loosened, and that they may learn again to trust the Father who never abandoned them.",
+    "For all who struggle to trust and to wait, that Mary may teach us her patience and her faithful yes, and that we may rest in the will of God."
+  ],
+  "shortPrayerTitle": "A Prayer to Mary, Undoer of Knots",
+  "shortPrayer": [
+    "Holy Mary, Mother of God and our Mother, you are called Undoer of Knots. By your obedience the knot of our first parents' disobedience began to be loosed, and in your hands no tangle is beyond the mercy of your Son.",
+    "We come to you as lost sheep, carrying knots we cannot untie: the knots of spiritual trauma and of broken relationships, and the scars they have left; the desire for marriage and the long waiting; the fear that we are crazy or wrong; the anxiety we sometimes feel toward God after years of seeking Him and losing our way; and the hard knots of distrust and delay.",
+    "Virgin Mother, take the ribbon of our lives into your hands. Undo these knots, one by one, in the time and the manner God wills. Obtain for us healing of heart, a child's trust in the Father, and the grace to wait in hope. Lead us always to Jesus, who is our peace.",
+    "Mary, Undoer of Knots, pray for us. Amen."
+  ],
+  "shortPrayerNote": "This short prayer is original to this site. The devotion to Mary, Undoer of Knots, honors the image kept in the Church of Saint Peter am Perlach in Augsburg. Saint Irenaeus taught that the knot of Eve's disobedience was loosed by the obedience of Mary. Pope Francis helped to spread this devotion throughout the Church."
 }
