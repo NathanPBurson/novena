@@ -43,7 +43,7 @@ for sc in S['scenes']:
     if not re.search(r'public domain|cc0|no restrictions|pd',lic,re.I):raise SystemExit('NOT PD: '+t+' '+lic)
     loc='images/scenes/src/'+hashlib.md5(t.encode()).hexdigest()[:10]+'.jpg'
     for k in range(6):
-      g=requests.get(ii['url'] if ii['width']<=1600 else ii['thumburl'],headers=H,timeout=60)
+      g=requests.get(ii['url'] if ii['width']<=1600 and not ii['url'].lower().endswith(('.tif','.tiff')) else ii['thumburl'],headers=H,timeout=60)  # TIFF originals (Rijksmuseum scans) come as the 1280px JPEG rendering
       if g.ok and g.headers.get('content-type','').startswith('image') and len(g.content)>20000:break
       print('retry',g.status_code,flush=True)
       time.sleep(20*(k+1))

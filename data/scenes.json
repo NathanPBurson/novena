@@ -599,104 +599,969 @@
    "reused": true
   },
   {
-   "ref": "exo:38",
-   "after": 1,
-   "scene": "Hard labour in clay and brick; the midwives fear God",
+   "ref": "exo:19",
+   "after": 10,
+   "scene": "The camp gathers before Sinai while the Lord tells Moses to sanctify the people",
    "art": [
-    "File:1867 Edward Poynter - Israel in Egypt.jpg",
-    "File:Tissot Drawing 101 Pharaoh and the midwives (Exodus 1 15) for Brunoff 095 Pharaon et les sages-femmes.jpg"
+    "File:Tissot Drawing 138 The camp before Sinai (Exodus 19 8) for Brunoff 132 Le camp devant Sinaï.jpg"
    ],
-   "callout": "“The midwives feared God” · 1:17",
-   "image": "images/scenes/exo-1-20.jpg",
-   "pop": true,
-   "cameos": [
-    {
-     "file": "images/cameos/freddie.png",
-     "cx": 0.266,
-     "cy": 0.585,
-     "h": 0.09,
-     "gag": "Freddie's LEGO movie he was trying to produce (Jim, Oct 21 stream)",
-     "match": "the man standing up directing the brick-and-clay labor crew (Ex 1:14)"
-    }
+   "callout": "“let them wash their garments” · 19:10",
+   "image": "images/scenes/exo-19-10.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:19",
+   "after": 20,
+   "scene": "Thunder, lightning and a thick cloud: the Lord comes down on Mount Sinai",
+   "art": [
+    "File:Mozes op de berg Sinaï, RP-P-1896-A-19368-2055(V).jpg",
+    "File:Tissot Drawing 140 Moses and Aaron climb Mount Sinai (Exodus 19 24) for Brunoff 133 Moïse et Aaron montent au Sinaï.jpg"
    ],
-   "reused": true
+   "callout": "“thunders began to be heard” · 19:16",
+   "image": "images/scenes/exo-19-20.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:20",
+   "after": 10,
+   "scene": "The Ten Commandments are spoken from the mountain",
+   "art": [
+    "File:Schnorr von Carolsfeld Bibel in Bildern 1860 054.png",
+    "File:Wetgeving op de berg Sinaï De Wetgeeving op den Berg Sinai. (titel op object), RP-P-OB-67.884.jpg"
+   ],
+   "callout": "“You shall not have strange gods before me” · 20:3",
+   "image": "images/scenes/exo-20-10.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:20",
+   "after": 20,
+   "scene": "The people see the thunder and the smoking mountain and stand afar off",
+   "art": [
+    "File:Tissot Drawing 139 The cloud of smoke on Mount Sinai (Exodus 20 18) for Brunoff 134 La nuée sur le mont Sinaï.jpg",
+    "File:God sprekend tot Mozes op de berg Sinaï, RP-P-OB-21.472(R).jpg"
+   ],
+   "callout": "“the smoking mountain” · 20:18",
+   "image": "images/scenes/exo-20-20.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:21",
+   "after": 10,
+   "scene": "Moses lays the Lord's judgments before the elders",
+   "art": [
+    "File:Mozes legt de oudsten de tien geboden uit, RP-P-OB-44.664.jpg"
+   ],
+   "callout": "“six years shall he serve you” · 21:2",
+   "image": "images/scenes/exo-21-10.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:21",
+   "after": 20,
+   "scene": "Moses beside the tablets instructs the elders in the law",
+   "art": [
+    "File:De wetgeving op Sinaï, Mozes naast de stenen tafelen spreekt tot de oudsten, objectnr A 48049.tif"
+   ],
+   "callout": "“shall be put to death” · 21:12",
+   "image": "images/scenes/exo-21-20.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:21",
+   "after": 30,
+   "scene": "Moses shows the tablets of the law to the people",
+   "art": [
+    "File:Mozes toont de Wetstafelen aan het volk De Tien Geboden aan het volk vertoond (titel op object), RP-P-1934-447.jpg"
+   ],
+   "callout": "“If an ox has struck a man or a woman with his horn” · 21:28",
+   "image": "images/scenes/exo-21-30.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:22",
+   "after": 10,
+   "scene": "Moses sets the judgments of the law before Israel",
+   "art": [
+    "File:Wetgeving op de berg Sinaï Mozes legt de oudsten de tien geboden uit, RP-P-1896-A-19368-1333.jpg"
+   ],
+   "callout": "“entrusted money, or a container, to his friend” · 22:7",
+   "image": "images/scenes/exo-22-10.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:22",
+   "after": 20,
+   "scene": "Moses on the mountain with the people below, receiving the law",
+   "art": [
+    "File:Mozes ontvangt de wetstafelen en toont ze aan het volk, RP-P-OB-45.051.jpg"
+   ],
+   "callout": "“Whoever immolates to gods” · 22:20",
+   "image": "images/scenes/exo-22-20.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:22",
+   "after": 30,
+   "scene": "Moses delivers the Lord's words to the people",
+   "art": [
+    "File:Schnorr von Carolsfeld Bibel in Bildern 1860 052.png"
+   ],
+   "callout": "“You shall not delay in paying your tithes” · 22:29",
+   "image": "images/scenes/exo-22-30.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:23",
+   "after": 10,
+   "scene": "Moses receives the tablets in the cloud",
+   "art": [
+    "File:Mozes ontvangt de tafelen der wet, RP-P-OB-42.604.jpg"
+   ],
+   "callout": "“For six years, you shall sow your land” · 23:10",
+   "image": "images/scenes/exo-23-10.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:23",
+   "after": 20,
+   "scene": "Moses descends from Sinai with the tablets of the law",
+   "art": [
+    "File:039.Moses Comes Down from Mount Sinai.jpg"
+   ],
+   "callout": "“I will send my Angel, who will go before you” · 23:20",
+   "image": "images/scenes/exo-23-20.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:23",
+   "after": 30,
+   "scene": "The law given on Sinai, with the people watching from below",
+   "art": [
+    "File:Wetgeving op de berg Sinaï De Wetgeeving op den Berg Sinai (titel op object), RP-P-OB-67.883.jpg"
+   ],
+   "callout": "“I will send my terror to run ahead of you” · 23:27",
+   "image": "images/scenes/exo-23-30.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:24",
+   "after": 10,
+   "scene": "Moses goes up toward the cloud while the elders and the people wait below",
+   "art": [
+    "File:Tissot Drawing 141 Moses forbids the people to follow him (Exodus 24 14) for Brunoff 135 Moïse défend que le peuple le suive.jpg"
+   ],
+   "callout": "“And they saw the God of Israel” · 24:10",
+   "image": "images/scenes/exo-24-10.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:25",
+   "after": 10,
+   "scene": "Israel brings its offerings of gold, silver and fine linen for the sanctuary",
+   "art": [
+    "File:Israëlieten brengen hun kostbaarheden voor de bouw van het tabernakel, RP-P-1896-A-19368-2059(R).jpg",
+    "File:Foster Bible Pictures 0072-1 Things that Were Made To Go into the Tabernacle.jpg"
+   ],
+   "callout": "“Speak to the sons of Israel” · 25:2",
+   "image": "images/scenes/exo-25-10.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:25",
+   "after": 20,
+   "scene": "The ark of the covenant with its two cherubim",
+   "art": [
+    "File:Tissot Drawing 143 The ark of the covenant (Exodus 25 10) for Brunoff 136 L'Arche.jpg",
+    "File:Ark van het verbond en voorwerpen uit de tabernakel 't Gesichte der arke des verbonds (titel op object), RP-P-2015-17-73-1(R).jpg"
+   ],
+   "callout": "“from the middle of the two Cherubim” · 25:22",
+   "image": "images/scenes/exo-25-20.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:25",
+   "after": 30,
+   "scene": "The table of the loaves of proposition, carried on its poles",
+   "art": [
+    "File:Tissot Drawing 144 The table of shewbread (Exodus 25 23) for Brunoff 138 La table d'offrande.jpg",
+    "File:Vaatwerk voor het tabernakel, RP-P-2015-17-115-2.jpg"
+   ],
+   "callout": "“You shall also make a table of setim wood” · 25:23",
+   "image": "images/scenes/exo-25-30.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:25",
+   "after": 40,
+   "scene": "The golden lampstand with its seven lamps",
+   "art": [
+    "File:Tissot Drawing 145 The Menorah (Exodus 25 31) for Brunoff 140 Le chandelier.jpg"
+   ],
+   "callout": "“according to the example that was shown to you on the mountain” · 25:40",
+   "image": "images/scenes/exo-25-40.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:26",
+   "after": 10,
+   "scene": "Moses and the builders raise the tent of curtains in the camp",
+   "art": [
+    "File:Figures 059 The Erection of the Tabernacle and the Sacred Vessels (left plate).jpg"
+   ],
+   "callout": "“eleven haircloth canopies” · 26:7",
+   "image": "images/scenes/exo-26-10.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:26",
+   "after": 20,
+   "scene": "The tabernacle and its court as the Bible describes them",
+   "art": [
+    "File:Foster Bible Pictures 0071-1 The Tabernacle that the Israelites Built.jpg"
+   ],
+   "callout": "“You shall also make the standing panels of the tabernacle” · 26:15",
+   "image": "images/scenes/exo-26-20.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:26",
+   "after": 30,
+   "scene": "Inside the sanctuary: the veil, the ark and the table",
+   "art": [
+    "File:Bouw van de tabernakel onder leiding van Mozes, RP-P-OB-45.250.jpg"
+   ],
+   "callout": "“Then the veil shall be inserted through the rings” · 26:33",
+   "image": "images/scenes/exo-26-30.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:27",
+   "after": 10,
+   "scene": "The altar of holocaust, with its horns and its bronze grate",
+   "art": [
+    "File:Tissot Drawing 148 The portable altar (Exodus 27 1) for Brunoff 142 L'autel portatif.jpg",
+    "File:Priester offert stier op het brandofferaltaar Den Koperen Brand-Altaar (titel op object), RP-P-1896-A-19368-323.jpg"
+   ],
+   "callout": "“You shall also make an altar of setim wood” · 27:1",
+   "image": "images/scenes/exo-27-10.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:27",
+   "after": 20,
+   "scene": "The high priest in the court of the tabernacle",
+   "art": [
+    "File:Aäron als hogepriester, met de tabernakel op de achtergrond, objectnr A 47810.tif"
+   ],
+   "callout": "“a lamp may always burn” · 27:20",
+   "image": "images/scenes/exo-27-20.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:28",
+   "after": 10,
+   "scene": "The garments of the high priest",
+   "art": [
+    "File:Tissot Drawing 147 The costume of the high priest (Exodus 28 4) for Brunoff 137 Le costume du Grand-Prétre.jpg",
+    "File:Foster Bible Pictures 0072-2 Priests of the Tabernacle.jpg"
+   ],
+   "callout": "“A breastplate and an ephod” · 28:4",
+   "image": "images/scenes/exo-28-10.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:28",
+   "after": 20,
+   "scene": "The breastplate with its twelve stones is set on Aaron",
+   "art": [
+    "File:Aäron wordt het borstschild (hoshen) aangedaan, RP-P-OB-44.900.jpg"
+   ],
+   "callout": "“each stone with one name from the twelve tribes” · 28:21",
+   "image": "images/scenes/exo-28-20.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:28",
+   "after": 30,
+   "scene": "Aaron in the holy garments, the breastplate on his chest",
+   "art": [
+    "File:Aäron in het gewaad van hogepriester, RP-P-OB-21.473(V).jpg"
+   ],
+   "callout": "“Aaron shall carry the names of the sons of Israel” · 28:29",
+   "image": "images/scenes/exo-28-30.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:28",
+   "after": 40,
+   "scene": "The priestly mitre and the plate of pure gold",
+   "art": [
+    "File:Aäron met het hoofddeksel voor priesters (mitznefet), RP-P-OB-44.901.jpg"
+   ],
+   "callout": "“Holy to the Lord” · 28:36",
+   "image": "images/scenes/exo-28-40.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:29",
+   "after": 10,
+   "scene": "Moses is given the rite for the consecration of the priests",
+   "art": [
+    "File:Mozes ontvangt voorschriften voor de priesterwijding, RP-P-OB-4511I(V).jpg"
+   ],
+   "callout": "“you will have washed the father with his sons in water” · 29:4",
+   "image": "images/scenes/exo-29-10.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:29",
+   "after": 20,
+   "scene": "The young bull is slain at the altar and its blood poured at its foot",
+   "art": [
+    "File:Priester offert stier op het brandofferaltaar, RP-P-OB-45.249.jpg"
+   ],
+   "callout": "“upon the horns of the altar” · 29:12",
+   "image": "images/scenes/exo-29-20.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:29",
+   "after": 30,
+   "scene": "Moses consecrates Aaron and his sons and offers the sin offering",
+   "art": [
+    "File:Figures 061 Moses consecrates Aaron and his sons and offers their sin offering.jpg"
+   ],
+   "callout": "“from the oil of unction” · 29:21",
+   "image": "images/scenes/exo-29-30.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:29",
+   "after": 40,
+   "scene": "The daily burnt offering at the altar",
+   "art": [
+    "File:Foster Bible Pictures 0073-1 Offering Up a Burnt Sacrifice to God.jpg"
+   ],
+   "callout": "“Two one-year-old lambs, each day continually” · 29:38",
+   "image": "images/scenes/exo-29-40.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:30",
+   "after": 10,
+   "scene": "The golden altar of incense",
+   "art": [
+    "File:Tissot Drawing 153 The altar of incense (Exodus 30 1) for Brunoff 144 L'autel des parfums.jpg",
+    "File:Gouden reukaltaar en wierookvaten uit de Joodse eredienst Goude reukaltaar (titel op object), RP-P-1916-359.jpg"
+   ],
+   "callout": "“an altar, for the burning of incense” · 30:1",
+   "image": "images/scenes/exo-30-10.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:30",
+   "after": 20,
+   "scene": "The bronze laver where the priests wash their hands and feet",
+   "art": [
+    "File:Koperen wasvat of spoelbekken in de hof van het tabernakel, RP-P-OB-44.155.jpg"
+   ],
+   "callout": "“a bronze washtub with its base to wash in” · 30:18",
+   "image": "images/scenes/exo-30-20.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:30",
+   "after": 30,
+   "scene": "Aaron and his sons, anointed and robed, at the laver",
+   "art": [
+    "File:Aäron en zijn vier zonen als priester gewijd, RP-P-1896-A-19368-2062.jpg"
+   ],
+   "callout": "“You shall anoint Aaron and his sons” · 30:30",
+   "image": "images/scenes/exo-30-30.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:31",
+   "after": 10,
+   "scene": "Bezalel the goldsmith, Oholiab and the craftsmen of the sanctuary",
+   "art": [
+    "File:Tissot Drawing 150 Bezalel the goldsmith (Exodus 31 2) for Brunoff 139 L'orfèvre.jpg",
+    "File:Tissot Drawing 151 The tailor (Exodus 31 6) for Brunoff 141 Le tailleur.jpg",
+    "File:Bezaleël en Aholiab werken aan de tabernakel, RP-P-OB-21.743.jpg"
+   ],
+   "callout": "“I have called by name Bezalel” · 31:2",
+   "image": "images/scenes/exo-31-10.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:32",
+   "after": 10,
+   "scene": "The people dance around the golden calf Aaron made",
+   "art": [
+    "File:Tissot Drawing 157 The golden calf (Exodus 32 4) for Brunoff 143 Le veau d'or.jpg",
+    "File:Foster Bible Pictures 0068-1 Praying to a Golden Idol.jpg"
+   ],
+   "callout": "“a molten calf” · 32:4",
+   "image": "images/scenes/exo-32-10.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:32",
+   "after": 20,
+   "scene": "Moses comes down and breaks the tablets of the law",
+   "art": [
+    "File:Tissot Drawing 155 Moses destroys the tables of the Ten Commandments (Exodus 32 19) for Brunoff 145 Moïse brise les tables de la loi.jpg",
+    "File:Foster Bible Pictures 0069-1 Moses Throws the Tablet of Stone.jpg",
+    "File:041A.Moses Breaks the Tables of the Law.jpg"
+   ],
+   "callout": "“he threw down the tablets from his hand” · 32:19",
+   "image": "images/scenes/exo-32-20.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:32",
+   "after": 30,
+   "scene": "The Levites at the gate of the camp strike down the idolaters",
+   "art": [
+    "File:Tissot Drawing 158 The gate of the camp (Exodus 32 26) for Brunoff 146 La porte du camp.jpg",
+    "File:Tissot Drawing 159 The Massacre of the Idolaters (Exodus 32 28) for Brunoff 147 Le massacre.jpg",
+    "File:Schnorr von Carolsfeld Bibel in Bildern 1860 056.png"
+   ],
+   "callout": "“Let a man place his sword at his thigh” · 32:27",
+   "image": "images/scenes/exo-32-30.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:33",
+   "after": 10,
+   "scene": "The pillar of cloud stands at the door of the tent outside the camp",
+   "art": [
+    "File:God verschijnt aan Mozes als een pilaar van wolken, RP-P-OB-49.330.jpg",
+    "File:Mozes, Aäron en Mirjam bij de ontmoetingstent, RP-P-2016-421.jpg"
+   ],
+   "callout": "“the pillar of cloud descended and stood at the door” · 33:9",
+   "image": "images/scenes/exo-33-10.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:33",
+   "after": 20,
+   "scene": "The Lord speaks to Moses on the mountain: “Thou canst not see my face”",
+   "art": [
+    "File:God de Vader en Mozes op de berg Sinaï, RP-P-2015-17-114-6.jpg"
+   ],
+   "callout": "“You are not able to see my face” · 33:20",
+   "image": "images/scenes/exo-33-20.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:34",
+   "after": 10,
+   "scene": "Moses cuts two new tables of stone and goes up the mountain again",
+   "art": [
+    "File:Mozes ontvangt de Stenen Tafelen, RP-P-BI-6241.jpg"
+   ],
+   "callout": "“he cut out two tablets of stone” · 34:4",
+   "image": "images/scenes/exo-34-10.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:34",
+   "after": 20,
+   "scene": "The Lord renews the covenant in the fire of Sinai",
+   "art": [
+    "File:Mozes op de berg Sinaï, RP-P-OB-45.050.jpg"
+   ],
+   "callout": "“I will enter into a pact in the sight of all” · 34:10",
+   "image": "images/scenes/exo-34-20.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:34",
+   "after": 30,
+   "scene": "Moses comes down with the two new tablets, his face shining",
+   "art": [
+    "File:Tissot Drawing 160 Moses and the Ten Commandments (Exodus 34 30) for Brunoff 148 Moïse et les tables de la loi.jpg",
+    "File:Foster Bible Pictures 0070-1 Moses with the Two New Tables of Stone.jpg",
+    "File:Schnorr von Carolsfeld Bibel in Bildern 1860 057.png"
+   ],
+   "callout": "“his face was radiant” · 34:29",
+   "image": "images/scenes/exo-34-30.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:35",
+   "after": 10,
+   "scene": "The tribes bring their offerings to the tabernacle",
+   "art": [
+    "File:Offerande van de Joodse stammen tijdens de inwijding van het tabernakel, RP-P-OB-44.903.jpg"
+   ],
+   "callout": "“Let all who are willing and have a ready soul” · 35:5",
+   "image": "images/scenes/exo-35-10.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:35",
+   "after": 20,
+   "scene": "The people bring jewels and gifts for the tabernacle",
+   "art": [
+    "File:Israëlieten brengen hun kostbaarheden voor de bouw van het tabernakel, RP-P-1896-A-19368-2059(R).jpg"
+   ],
+   "callout": "“arm bands and earrings, rings and bracelets” · 35:22",
+   "image": "images/scenes/exo-35-20.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:35",
+   "after": 30,
+   "scene": "Bezalel the goldsmith, filled with the spirit of God",
+   "art": [
+    "File:Tissot Drawing 150 Bezalel the goldsmith (Exodus 31 2) for Brunoff 139 L'orfèvre.jpg"
+   ],
+   "callout": "“the Lord has called by name Bezalel” · 35:30",
+   "image": "images/scenes/exo-35-30.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:36",
+   "after": 10,
+   "scene": "The people bring more than enough for the work",
+   "art": [
+    "File:Israëlieten brengen hun kostbaarheden naar het tabernakel, RP-P-OB-45.822.jpg"
+   ],
+   "callout": "“The people offer more than is needed” · 36:5",
+   "image": "images/scenes/exo-36-10.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:36",
+   "after": 20,
+   "scene": "The curtains and the court of the tabernacle",
+   "art": [
+    "File:Figures 059 The Erection of the Tabernacle and the Sacred Vessels (left plate).jpg"
+   ],
+   "callout": "“made ten curtains of fine twisted linen” · 36:8",
+   "image": "images/scenes/exo-36-20.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:36",
+   "after": 30,
+   "scene": "The tabernacle and its court ready for assembly",
+   "art": [
+    "File:Foster Bible Pictures 0071-1 The Tabernacle that the Israelites Built.jpg"
+   ],
+   "callout": "“He also made the standing panels of the tabernacle” · 36:20",
+   "image": "images/scenes/exo-36-30.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:37",
+   "after": 10,
+   "scene": "The ark of the covenant and its cherubim",
+   "art": [
+    "File:Mozes begeeft zich met de hand voor de ogen naar de ark des verbonds bestraald door een hemels licht, objectnr A 48034.tif",
+    "File:Figures 060 The erection of the Tabernacle and the Sacred vessels (right plate).jpg"
+   ],
+   "callout": "“He also made the propitiatory” · 37:6",
+   "image": "images/scenes/exo-37-10.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:37",
+   "after": 20,
+   "scene": "The table and the golden lampstand",
+   "art": [
+    "File:Zevenarmige kandelaar en tafel met het toonbrood, RP-P-1915-1465.jpg"
+   ],
+   "callout": "“He also made the lampstand” · 37:17",
+   "image": "images/scenes/exo-37-20.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:38",
+   "after": 10,
+   "scene": "The altar of holocaust, overlaid with bronze",
+   "art": [
+    "File:Tissot Drawing 148 The portable altar (Exodus 27 1) for Brunoff 142 L'autel portatif.jpg",
+    "File:Priester offert stier op het brandofferaltaar Den Koperen Brand-Altaar (titel op object), RP-P-1896-A-19368-323.jpg"
+   ],
+   "callout": "“He also made the altar of holocaust” · 38:1",
+   "image": "images/scenes/exo-38-10.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:38",
+   "after": 20,
+   "scene": "The laver of bronze and the court with its pillars",
+   "art": [
+    "File:Koperen wasvat of spoelbekken in de hof van het tabernakel, RP-P-OB-44.155.jpg",
+    "File:Foster Bible Pictures 0071-1 The Tabernacle that the Israelites Built.jpg"
+   ],
+   "callout": "“the mirrors of the women who kept watch at the door of the tabernacle” · 38:8",
+   "image": "images/scenes/exo-38-20.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:38",
+   "after": 30,
+   "scene": "Bezalel and Oholiab at the work of the sanctuary",
+   "art": [
+    "File:Bezaleël en Aholiab werken aan de tabernakel, RP-P-OB-21.743.jpg"
+   ],
+   "callout": "“just as the Lord decreed through Moses” · 38:22",
+   "image": "images/scenes/exo-38-30.jpg",
+   "pop": true
   },
   {
    "ref": "exo:39",
-   "after": 1,
-   "scene": "Moses in the bulrushes, found by Pharaoh's daughter",
+   "after": 10,
+   "scene": "The priestly garments are woven for Aaron",
    "art": [
-    "File:Tissot Drawing 104 Moses laid amid the flags (Exodus 2 3) for Brunoff 096 Moïse exposé parmi les roseaux.jpg",
-    "File:1904 Lawrence Alma-Tadema - The Finding of Moses.jpg",
-    "File:Tissot Drawing 100 Pharaoh's daughter receives the mother of Moses (Exodus 2 8) for Brunoff 098 La fille de Pharaon acueille la vraie mère de Moïse.jpg"
+    "File:Foster Bible Pictures 0072-2 Priests of the Tabernacle.jpg"
    ],
-   "callout": "“I took him from the water” · 2:10",
-   "image": "images/scenes/exo-2-10.jpg",
-   "pop": true,
-   "reused": true
+   "callout": "“he made the vestments with which Aaron was clothed” · 39:1",
+   "image": "images/scenes/exo-39-10.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:39",
+   "after": 20,
+   "scene": "The breastplate with its four rows of stones",
+   "art": [
+    "File:Aäron wordt het borstschild (hoshen) aangedaan, RP-P-OB-44.900.jpg"
+   ],
+   "callout": "“He also made a breastplate” · 39:8",
+   "image": "images/scenes/exo-39-20.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:39",
+   "after": 30,
+   "scene": "The robe of the ephod with its bells and pomegranates",
+   "art": [
+    "File:Aäron in het gewaad van hogepriester, RP-P-OB-21.473(V).jpg"
+   ],
+   "callout": "“adorned with gold bell and pomegranate” · 39:24",
+   "image": "images/scenes/exo-39-30.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:39",
+   "after": 40,
+   "scene": "The finished work is brought to Moses",
+   "art": [
+    "File:Figures 059 The Erection of the Tabernacle and the Sacred Vessels (left plate).jpg"
+   ],
+   "callout": "“just as the Lord had instructed” · 39:42",
+   "image": "images/scenes/exo-39-40.jpg",
+   "pop": true
   },
   {
    "ref": "exo:40",
-   "after": 1,
-   "scene": "Moses slays the Egyptian, flees, and defends Jethro's daughters at the well",
+   "after": 10,
+   "scene": "Moses raises the tabernacle on the first day of the first month",
    "art": [
-    "File:Tissot Drawing 102 Moses slays an Egyptian (Exodus 2 12) for Brunoff 099 Moïse tue un Égyptien.jpg",
-    "File:Rosso Fiorentino - Moses defending the Daughters of Jethro - Web Gallery of Art.jpg",
-    "File:Tissot Drawing 107 Moses at the well at Midian (Exodus 2 15) for Brunoff 100 Moïse à la fontaine.jpg"
+    "File:Mozes richt de tabernakel op, RP-P-1934-195.jpg"
    ],
-   "callout": "“Moses rose up, defending the girls” · 2:17",
-   "image": "images/scenes/exo-2-20.jpg",
-   "pop": true,
-   "reused": true
+   "callout": "“the tabernacle was put in place” · 40:15",
+   "image": "images/scenes/exo-40-10.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:40",
+   "after": 20,
+   "scene": "The ark is set in the tabernacle and the table, the lamps, the altars put in place",
+   "art": [
+    "File:Mozes richt de tabernakel op, RP-P-OB-67.815.jpg",
+    "File:Foster Bible Pictures 0072-1 Things that Were Made To Go into the Tabernacle.jpg"
+   ],
+   "callout": "“he placed the testimony in the ark” · 40:18",
+   "image": "images/scenes/exo-40-20.jpg",
+   "pop": true
+  },
+  {
+   "ref": "exo:40",
+   "after": 30,
+   "scene": "The cloud covers the tabernacle and the glory of the Lord fills it",
+   "art": [
+    "File:Brandoffer door de Israëlieten, RP-P-1916-405.jpg"
+   ],
+   "callout": "“the glory of the Lord filled it” · 40:32",
+   "image": "images/scenes/exo-40-30.jpg",
+   "pop": true
   },
   {
    "ref": "lev:1",
-   "after": 1,
-   "scene": "Moses and the burning bush",
+   "after": 10,
+   "scene": "The burnt offering at the altar of the tabernacle",
    "art": [
-    "File:Tissot Drawing 115 Moses and the burning bush (Exodus 3 2) for Brunoff 102 Moïse et le buisson ardent.jpg",
-    "File:Pedro Orrente (1580-1645) - Moses and the Burning Bush - 1257137 - National Trust.jpg"
+    "File:Foster Bible Pictures 0073-1 Offering Up a Burnt Sacrifice to God.jpg",
+    "File:Priester offert stier op het brandofferaltaar Den Koperen Brand-Altaar (titel op object), RP-P-1896-A-19368-323.jpg"
    ],
-   "callout": "“Remove the shoes from your feet” · 3:5",
-   "image": "images/scenes/exo-3-10.jpg",
-   "pop": true,
-   "reused": true
+   "callout": "“an immaculate male at the door of the tabernacle of the testimony” · 1:3",
+   "image": "images/scenes/lev-1-10.jpg",
+   "pop": true
   },
   {
    "ref": "lev:2",
-   "after": 1,
-   "scene": "“I AM WHO AM”: Moses before God in the bush",
+   "after": 10,
+   "scene": "Frankincense is burned on the altar with the offering of fine flour",
    "art": [
-    "File:Tissot Drawing 108 Moses adores God in the burning bush (Exodus 3 5) for Brunoff 103 Moïse adore le buisson ardent.jpg"
+    "File:De hogepriester werpt reukwerk op het altaar, objectnr A 47965.tif",
+    "File:Gouden reukaltaar en wierookvaten uit de Joodse eredienst Goude reukaltaar (titel op object), RP-P-1916-359.jpg"
    ],
-   "callout": "“I AM WHO AM” · 3:14",
-   "image": "images/scenes/exo-3-20.jpg",
-   "pop": true,
-   "reused": true
+   "callout": "“fine wheat flour” · 2:1",
+   "image": "images/scenes/lev-2-10.jpg",
+   "pop": true
   },
   {
    "ref": "lev:3",
-   "after": 1,
-   "scene": "Moses' rod is turned into a serpent",
+   "after": 10,
+   "scene": "The peace offering at the door of the tabernacle",
    "art": [
-    "File:Tissot Drawing 106 Moses' rod Is turned into a serpent (Exodus 4 3) for Brunoff 104 La verge de Moïse changée en serpent.jpg"
+    "File:Israëlieten brengen hun kostbaarheden naar het tabernakel, RP-P-OB-45.822.jpg"
    ],
-   "callout": "“Turned into a snake” · 4:3",
-   "image": "images/scenes/exo-4-10.jpg",
-   "pop": true,
-   "reused": true
+   "callout": "“a sacrifice of peace offerings” · 3:1",
+   "image": "images/scenes/lev-3-10.jpg",
+   "pop": true
   },
   {
    "ref": "lev:4",
-   "after": 1,
-   "scene": "Aaron will be your mouth; Moses sets out for Egypt",
+   "after": 10,
+   "scene": "The priest offers the bullock for his own sin",
    "art": [
-    "File:Tissot Drawing 122 Aaron (Exodus 4 16) for Brunoff 116 Aaron.jpg"
+    "File:Figures 061 Moses consecrates Aaron and his sons and offers their sin offering.jpg"
    ],
-   "callout": "“He will be your mouth” · 4:16",
-   "image": "images/scenes/exo-4-20.jpg",
-   "pop": true,
-   "reused": true
+   "callout": "“he shall offer to the Lord for his sin an immaculate calf” · 4:3",
+   "image": "images/scenes/lev-4-10.jpg",
+   "pop": true
+  },
+  {
+   "ref": "lev:4",
+   "after": 20,
+   "scene": "The elders of the people lay their hands on the head of the offering",
+   "art": [
+    "File:Aäron en zijn vier zonen als priester gewijd, RP-P-1896-A-19368-2062.jpg"
+   ],
+   "callout": "“the elders of the people shall place their hands upon its head” · 4:15",
+   "image": "images/scenes/lev-4-20.jpg",
+   "pop": true
+  },
+  {
+   "ref": "lev:4",
+   "after": 30,
+   "scene": "The sin offering for a ruler or one of the common people: a burnt offering made by the Israelites",
+   "art": [
+    "File:Brandoffer door de Israëlieten, RP-P-1916-405.jpg"
+   ],
+   "callout": "“through ignorance” · 4:27",
+   "image": "images/scenes/lev-4-30.jpg",
+   "pop": true
+  },
+  {
+   "ref": "lev:5",
+   "after": 10,
+   "scene": "The priest makes atonement for the trespass",
+   "art": [
+    "File:Aäron en zijn vier zonen als priester gewijd, RP-P-1896-A-19368-2063.jpg"
+   ],
+   "callout": "“the priest shall pray for him and for his sin” · 5:6",
+   "image": "images/scenes/lev-5-10.jpg",
+   "pop": true
+  },
+  {
+   "ref": "lev:6",
+   "after": 10,
+   "scene": "The fire on the altar is never to go out",
+   "art": [
+    "File:Priester offert stier op het brandofferaltaar, RP-P-OB-45.249.jpg"
+   ],
+   "callout": "“the fire on the altar shall burn always” · 6:12",
+   "image": "images/scenes/lev-6-10.jpg",
+   "pop": true
+  },
+  {
+   "ref": "lev:6",
+   "after": 20,
+   "scene": "The priest in his holy garments offers the meal offering",
+   "art": [
+    "File:Aäron met het hoofddeksel voor priesters (mitznefet), RP-P-OB-44.901.jpg"
+   ],
+   "callout": "“in the day of their anointing” · 6:20",
+   "image": "images/scenes/lev-6-20.jpg",
+   "pop": true
+  },
+  {
+   "ref": "lev:6",
+   "after": 30,
+   "scene": "The law of the sin offering, held in the place of the holocaust",
+   "art": [
+    "File:Aäron en zijn vier zonen als priester gewijd, RP-P-OB-45.054.jpg"
+   ],
+   "callout": "“the law of the victim for sin” · 6:25",
+   "image": "images/scenes/lev-6-30.jpg",
+   "pop": true
+  },
+  {
+   "ref": "lev:7",
+   "after": 10,
+   "scene": "The law of the trespass offering at the altar",
+   "art": [
+    "File:Priester offert stier op het brandofferaltaar Den Koperen Brand-Altaar (titel op object), RP-P-1896-A-19368-323.jpg"
+   ],
+   "callout": "“the priest shall burn them upon the altar” · 7:5",
+   "image": "images/scenes/lev-7-10.jpg",
+   "pop": true
+  },
+  {
+   "ref": "lev:7",
+   "after": 20,
+   "scene": "The peace offerings are brought to the tabernacle",
+   "art": [
+    "File:Israëlieten brengen hun kostbaarheden voor de bouw van het tabernakel, RP-P-OB-45.052.jpg"
+   ],
+   "callout": "“of his own accord” · 7:16",
+   "image": "images/scenes/lev-7-20.jpg",
+   "pop": true
+  },
+  {
+   "ref": "lev:7",
+   "after": 30,
+   "scene": "The breast and the right shoulder go to the priests",
+   "art": [
+    "File:Offerande van de Joodse stammen tijdens de inwijding van het tabernakel, RP-P-OB-44.903.jpg"
+   ],
+   "callout": "“the breast shall be for Aaron and his sons” · 7:31",
+   "image": "images/scenes/lev-7-30.jpg",
+   "pop": true
+  },
+  {
+   "ref": "lev:8",
+   "after": 10,
+   "scene": "Moses washes Aaron and his sons and clothes them for the priesthood",
+   "art": [
+    "File:Aäron en zijn vier zonen als priester gewijd, RP-P-OB-45.054.jpg",
+    "File:Aäron wordt het borstschild (hoshen) aangedaan, RP-P-OB-44.900.jpg"
+   ],
+   "callout": "“when he had washed them” · 8:6",
+   "image": "images/scenes/lev-8-10.jpg",
+   "pop": true
+  },
+  {
+   "ref": "lev:8",
+   "after": 20,
+   "scene": "Moses consecrates Aaron and his sons with the sin offering",
+   "art": [
+    "File:Figures 061 Moses consecrates Aaron and his sons and offers their sin offering.jpg"
+   ],
+   "callout": "“the calf for sin” · 8:14",
+   "image": "images/scenes/lev-8-20.jpg",
+   "pop": true
+  },
+  {
+   "ref": "lev:8",
+   "after": 30,
+   "scene": "Moses with the priests at the entrance of the tabernacle",
+   "art": [
+    "File:Schnorr von Carolsfeld Bibel in Bildern 1860 060.png"
+   ],
+   "callout": "“Cook the flesh before the entrance of the tabernacle” · 8:31",
+   "image": "images/scenes/lev-8-30.jpg",
+   "pop": true
+  },
+  {
+   "ref": "lev:9",
+   "after": 10,
+   "scene": "Aaron, now high priest, comes to the altar on the eighth day",
+   "art": [
+    "File:Aäron als hogepriester, met de tabernakel op de achtergrond, objectnr A 47810.tif"
+   ],
+   "callout": "“Approach toward the altar” · 9:7",
+   "image": "images/scenes/lev-9-10.jpg",
+   "pop": true
+  },
+  {
+   "ref": "lev:9",
+   "after": 20,
+   "scene": "Aaron blesses the people, and fire from the Lord consumes the offering",
+   "art": [
+    "File:Jollain Aaron's first offering.jpg"
+   ],
+   "callout": "“extending his hands to the people, he blessed them” · 9:22",
+   "image": "images/scenes/lev-9-20.jpg",
+   "pop": true
+  },
+  {
+   "ref": "lev:10",
+   "after": 10,
+   "scene": "Nadab and Abihu are struck down by fire before the altar",
+   "art": [
+    "File:Tissot Drawing 149 The two priests are destroyed (Leviticus 10 2) for Brunoff 149 Les deux prètres foudroyés.jpg",
+    "File:Nadab en Abihu gedood door vlammen, RP-P-OB-4511J(R).jpg"
+   ],
+   "callout": "“fire coming out from the Lord destroyed them” · 10:2",
+   "image": "images/scenes/lev-10-10.jpg",
+   "pop": true
+  },
+  {
+   "ref": "lev:10",
+   "after": 20,
+   "scene": "The dead bodies are carried out of the camp",
+   "art": [
+    "File:Tissot Drawing 161 The dead bodies carried away (Leviticus 10 5) for Brunoff 150 Les cadavres emportés.jpg",
+    "File:Aäron als hogepriester Nadab en Abihu bij het altaar gedood, RP-P-1896-A-19368-1334.jpg"
+   ],
+   "callout": "“cast them outside, just as had been commanded them” · 10:5",
+   "image": "images/scenes/lev-10-20.jpg",
+   "pop": true
+  },
+  {
+   "ref": "lev:11",
+   "after": 10,
+   "scene": "The camel, the hare and the swine: animals Israel may not eat",
+   "art": [
+    "File:De kameel, RP-P-OB-203.683.jpg",
+    "File:Haas en konijn, RP-P-1882-A-5677.jpg",
+    "File:Het varken, RP-P-OB-203.682.jpg"
+   ],
+   "callout": "“the camel” · 11:4",
+   "image": "images/scenes/lev-11-10.jpg",
+   "pop": true
+  },
+  {
+   "ref": "lev:11",
+   "after": 20,
+   "scene": "The eagle among the birds that may not be eaten",
+   "art": [
+    "File:De arend, RP-P-OB-203.665.jpg"
+   ],
+   "callout": "“the eagle” · 11:13",
+   "image": "images/scenes/lev-11-20.jpg",
+   "pop": true
+  },
+  {
+   "ref": "lev:11",
+   "after": 30,
+   "scene": "The locust, the one winged creature that may be eaten",
+   "art": [
+    "File:Sprinkhaan, RP-P-1927-348.jpg"
+   ],
+   "callout": "“the locust” · 11:22",
+   "image": "images/scenes/lev-11-30.jpg",
+   "pop": true
+  },
+  {
+   "ref": "lev:11",
+   "after": 40,
+   "scene": "Peter's vision of the unclean animals, centuries after Leviticus 11",
+   "art": [
+    "File:Visioen van de onreine dieren, RP-P-OB-22.322.jpg"
+   ],
+   "callout": "“Be holy, for I am Holy” · 11:44",
+   "image": "images/scenes/lev-11-40.jpg",
+   "pop": true
   }
  ]
 }

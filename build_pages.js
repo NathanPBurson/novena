@@ -30,24 +30,23 @@ const knotsBox=T=>{const n=T.knotsDay;if(!KN||!n)return "";return `<section clas
   prs("Meditation for Day "+n,KN.days[n-1])+prs(KN.closingTitle,KN.closing)+pr("End: Sign of the Cross",KN.sign)+`</section>`};
 function credit(t){const m=ART[t],c=CR[t]||{};return `<li><b>${esc(c.title||m.title)}</b> &mdash; ${esc(c.artist||m.artist)}${c.date?" ("+esc(c.date)+")":""} &middot; ${esc(m.license)} &middot; <a href="${esc(m.source)}" rel="noopener">source</a></li>`}
 function imgv(f){const p=path.join(R,f);return f+(fs.existsSync(p)?"?v="+require("crypto").createHash("sha1").update(fs.readFileSync(p)).digest("hex").slice(0,10):"")}
-const BY=fs.existsSync(path.join(R,"data/biay.json"))?J("data/biay.json"):{chapters:{}};
-// Bible in a Year: Where we are / Reflection / Notes / For prayer / sources, all retold in our own words (Nathan, Oct 24)
-function biay(key){const b=BY.chapters[key];if(!b)return "";const a=(u,t)=>`<a href="${esc(u)}" rel="noopener">${esc(t)}</a>`;
- // Notes keep CCC + Father + Haydock (tests), then optional multi-source commentary bits (Nathan Nov 9 2026).
+const MI=fs.existsSync(path.join(R,"data/moreinfo.json"))?J("data/moreinfo.json"):{chapters:{}};
+// More Info (restored Dec 2 2026 to the Oct 24 shape, bfbea6b): Where we are / Reflection / Commentary & notes / Joan's note / For prayer / Discussion questions / sources.
+// Retold in our own words; no podcast or episode material. Entries live in data/moreinfo.json (tools/moreinfo_format.js says what a complete entry is).
+const moreInfoFormat=require("./tools/moreinfo_format.js");
+function moreInfo(key,name,ch){const b=MI.chapters[key];if(!moreInfoFormat.ready(b))return "";const a=(u,t)=>`<a href="${esc(u)}" rel="noopener">${esc(t)}</a>`;
+ const fa=b.father?`<li><b>${esc(b.father.who)}</b>, <i>${esc(b.father.work)}</i>: ${esc(b.father.text)}</li>`:"";
  const extra=(b.bits&&b.bits.length)?b.bits.map(x=>`<li><b>${esc(x.title)}</b> ${esc(x.text)}</li>`).join(""):"";
- const notes=`<div class="lu-note" data-part="notes"><b>Commentary &amp; notes</b><ul><li><b>Catechism ${b.ccc.n}.</b> ${esc(b.ccc.text)}</li><li><b>${esc(b.father.who)}</b>, <i>${esc(b.father.work)}</i>: ${esc(b.father.text)}</li>${b.haydock.map(h=>`<li><b>Haydock on ${esc(h.ref)}.</b> ${esc(h.text)}</li>`).join("")}${extra}</ul></div>`;
+ const notes=`<div class="lu-note" data-part="notes"><b>Commentary &amp; notes</b><ul><li><b>Catechism ${b.ccc.n}.</b> ${esc(b.ccc.text)}</li>${fa}${b.haydock.map(h=>`<li><b>Haydock on ${esc(h.ref)}.</b> ${esc(h.text)}</li>`).join("")}${extra}</ul></div>`;
  const joan=b.joan?`<div class="lu-note" data-part="joan"><b>Joan’s note</b><p>${esc(b.joan)}</p></div>`:"";
- const more=(b.links&&b.links.length)?(" &middot; "+b.links.map(l=>a(l.url,l.label)).join(" &middot; ")):"";
- return `<section class="lu-panel" id="biay"><div class="lu-tabhead">Bible in a Year &middot; Day ${b.day}</div>`+
- `<div class="lu-note" data-part="where"><b>Where we are</b><p>Day ${b.day} &middot; <i>${esc(b.title)}</i><br>Readings: ${esc(b.readings)}<br>Timeline period: ${esc(b.period)}</p></div>`+
+ const links=[a("https://www.vatican.va/archive/ENG0015/_INDEX.HTM","Catechism")].concat(b.father?[a(b.father.url,b.father.who)]:[]).concat(b.haydock.map(h=>a(h.url,"Haydock "+h.ref)));
+ return `<section class="lu-panel" id="more-info"><div class="lu-tabhead">More Info &middot; ${esc(name)} ${ch}</div>`+
+ `<div class="lu-note" data-part="where"><b>Where we are</b><p>${esc(name)} ${ch} &middot; <i>${esc(b.title)}</i></p></div>`+
  `<div class="lu-note" data-part="reflection"><b>Reflection</b><p>${esc(b.reflection)}</p></div>`+
  notes+joan+
  `<div class="lu-note" data-part="prayer"><b>For prayer</b><p>${esc(b.question)}</p></div>`+
- `<p class="lu-muted" data-part="sources">${esc(BY.credit)} Links: ${a(b.episode,"Episode")} &middot; ${a(BY.plan,"Reading plan")} &middot; ${a("https://www.vatican.va/archive/ENG0015/_INDEX.HTM","Catechism")} &middot; ${a(b.father.url,b.father.who)} &middot; ${b.haydock.map(h=>a(h.url,"Haydock "+h.ref)).join(" &middot; ")}${more}</p></section>`}
-const TR=fs.existsSync(path.join(R,"data/trivia.json"))?J("data/trivia.json"):{chapters:{}};
-// Trivia stays last: Background (3–4 details) and Discussion Questions (2–3). tools/trivia_format.js
-const triviaFormat=require("./tools/trivia_format.js");
-function trivia(key,name,ch){return triviaFormat.html(TR.chapters[key],name,ch,esc)}
+ `<div class="lu-note" data-part="questions"><b>Discussion Questions</b><ol>${b.questions.map(x=>"<li>"+esc(x)+"</li>").join("")}</ol></div>`+
+ `<p class="lu-muted" data-part="sources">${esc(MI.credit)} Links: ${links.join(" &middot; ")}</p></section>`}
 function loadEpisodes(){const p=path.join(R,"data/episodes.json");if(!fs.existsSync(p))return [];return (J("data/episodes.json").episodes||[]).filter(e=>e&&e.id&&e.title).slice().sort((a,b)=>(a.seq??999)-(b.seq??999)||String(b.published||b.date||"").localeCompare(String(a.published||a.date||""))||(b.number||0)-(a.number||0));}
 function epSlug(ep){return ep.number?String(ep.number):ep.id}
 function tsSec(t){const p=String(t||"0").split(":").map(n=>+n||0);return p.length>=3?p[0]*3600+p[1]*60+p[2]:p.length===2?p[0]*60+p[1]:p[0];}
@@ -121,7 +120,7 @@ ${active?`<p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(i
   else h+=`<section class="lu-panel" id="surrender"><div class="lu-tabhead">Surrender Novena</div><p>${T.status==="done"?"The 54 day novena is finished. Deo gratias! You may begin the Surrender Novena again at any time:":""}</p>`+pr("Day 1",C.surrender[0])+pr("Ten times",C.surrenderRefrain)+`</section>`;
   h+=knotsBox(T);
   // ---- 2. SCRIPTURE SECOND ----
-  h+=`<section class="lu-panel" id="scripture"><div class="lu-tabhead">Scripture &middot; ${esc(r.name)} ${r.chapter} (CPDV)</div><p><a class="lu-btn blue" href="${nl.url}" rel="noopener">Read ${esc(r.name)} ${r.chapter} in the NABRE &rarr;</a></p>${nl.note?`<p class="lu-muted">${esc(nl.note)}</p>`:""}<p class="lu-verses">${vh}</p>${rf&&!BY.chapters[r.book+":"+r.chapter]?`<div class="lu-note"><b>Reflection</b><p>${esc(rf.reflection)}</p><ol>${rf.questions.map(q=>"<li>"+esc(q)+"</li>").join("")}</ol></div>`:""}</section>`+biay(r.book+":"+r.chapter)+trivia(r.book+":"+r.chapter,r.name,r.chapter);
+  h+=`<section class="lu-panel" id="scripture"><div class="lu-tabhead">Scripture &middot; ${esc(r.name)} ${r.chapter} (CPDV)</div><p><a class="lu-btn blue" href="${nl.url}" rel="noopener">Read ${esc(r.name)} ${r.chapter} in the NABRE &rarr;</a></p>${nl.note?`<p class="lu-muted">${esc(nl.note)}</p>`:""}<p class="lu-verses">${vh}</p>${rf&&!MI.chapters[r.book+":"+r.chapter]?`<div class="lu-note"><b>Reflection</b><p>${esc(rf.reflection)}</p><ol>${rf.questions.map(q=>"<li>"+esc(q)+"</li>").join("")}</ol></div>`:""}</section>`+moreInfo(r.book+":"+r.chapter,r.name,r.chapter);
   h+=`<script src="${root}js/logic.js?v=${GV}"></script><script>(function(){var p=document.querySelector("main [data-date]"),f=document.getElementById("today-flag");if(!p||!f||!window.NovenaLogic)return;if(p.getAttribute("data-date")===NovenaLogic.todayNY())f.removeAttribute("hidden");else f.setAttribute("hidden","");})();</script>`;
   return shell(`${fmt(date)} · ${r.name} ${r.chapter} · Pio's Lost Sheep`,root,h);
 }

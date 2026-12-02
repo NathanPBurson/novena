@@ -37,14 +37,14 @@ for(const [d,h] of Object.entries(s1)){const r=L.compute(d,site,books),n=require
 {const py=fs.readFileSync(path.join(__dirname,"tools/build_collages.py"),"utf8"),win=Object.keys(s1).map(d=>{const r=L.compute(d,site,books);return r.reading.book+":"+r.reading.chapter});
  const ws=scenes.filter(s=>win.includes(s.ref));t(/C=pop\(C,sc\)/.test(py)&&/def torn/.test(py)&&/def halftone/.test(py)&&/def label/.test(py)&&!/outline=\(255,255,255/.test(py)&&ws.every(s=>s.pop===true&&s.callout&&/\d+:\d+$/.test(s.callout)),`Fisk pop overlays (torn corners, halftone, scripture callout label) built into every set in the window (${ws.length})`);}
 {const css=fs.readFileSync(path.join(__dirname,"css/lu.css"),"utf8");t(/\.lu-collage\{width:80%;max-width:640px;margin:18px auto;/.test(css)&&/@media\(max-width:640px\)\{\.lu-collage\{width:100%\}\}/.test(css),"collages 80% wide (max 640px), centered, full width on phones");}
-// 2c. Bible in a Year section (Nathan, Oct 24): where/reflection/notes/prayer/sources, retold, on today..+7
-{const BY=require("./data/biay.json");for(const [d,h] of Object.entries(s1)){const R0=L.compute(d,site,books).reading,b=BY.chapters[R0.book+":"+R0.chapter],i=k=>h.indexOf(k);
-  const pr=b&&b.question,q=(String(pr).match(/\?/g)||[]).length;
-  t(b&&i('id="biay"')>i('id="scripture"')&&["where","reflection","notes","prayer","sources"].every((k,j,A)=>i(`data-part="${k}"`)>0&&(j===0||i(`data-part="${k}"`)>i(`data-part="${A[j-1]}"`)))
-   &&h.includes("Catechism "+b.ccc.n+".")&&/^\d{1,4}$/.test(String(b.ccc.n))&&b.father.url&&b.haydock.length>=1&&b.haydock.length<=2&&q===1&&h.includes(esc(BY.credit))&&h.includes(b.episode)&&!h.includes("<b>Reflection</b><p>"+esc((C.chapterReflections[L.compute(d,site,books).reading.book+":"+L.compute(d,site,books).reading.chapter]||{}).reflection||"@@")),
-   `${d}: Bible in a Year Day ${b&&b.day} (by chapter) section (where, reflection, notes w/ CCC ${b&&b.ccc.n} + Father + Haydock, one prayer question, sources) after scripture`);
-  t(b&&new RegExp("\\b"+R0.name+" (\\d+–)?"+"").test(b.readings)&&(()=>{const m=b.readings.match(new RegExp(R0.name+" (\\d+)(?:–(\\d+))?"));return m&&R0.chapter>=+m[1]&&R0.chapter<=+(m[2]||m[1])})()&&!("days" in BY),`${d}: BIAY readings (${b&&b.readings}) include the page's own ${R0.name} ${R0.chapter}`);
-  t(b&&[b.reflection,b.ccc.text,b.father.text,...b.haydock.map(x=>x.text)].every(x=>x.split(/\s+/).length<160),`${d}: Bible in a Year text is short retelling, no transcript-length blocks`);}}
+// 2c. More Info section (restored Dec 2 2026 to the Oct 24 shape): where / reflection / notes / prayer / questions / sources, retold, on today..+7
+{const MI=require("./data/moreinfo.json"),MF=require("./tools/moreinfo_format.js");for(const [d,h] of Object.entries(s1)){const R0=L.compute(d,site,books).reading,b=MI.chapters[R0.book+":"+R0.chapter],i=k=>h.indexOf(k);
+  t(MF.ready(b)&&i('id="more-info"')>i('id="scripture"')&&["where","reflection","notes","prayer","questions","sources"].every((k,j,A)=>i(`data-part="${k}"`)>0&&(j===0||i(`data-part="${k}"`)>i(`data-part="${A[j-1]}"`)))
+   &&h.includes("Catechism "+b.ccc.n+".")&&h.includes(`More Info &middot; ${R0.name} ${R0.chapter}`)&&!/id="biay"|id="trivia"|Bible in a Year|Fr\. Mike|Ascension Press|ascensionpress/i.test(h)&&h.includes(esc(MI.credit))&&h.includes(esc(b.reflection)),
+   `${d}: More Info ${R0.name} ${R0.chapter} (where, reflection, notes w/ CCC ${b&&b.ccc.n}${b&&b.father?" + Father":""} + Haydock, prayer question, discussion questions, sources) after scripture, no podcast material`);
+  t(b&&[b.reflection,b.ccc.text,...(b.father?[b.father.text]:[]),...b.haydock.map(x=>x.text)].every(x=>x.split(/\s+/).length<200),`${d}: More Info text is a short retelling, no transcript-length blocks`);}
+ const bad=Object.entries(MI.chapters).filter(([k,e])=>!MF.ready(e)).map(([k])=>k);t(bad.length===0,"every More Info entry in data/moreinfo.json is complete and free of podcast material"+(bad.length?" (bad: "+bad.join(", ")+")":""));
+ const cc=require("./data/moreinfo.json");t(!fs.existsSync(path.join(__dirname,"data/biay.json"))&&!fs.existsSync(path.join(__dirname,"data/trivia.json"))&&!fs.existsSync(path.join(__dirname,"tools/trivia_format.js")),"retired Bible-in-a-Year and trivia data and generator are gone");}
 // 2d. cameos (Nathan, Oct 24): only where a real stream gag matches a figure; face on that figure, no name tags, never on God/Christ/Eucharist scenes
 {const cs=scenes.flatMap(s=>(s.cameos||[]).map(c=>Object.assign({ref:s.ref,after:s.after,scene:s.scene},c))),py=fs.readFileSync(path.join(__dirname,"tools/build_collages.py"),"utf8"),files=fs.readdirSync(path.join(__dirname,"images/cameos"));
  t(scenes.every(s=>!s.cameo)&&cs.every(c=>c.gag&&c.match&&c.h<=.15&&c.cx>0&&c.cx<1&&fs.existsSync(path.join(__dirname,c.file))&&!(c.ref==="exo:3"||c.ref==="exo:6"&&c.after===10||/Christ|Jesus|Eucharist|burning bush|God reassures/i.test(c.scene)))&&!/\['tag'\]/.test(py)&&files.every(f=>cs.some(c=>c.file.endsWith("/"+f)))&&!cp.execSync("git ls-files",{cwd:__dirname}).toString().split("\n").some(f=>/01M5R|cameos\/.*\.jpe?g$/i.test(f)),`${cs.length} gag-matched cameos, no name tags, none on sacred scenes, only used cutouts shipped`);}
@@ -236,24 +236,17 @@ t(/href="https:\/\/nathanpburson.github.io\/novena\/rewind\/\?obs=1"/.test(fs.re
  t(/id="today-flag" hidden/.test(oh),other+" is not marked today");
  let onlyToday=true;for(const d of fs.readdirSync(path.join(__dirname,"day")).filter(x=>/^\d{4}-\d\d-\d\d$/.test(x))){const marked=/id="today-flag"(?! hidden)/.test(fs.readFileSync(path.join(__dirname,"day",d,"index.html"),"utf8"));if(marked!==(d===ny))onlyToday=false;}
  t(onlyToday,"only "+ny+" is marked Today");
- const TF=require("./tools/trivia_format.js"),chapters=require("./data/trivia.json").chapters;
- const block=(name,ch,entry)=>{const p=TF.ready(entry);if(!p)return "";
-  return `<section class="lu-panel" id="trivia"><div class="lu-tabhead">Trivia &middot; ${esc(name)} ${ch}</div><div class="lu-note" data-part="background"><b>Background</b><ul>${p.background.map(x=>"<li>"+esc(x)+"</li>").join("")}</ul></div><div class="lu-note" data-part="questions"><b>Discussion Questions</b><ol>${p.questions.map(x=>"<li>"+esc(x)+"</li>").join("")}</ol></div></section>`;};
- const sample={background:["One detail.","Two detail.","Three detail."],questions:["What do you see?","Where does this lead?"]};
- t(TF.ready({items:["a","b","c"]})===null&&TF.ready({background:["a","b"],questions:["Q?","Q?"]})===null&&TF.html(sample,"Exodus",13,esc)===block("Exodus",13,sample),"trivia generator accepts only background details plus discussion questions");
- let tr=true,seen=0,quoted=true;for(const d of fs.readdirSync(path.join(__dirname,"day")).filter(x=>/^\d{4}-\d\d-\d\d$/.test(x))){const h=fs.readFileSync(path.join(__dirname,"day",d,"index.html"),"utf8"),r=L.compute(d,site,books);
-  const entry=chapters[r.reading.book+":"+r.reading.chapter],html=block(r.reading.name,r.reading.chapter,entry);
-  const at=h.indexOf('id="trivia"'),sec=at<0?"":h.slice(at,h.indexOf("</section>",at)),after=at<0?"":h.slice(h.indexOf("</section>",at)+10).split("<script")[0];
-  const cpdv=fs.readFileSync(path.join(__dirname,"bible/cpdv",r.reading.book+".json"),"utf8");
-  const verses=JSON.parse(cpdv).chapters[r.reading.chapter-1].join("\n");
-  if(entry) for(const q of [...entry.background.join("\n").matchAll(/“([^”]+)”/g)].map(m=>m[1])) if(!verses.includes(q)) quoted=false;
-  if(!(TF.ready(entry)&&h.includes(html)&&sec.includes('data-part="background"')&&sec.includes('data-part="questions"')&&at>h.indexOf('id="scripture"')&&h.lastIndexOf('id="trivia"')>h.lastIndexOf('id="biay"')&&!/<section[\s>]/.test(after)&&(h.match(/<section class="lu-panel" id="trivia">/g)||[]).length===1&&!sec.includes('<ul class="lu-list">')))tr=false;else seen++;}
- t(tr&&quoted&&seen>=1,"trivia on every day page is background (3–4) plus discussion questions (2–3), last, headed Trivia · book chapter, with CPDV quotes ("+seen+" pages)");
+ // More Info is the last panel on every day page, headed "More Info · Book N", and matches that day's chapter
+ const MI2=require("./data/moreinfo.json"),MF2=require("./tools/moreinfo_format.js");
+ let mi=true,seen=0;for(const d of fs.readdirSync(path.join(__dirname,"day")).filter(x=>/^\d{4}-\d\d-\d\d$/.test(x))){const h=fs.readFileSync(path.join(__dirname,"day",d,"index.html"),"utf8"),r=L.compute(d,site,books),entry=MI2.chapters[r.reading.book+":"+r.reading.chapter];
+  const at=h.indexOf('id="more-info"'),after=at<0?"":h.slice(h.indexOf("</section>",at)+10).split("<script")[0];
+  if(!(MF2.ready(entry)&&at>h.indexOf('id="scripture"')&&h.includes(`More Info &middot; ${r.reading.name} ${r.reading.chapter}`)&&!/<section[\s>]/.test(after)&&(h.match(/<section class="lu-panel" id="more-info">/g)||[]).length===1&&!/id="trivia"|id="biay"/.test(h)))mi=false;else seen++;}
+ t(mi&&seen>=1,"More Info on every day page, last, once, headed More Info · book chapter, no Trivia or Bible in a Year panel ("+seen+" pages)");
  let windowOk=true;for(let d=ny;d<=last;d=L.addDays(d,1)){const h=fs.readFileSync(path.join(__dirname,"day",d,"index.html"),"utf8"),r=L.compute(d,site,books);
-  if(!h.includes(block(r.reading.name,r.reading.chapter,chapters[r.reading.book+":"+r.reading.chapter])))windowOk=false;}
- t(windowOk,"trivia section is last content on each day through the Tuesday refill ("+ny+" to "+last+") and matches that day's chapter");
+  if(!h.includes(`More Info &middot; ${r.reading.name} ${r.reading.chapter}`))windowOk=false;}
+ t(windowOk,"More Info is on each day through the Tuesday refill ("+ny+" to "+last+") and matches that day's chapter");
  const nf=fs.readFileSync(path.join(__dirname,"tools/nightly_fill.js"),"utf8");
- t(/trivia_format/.test(nf)&&/triviaReady\(/.test(nf)&&/break/.test(nf),"nightly fill will not plan a day that lacks background plus discussion questions");
+ t(/moreinfo_format/.test(nf)&&/moreInfoReady\(/.test(nf)&&/break/.test(nf)&&!/reused:true/.test(nf),"nightly fill will not plan a day that lacks a complete More Info entry or its own art, and never clones another chapter's collage");
  const allEps=require("./data/episodes.json").episodes,ep=allEps.find(e=>e.id==="3A509tCcfCw"),lead=allEps.find(e=>e.id==="oQA8JcV-YgM");
  const eh=fs.readFileSync(path.join(__dirname,"episodes/169/index.html"),"utf8"),home=fs.readFileSync(path.join(__dirname,"index.html"),"utf8"),dayh=fs.readFileSync(path.join(__dirname,"day/2026-11-07/index.html"),"utf8"),epi=fs.readFileSync(path.join(__dirname,"episodes/index.html"),"utf8");
  const embed='src="https://www.youtube.com/embed/3A509tCcfCw"';
