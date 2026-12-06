@@ -1,20 +1,47 @@
 {
-  "_comment": "Nine-night novena to St. Jude Thaddeus, St. Pio of Pietrelcina, and St. Joan of Arc, prayed side by side. Nathan asked Dec 6 2026 that these be added to the nightly prayers. Day 1 = 2026-12-06, Day 9 = 2026-12-14; does not loop. Intentions are general and plural, for all of us lost sheep; no private names. St. Jude opening prayer: traditional public-domain form long used on holy cards and in older manuals; the old 'here make your request' line is pointed to the general intention above (a pastoral note, not a change of doctrine). St. Pio opening prayer: 'Stay with me, Lord' (Rimanete con me, Signore), composed by St. Pio of Pietrelcina; English translation in common public devotion, credited to him. St. Joan opening prayer: original to this site, in the traditional style. Closing Our Father, Hail Mary, and Glory Be use the wording already on this site (data/content.json).",
+  "_comment": "Nine-night novena to St. Jude Thaddeus, St. Pio of Pietrelcina, St. Joan of Arc, and St. Thomas the Apostle, prayed side by side. Nathan asked Dec 6 2026 that Jude, Pio, and Joan be added to the nightly prayers, and later the same day that St. Thomas be added for all who struggle with faith and doubt. Day 1 = 2026-12-06, Day 9 = 2026-12-14; does not loop. Intentions are general and plural, for all of us lost sheep; no private names. St. Jude opening prayer: traditional public-domain form long used on holy cards and in older manuals; the old 'here make your request' line is pointed to the general intention above (a pastoral note, not a change of doctrine). St. Pio opening prayer: 'Stay with me, Lord' (Rimanete con me, Signore), composed by St. Pio of Pietrelcina; English translation in common public devotion, credited to him. St. Joan opening prayer: original to this site, in the traditional style. St. Thomas opening prayer: original to this site, in the traditional style, drawn from John 20:24–29. Closing Our Father, Hail Mary, and Glory Be use the wording already on this site (data/content.json).",
   "startDate": "2026-12-06",
   "endDate": "2026-12-14",
-  "title": "Novena to St. Jude, St. Pio, and St. Joan of Arc",
-  "intro": "For nine nights, from December 6 through December 14, 2026, we pray these three novenas side by side. Each night we say one opening prayer to each saint, then an Our Father, Hail Mary, and Glory Be. The intentions are general, for all of us lost sheep.",
+  "title": "Novena to St. Jude, St. Pio, St. Joan of Arc, and St. Thomas",
+  "intro": "For nine nights, from December 6 through December 14, 2026, we pray these four novenas side by side. Each night we say one opening prayer to each saint, then an Our Father, Hail Mary, and Glory Be. The intentions are general, for all of us lost sheep.",
   "intentionNote": "Wherever a prayer leaves a request, we offer the intention named under that saint, for all of us.",
   "days": [
-    {"date": "2026-12-06", "focus": "We ask especially for the grace of faith, that we may trust God when the way is dark."},
-    {"date": "2026-12-07", "focus": "We ask especially for the grace of hope, that no cause be thought too lost for His mercy."},
-    {"date": "2026-12-08", "focus": "We ask especially for the grace of charity, that we may love God and our neighbor."},
-    {"date": "2026-12-09", "focus": "We ask especially for the grace of courage, that we may do the will of God without fear."},
-    {"date": "2026-12-10", "focus": "We ask especially for the grace of patience, that we may wait on the Lord."},
-    {"date": "2026-12-11", "focus": "We ask especially for the grace of trust: to pray, to hope, and not to worry."},
-    {"date": "2026-12-12", "focus": "We ask especially for purity of heart, that we may be faithful and true."},
-    {"date": "2026-12-13", "focus": "We ask especially for perseverance, that we may finish the work God has given us."},
-    {"date": "2026-12-14", "focus": "We give thanks for prayers heard, and for the intercession of these saints."}
+    {
+      "date": "2026-12-06",
+      "focus": "We ask especially for the grace of faith, that we may trust God when the way is dark."
+    },
+    {
+      "date": "2026-12-07",
+      "focus": "We ask especially for the grace of hope, that no cause be thought too lost for His mercy."
+    },
+    {
+      "date": "2026-12-08",
+      "focus": "We ask especially for the grace of charity, that we may love God and our neighbor."
+    },
+    {
+      "date": "2026-12-09",
+      "focus": "We ask especially for the grace of courage, that we may do the will of God without fear."
+    },
+    {
+      "date": "2026-12-10",
+      "focus": "We ask especially for the grace of patience, that we may wait on the Lord."
+    },
+    {
+      "date": "2026-12-11",
+      "focus": "We ask especially for the grace of trust: to pray, to hope, and not to worry."
+    },
+    {
+      "date": "2026-12-12",
+      "focus": "We ask especially for purity of heart, that we may be faithful and true."
+    },
+    {
+      "date": "2026-12-13",
+      "focus": "We ask especially for perseverance, that we may finish the work God has given us."
+    },
+    {
+      "date": "2026-12-14",
+      "focus": "We give thanks for prayers heard, and for the intercession of these saints."
+    }
   ],
   "novenas": [
     {
@@ -62,6 +89,17 @@
         "Saint Joan of Arc, faithful servant of God, who listened to the saints and obeyed the Lord even unto death, pray for us. You were courageous without hatred, honest without fear, and loyal to Jesus and His Church. Obtain for us the same courage, honesty, and faithfulness. Help us to do the will of God, to finish the work He has given us, and to trust Him completely. Saint Joan of Arc, pray for us. Amen."
       ],
       "source": "Original to this site, in the traditional style."
+    },
+    {
+      "id": "thomas",
+      "title": "St. Thomas the Apostle",
+      "intention": "For all who struggle with faith and doubt, that Jesus, out of His abundant mercy, may show us too the wounds of His hands, as He did for Thomas.",
+      "openingTitle": "Opening Prayer to St. Thomas",
+      "opening": [
+        "Saint Thomas the Apostle, who doubted and then believed, pray for us. When the risen Lord stood among the Twelve, He said to you, “Put your finger here, and see my hands.” Out of His abundant mercy, may Jesus show us too the wounds of His hands, we who struggle with faith and doubt. Obtain for us a living faith, that we may confess with you, “My Lord and my God.” Blessed are those who have not seen and yet believe. Amen.",
+        "St. Thomas, pray for us."
+      ],
+      "source": "Original to this site, in the traditional style, drawn from John 20:24–29."
     }
   ]
 }

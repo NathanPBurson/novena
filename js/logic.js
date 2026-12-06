@@ -43,7 +43,7 @@
   // Mary, Undoer of Knots: continual 9-day novena. Day 1 = 2026-11-29, loops forever; null before the start date.
   var KNOTS_START = "2026-11-29";
   function knotsDay(date) { var k = diffDays(KNOTS_START, date); return k < 0 ? null : k % 9 + 1; }
-  // St. Jude, St. Pio, and St. Joan of Arc: nine nights only. Day 1 = 2026-12-06, Day 9 = 2026-12-14; null outside that window (does not loop).
+  // St. Jude, St. Pio, St. Joan of Arc, and St. Thomas: nine nights only. Day 1 = 2026-12-06, Day 9 = 2026-12-14; null outside that window (does not loop).
   var SAINTS_NOVENA_START = "2026-12-06";
   var SAINTS_NOVENA_END = "2026-12-14";
   function saintsNovenaDay(date) { var k = diffDays(SAINTS_NOVENA_START, date); return (k < 0 || k > 8) ? null : k + 1; }
