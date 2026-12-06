@@ -35,7 +35,7 @@ const knotsBox=T=>{const n=T.knotsDay;if(!KN||!n)return "";return `<section clas
   prs("Meditation for Day "+n,KN.days[n-1])+prs(KN.closingTitle,KN.closing)+pr("End: Sign of the Cross",KN.sign)+`</section>`};
 const SN=fs.existsSync(path.join(R,"data/saints_novena.json"))?J("data/saints_novena.json"):null;
 const saintsNovenaBox=T=>{const n=T.saintsNovenaDay;if(!SN||!n)return "";const day=SN.days[n-1],P=C.prayers;
-  let h=`<section class="lu-panel" id="saints-novena"><div class="lu-tabhead">${esc(SN.title)} &middot; Day ${n} of 9 &middot; ${esc(fmt(day.date))}</div>`+
+  let h=`<section class="lu-panel" id="saints-novena"><div class="lu-tabhead">${esc(SN.title)} &middot; Day ${n} of 9 &middot; ${esc(fmt(T.date))}</div>`+
     `<p class="lu-muted">${esc(SN.intro)}</p><p class="lu-muted"><b>Today:</b> ${esc(day.focus)}</p>`+(SN.intentionNote?`<p class="lu-muted">${esc(SN.intentionNote)}</p>`:"")+
     pr("Begin: Sign of the Cross",P.sign);
   SN.novenas.forEach(nv=>{

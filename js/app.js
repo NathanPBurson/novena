@@ -17,7 +17,7 @@ function knotsSec(T){var n=T.knotsDay;if(!KN||!n)return "";function ps(t,xs){ret
     '<details><summary>All nine days of the Undoer of Knots Novena</summary>'+KN.days.map(function(t,i){return ps("Day "+(i+1),t)}).join("")+'</details>'}
 function saintsNovenaSec(T){var n=T.saintsNovenaDay;if(!SN||!n)return "";var day=SN.days[n-1],P=C.prayers;
   function ps(t,xs){return '<div class="prayer"><h4>'+esc(t)+'</h4>'+xs.map(function(x){return '<p>'+esc(x)+'</p>'}).join("")+'</div>'}
-  var h='<div class="sec" id="saints-novena">'+esc(SN.title)+' &middot; Day '+n+' of 9 &middot; '+esc(fmt(day.date))+'</div>'+
+  var h='<div class="sec" id="saints-novena">'+esc(SN.title)+' &middot; Day '+n+' of 9 &middot; '+esc(fmt(T.date))+'</div>'+
     '<p class="muted">'+esc(SN.intro)+'</p><p class="muted"><b>Today:</b> '+esc(day.focus)+'</p>'+(SN.intentionNote?'<p class="muted">'+esc(SN.intentionNote)+'</p>':'')+
     pr("Begin: Sign of the Cross",P.sign);
   SN.novenas.forEach(function(nv){

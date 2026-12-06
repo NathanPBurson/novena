@@ -43,10 +43,9 @@
   // Mary, Undoer of Knots: continual 9-day novena. Day 1 = 2026-11-29, loops forever; null before the start date.
   var KNOTS_START = "2026-11-29";
   function knotsDay(date) { var k = diffDays(KNOTS_START, date); return k < 0 ? null : k % 9 + 1; }
-  // St. Jude, St. Pio, St. Joan of Arc, and St. Thomas: nine nights only. Day 1 = 2026-12-06, Day 9 = 2026-12-14; null outside that window (does not loop).
+  // St. Jude, St. Pio, St. Joan of Arc, and St. Thomas: continual 9-day novena. Day 1 = 2026-12-06, loops forever; null before the start date.
   var SAINTS_NOVENA_START = "2026-12-06";
-  var SAINTS_NOVENA_END = "2026-12-14";
-  function saintsNovenaDay(date) { var k = diffDays(SAINTS_NOVENA_START, date); return (k < 0 || k > 8) ? null : k + 1; }
+  function saintsNovenaDay(date) { var k = diffDays(SAINTS_NOVENA_START, date); return k < 0 ? null : k % 9 + 1; }
   function psalmNabre(e) { return e <= 8 ? e : e === 9 ? 9 : e >= 10 && e <= 112 ? e + 1 : e === 113 ? 114 : e === 114 || e === 115 ? 116 : e >= 116 && e <= 145 ? e + 1 : e === 146 || e === 147 ? 147 : e; }
   function nabreLink(bk, ch) {
     var intro = "https://bible.usccb.org/bible/" + bk.usccb + "/0";
@@ -75,6 +74,6 @@
     var m = Math.floor(ms / 6e4), d = Math.floor(m / 1440), h = Math.floor(m % 1440 / 60);
     return "in " + (d ? d + "d " : "") + h + "h " + (m % 60) + "m";
   }
-  var api = { nextStream: nextStream, streamForToday: streamForToday, countdown: countdown, ROLLOVER_HOURS: ROLLOVER_HOURS, todayNY: todayNY, compute: compute, addDays: addDays, diffDays: diffDays, nabreLink: nabreLink, knotsDay: knotsDay, KNOTS_START: KNOTS_START, saintsNovenaDay: saintsNovenaDay, SAINTS_NOVENA_START: SAINTS_NOVENA_START, SAINTS_NOVENA_END: SAINTS_NOVENA_END };
+  var api = { nextStream: nextStream, streamForToday: streamForToday, countdown: countdown, ROLLOVER_HOURS: ROLLOVER_HOURS, todayNY: todayNY, compute: compute, addDays: addDays, diffDays: diffDays, nabreLink: nabreLink, knotsDay: knotsDay, KNOTS_START: KNOTS_START, saintsNovenaDay: saintsNovenaDay, SAINTS_NOVENA_START: SAINTS_NOVENA_START };
   if (typeof module !== "undefined") module.exports = api; else root.NovenaLogic = api;
 })(this);

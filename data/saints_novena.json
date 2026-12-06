@@ -1,9 +1,8 @@
 {
-  "_comment": "Nine-night novena to St. Jude Thaddeus, St. Pio of Pietrelcina, St. Joan of Arc, and St. Thomas the Apostle, prayed side by side. Nathan asked Dec 6 2026 that Jude, Pio, and Joan be added to the nightly prayers, and later the same day that St. Thomas be added for all who struggle with faith and doubt. Day 1 = 2026-12-06, Day 9 = 2026-12-14; does not loop. Intentions are general and plural, for all of us lost sheep; no private names. St. Jude opening prayer: traditional public-domain form long used on holy cards and in older manuals; the old 'here make your request' line is pointed to the general intention above (a pastoral note, not a change of doctrine). St. Pio opening prayer: 'Stay with me, Lord' (Rimanete con me, Signore), composed by St. Pio of Pietrelcina; English translation in common public devotion, credited to him. St. Joan opening prayer: original to this site, in the traditional style. St. Thomas opening prayer: original to this site, in the traditional style, drawn from John 20:24–29. Closing Our Father, Hail Mary, and Glory Be use the wording already on this site (data/content.json).",
+  "_comment": "Continual nine-night novena to St. Jude Thaddeus, St. Pio of Pietrelcina, St. Joan of Arc, and St. Thomas the Apostle, prayed side by side, in the same way as the Mary, Undoer of Knots novena. Nathan asked Dec 6 2026 that Jude, Pio, and Joan be added to the nightly prayers, and later the same day that St. Thomas be added for all who struggle with faith and doubt. That same evening (Dec 6 2026, 5:47 PM ET) he asked that all of these be kept as permanent devotions, like the Undoer of Knots novena. Day 1 = 2026-12-06, loops every 9 days forever (Dec 14 is the first Day 9; Dec 15 is Day 1 again); null before the start date. days[].date marks the first cycle only, as a reference; the page shows the actual calendar date. Intentions are general and plural, for all of us lost sheep; no private names. St. Jude opening prayer: traditional public-domain form long used on holy cards and in older manuals; the old 'here make your request' line is pointed to the general intention above (a pastoral note, not a change of doctrine). St. Pio opening prayer: 'Stay with me, Lord' (Rimanete con me, Signore), composed by St. Pio of Pietrelcina; English translation in common public devotion, credited to him. St. Joan opening prayer: original to this site, in the traditional style. St. Thomas opening prayer: original to this site, in the traditional style, drawn from John 20:24–29. Closing Our Father, Hail Mary, and Glory Be use the wording already on this site (data/content.json).",
   "startDate": "2026-12-06",
-  "endDate": "2026-12-14",
   "title": "Novena to St. Jude, St. Pio, St. Joan of Arc, and St. Thomas",
-  "intro": "For nine nights, from December 6 through December 14, 2026, we pray these four novenas side by side. Each night we say one opening prayer to each saint, then an Our Father, Hail Mary, and Glory Be. The intentions are general, for all of us lost sheep.",
+  "intro": "Starting December 6, 2026, we pray these four novenas side by side, continually, in a nine-night cycle — the same way we pray the novena to Mary, Undoer of Knots. Each night we say one opening prayer to each saint, then an Our Father, Hail Mary, and Glory Be. The intentions are general, for all of us lost sheep.",
   "intentionNote": "Wherever a prayer leaves a request, we offer the intention named under that saint, for all of us.",
   "days": [
     {
@@ -101,5 +100,6 @@
       ],
       "source": "Original to this site, in the traditional style, drawn from John 20:24–29."
     }
-  ]
+  ],
+  "loop": true
 }
