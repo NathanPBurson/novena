@@ -1,0 +1,67 @@
+{
+  "_comment": "Nine-night novena to St. Jude Thaddeus, St. Pio of Pietrelcina, and St. Joan of Arc, prayed side by side. Nathan asked Dec 6 2026 that these be added to the nightly prayers. Day 1 = 2026-12-06, Day 9 = 2026-12-14; does not loop. Intentions are general and plural, for all of us lost sheep; no private names. St. Jude opening prayer: traditional public-domain form long used on holy cards and in older manuals; the old 'here make your request' line is pointed to the general intention above (a pastoral note, not a change of doctrine). St. Pio opening prayer: 'Stay with me, Lord' (Rimanete con me, Signore), composed by St. Pio of Pietrelcina; English translation in common public devotion, credited to him. St. Joan opening prayer: original to this site, in the traditional style. Closing Our Father, Hail Mary, and Glory Be use the wording already on this site (data/content.json).",
+  "startDate": "2026-12-06",
+  "endDate": "2026-12-14",
+  "title": "Novena to St. Jude, St. Pio, and St. Joan of Arc",
+  "intro": "For nine nights, from December 6 through December 14, 2026, we pray these three novenas side by side. Each night we say one opening prayer to each saint, then an Our Father, Hail Mary, and Glory Be. The intentions are general, for all of us lost sheep.",
+  "intentionNote": "Wherever a prayer leaves a request, we offer the intention named under that saint, for all of us.",
+  "days": [
+    {"date": "2026-12-06", "focus": "We ask especially for the grace of faith, that we may trust God when the way is dark."},
+    {"date": "2026-12-07", "focus": "We ask especially for the grace of hope, that no cause be thought too lost for His mercy."},
+    {"date": "2026-12-08", "focus": "We ask especially for the grace of charity, that we may love God and our neighbor."},
+    {"date": "2026-12-09", "focus": "We ask especially for the grace of courage, that we may do the will of God without fear."},
+    {"date": "2026-12-10", "focus": "We ask especially for the grace of patience, that we may wait on the Lord."},
+    {"date": "2026-12-11", "focus": "We ask especially for the grace of trust: to pray, to hope, and not to worry."},
+    {"date": "2026-12-12", "focus": "We ask especially for purity of heart, that we may be faithful and true."},
+    {"date": "2026-12-13", "focus": "We ask especially for perseverance, that we may finish the work God has given us."},
+    {"date": "2026-12-14", "focus": "We give thanks for prayers heard, and for the intercession of these saints."}
+  ],
+  "novenas": [
+    {
+      "id": "jude",
+      "title": "St. Jude Thaddeus, Patron of Hopeless Causes",
+      "intention": "For all hopeless causes, and for all who are despairing or in need of hope.",
+      "openingTitle": "Opening Prayer to St. Jude",
+      "opening": [
+        "Most holy Apostle, St. Jude, faithful servant and friend of Jesus, the Church honors and invokes you universally as the patron of hopeless cases, of things almost despaired of. Pray for me, I am so helpless and alone. Intercede with God for me that He bring visible and speedy help where help is almost despaired of. Come to my assistance in this great need, that I may receive the consolation and help of heaven in all my necessities, tribulations, and sufferings, particularly — (here we offer the intention above) — and that I may praise God with you and all the elect forever. I promise, O blessed St. Jude, to be ever mindful of this great favor, to always honor you as my special and powerful patron, and to gratefully encourage devotion to you. Amen.",
+        "St. Jude, pray for us."
+      ],
+      "source": "Traditional prayer to St. Jude Thaddeus, long in public Catholic use. The request line is offered for the general intention named above."
+    },
+    {
+      "id": "pio",
+      "title": "St. Pio of Pietrelcina",
+      "intention": "For the grace to pray, hope, and not worry, and for all who suffer.",
+      "openingTitle": "Stay with me, Lord",
+      "opening": [
+        "Stay with me, Lord, for it is necessary to have You present so that I do not forget You. You know how easily I abandon You.",
+        "Stay with me, Lord, because I am weak and I need Your strength, that I may not fall so often.",
+        "Stay with me, Lord, for You are my life, and without You I am without fervor.",
+        "Stay with me, Lord, for You are my light, and without You I am in darkness.",
+        "Stay with me, Lord, to show me Your will.",
+        "Stay with me, Lord, so that I hear Your voice and follow You.",
+        "Stay with me, Lord, for I desire to love You very much and always be in Your company.",
+        "Stay with me, Lord, if You wish me to be faithful to You.",
+        "Stay with me, Lord, for as poor as my soul is, I want it to be a nest of love for You.",
+        "Stay with me, Jesus, for it is getting late and the day is coming to a close, and life passes; death, judgment, eternity approaches. It is necessary to renew my strength, so that I will not stop along the way, and for that I need You. It is getting late and death approaches. I fear the darkness, the temptations, the dryness, the cross, the sorrows. O how I need You, my Jesus, in this night of exile!",
+        "Stay with me tonight, Jesus, in life with all its dangers. I need You.",
+        "Let me recognize You as Your disciples did at the breaking of the bread, so that the Eucharistic Communion be the Light which disperses the darkness, the force which sustains me, the unique joy of my heart.",
+        "Stay with me, Lord, because at the hour of my death I want to remain one with You, and if not by Communion, at least by grace and love.",
+        "Stay with me, Jesus, I do not ask for divine consolation, because I do not merit it, but I do ask for the gift of Your Presence, oh yes, I ask this of You!",
+        "Stay with me, Lord, for it is You alone I look for, Your Love, Your Grace, Your Will, Your Heart, Your Spirit, because I love You and ask no other reward but to love You more and more.",
+        "With a firm love, I will love You with all my heart while on earth and continue to love You perfectly during all eternity. Amen."
+      ],
+      "source": "Composed by St. Pio of Pietrelcina (\"Stay with me, Lord\"; Rimanete con me, Signore). English translation in common public devotion."
+    },
+    {
+      "id": "joan",
+      "title": "St. Joan of Arc",
+      "intention": "For courage, honesty, and faithfulness, and that we may stand firm without hatred.",
+      "openingTitle": "Opening Prayer to St. Joan of Arc",
+      "opening": [
+        "Saint Joan of Arc, faithful servant of God, who listened to the saints and obeyed the Lord even unto death, pray for us. You were courageous without hatred, honest without fear, and loyal to Jesus and His Church. Obtain for us the same courage, honesty, and faithfulness. Help us to do the will of God, to finish the work He has given us, and to trust Him completely. Saint Joan of Arc, pray for us. Amen."
+      ],
+      "source": "Original to this site, in the traditional style."
+    }
+  ]
+}

@@ -33,6 +33,19 @@ const knotsBox=T=>{const n=T.knotsDay;if(!KN||!n)return "";return `<section clas
   `<p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(KN.intention)}</i></p><p class="lu-muted">${esc(KN.intentionNote)}</p>`+
   pr("Begin: Sign of the Cross",KN.sign)+pr("Act of Contrition",KN.contrition)+`<p class="lu-muted">${esc(KN.rosaryNote)}</p>`+
   prs("Meditation for Day "+n,KN.days[n-1])+prs(KN.closingTitle,KN.closing)+pr("End: Sign of the Cross",KN.sign)+`</section>`};
+const SN=fs.existsSync(path.join(R,"data/saints_novena.json"))?J("data/saints_novena.json"):null;
+const saintsNovenaBox=T=>{const n=T.saintsNovenaDay;if(!SN||!n)return "";const day=SN.days[n-1],P=C.prayers;
+  let h=`<section class="lu-panel" id="saints-novena"><div class="lu-tabhead">${esc(SN.title)} &middot; Day ${n} of 9 &middot; ${esc(fmt(day.date))}</div>`+
+    `<p class="lu-muted">${esc(SN.intro)}</p><p class="lu-muted"><b>Today:</b> ${esc(day.focus)}</p>`+(SN.intentionNote?`<p class="lu-muted">${esc(SN.intentionNote)}</p>`:"")+
+    pr("Begin: Sign of the Cross",P.sign);
+  SN.novenas.forEach(nv=>{
+    h+=`<h3 class="lu-step" data-saint-novena="${esc(nv.id)}">${esc(nv.title)}</h3>`+
+      `<p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(nv.intention)}</i></p>`+
+      prs(nv.openingTitle,nv.opening)+(nv.source?`<p class="lu-muted">${esc(nv.source)}</p>`:"")+
+      pr("Our Father",P.ourFather)+pr("Hail Mary",P.hailMary)+pr("Glory Be",P.glory);
+  });
+  h+=pr("End: Sign of the Cross",P.sign)+`</section>`;
+  return h};
 function credit(t){const m=ART[t],c=CR[t]||{};return `<li><b>${esc(c.title||m.title)}</b> &mdash; ${esc(c.artist||m.artist)}${c.date?" ("+esc(c.date)+")":""} &middot; ${esc(m.license)} &middot; <a href="${esc(m.source)}" rel="noopener">source</a></li>`}
 function imgv(f){const p=path.join(R,f);return f+(fs.existsSync(p)?"?v="+require("crypto").createHash("sha1").update(fs.readFileSync(p)).digest("hex").slice(0,10):"")}
 const MI=fs.existsSync(path.join(R,"data/moreinfo.json"))?J("data/moreinfo.json"):{chapters:{}};
@@ -123,7 +136,7 @@ ${active?`<p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(i
   h+=`<p><a class="lu-btn gold" href="../../novena/#pray">Novena section &raquo;</a></p></section>`;
   if(active)h+=`<section class="lu-panel" id="surrender"><div class="lu-tabhead">Surrender Novena (Don Dolindo Ruotolo) &middot; Day ${T.surrenderDay} of 9</div>`+pr("Day "+T.surrenderDay,C.surrender[T.surrenderDay-1])+pr("Ten times",C.surrenderRefrain)+pr("To Our Lady",C.surrenderMarian)+`</section>`;
   else h+=`<section class="lu-panel" id="surrender"><div class="lu-tabhead">Surrender Novena</div><p>${T.status==="done"?"The 54 day novena is finished. Deo gratias! You may begin the Surrender Novena again at any time:":""}</p>`+pr("Day 1",C.surrender[0])+pr("Ten times",C.surrenderRefrain)+`</section>`;
-  h+=knotsBox(T);
+  h+=knotsBox(T)+saintsNovenaBox(T);
   // ---- 2. SCRIPTURE SECOND ----
   h+=`<section class="lu-panel" id="scripture"><div class="lu-tabhead">Scripture &middot; ${esc(r.name)} ${r.chapter} (CPDV)</div><p><a class="lu-btn blue" href="${nl.url}" rel="noopener">Read ${esc(r.name)} ${r.chapter} in the NABRE &rarr;</a></p>${nl.note?`<p class="lu-muted">${esc(nl.note)}</p>`:""}<p class="lu-verses">${vh}</p>${rf&&!MI.chapters[r.book+":"+r.chapter]?`<div class="lu-note"><b>Reflection</b><p>${esc(rf.reflection)}</p><ol>${rf.questions.map(q=>"<li>"+esc(q)+"</li>").join("")}</ol></div>`:""}</section>`+moreInfo(r.book+":"+r.chapter,r.name,r.chapter);
   h+=`<script src="${root}js/logic.js?v=${GV}"></script><script>(function(){var p=document.querySelector("main [data-date]"),f=document.getElementById("today-flag");if(!p||!f||!window.NovenaLogic)return;if(p.getAttribute("data-date")===NovenaLogic.todayNY())f.removeAttribute("hidden");else f.setAttribute("hidden","");})();</script>`;
