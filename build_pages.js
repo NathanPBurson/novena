@@ -33,6 +33,17 @@ const knotsBox=T=>{const n=T.knotsDay;if(!KN||!n)return "";return `<section clas
   `<p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(KN.intention)}</i></p><p class="lu-muted">${esc(KN.intentionNote)}</p>`+
   pr("Begin: Sign of the Cross",KN.sign)+pr("Act of Contrition",KN.contrition)+`<p class="lu-muted">${esc(KN.rosaryNote)}</p>`+
   prs("Meditation for Day "+n,KN.days[n-1])+prs(KN.closingTitle,KN.closing)+pr("End: Sign of the Cross",KN.sign)+`</section>`};
+// Nathan (live, Dec 9 2026 ~1:40 AM ET): "shouldn't those prayers be before our first three mysteries, then after our third mystery and then after a fifth"
+// -> Mary, Undoer of Knots novena, split by its own steps (data/undoer_knots.json "steps"): Sign of the Cross + Act of Contrition before Decade 1;
+//    meditation for the day after Decade 3; closing Prayer to Mary, Undoer of Knots after Decade 5. Same text, moved only. Current + future day pages (>= 2026-12-08).
+const KNOTS_INTERLEAVE_FROM="2026-12-08";
+const knotsParts=T=>{const n=T.knotsDay;if(!KN||!n)return null;
+  const head=`<div class="lu-tabhead">${esc(KN.title)} &middot; Day ${n} of 9</div>`+`<p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(KN.intention)}</i></p><p class="lu-muted">${esc(KN.intentionNote)}</p>`;
+  return {
+    open:`<div class="lu-note knots-part" id="undoer-knots" data-knots-part="before-decade-1">`+head+pr("Begin: Sign of the Cross",KN.sign)+pr("Act of Contrition",KN.contrition)+`<p class="lu-muted">${esc(KN.rosaryNote)}</p></div>`,
+    mid:`<div class="lu-note knots-part" data-knots-part="after-decade-3">`+prs("Meditation for Day "+n,KN.days[n-1])+`</div>`,
+    close:`<div class="lu-note knots-part" data-knots-part="after-decade-5">`+prs(KN.closingTitle,KN.closing)+pr("End: Sign of the Cross",KN.sign)+`</div>`};
+};
 const SN=fs.existsSync(path.join(R,"data/saints_novena.json"))?J("data/saints_novena.json"):null;
 const saintsNovenaBox=T=>{const n=T.saintsNovenaDay;if(!SN||!n)return "";const day=SN.days[n-1],P=C.prayers;
   let h=`<section class="lu-panel" id="saints-novena"><div class="lu-tabhead">${esc(SN.title)} &middot; Day ${n} of 9 &middot; ${esc(fmt(T.date))}</div>`+
@@ -134,16 +145,20 @@ ${active?`<p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(i
 <h3 class="lu-step" data-step="opening">Opening</h3>`.replace('<h3',rosaryArt(date,T.mystery)+'<h3')+pr("The Sign of the Cross",P.sign)+
    (active?`<div class="novena-offering" data-phase="${T.phase}">`+pr(pet?"Novena Opening Offering (in Petition)":"Novena Opening Offering (in Thanksgiving)",fill(pet?NT.petitionOffering:NT.thanksOffering))+`</div>`:"")+(date>="2026-10-24"?intentionsBox():"")+knotsIntentionsBox(date)+
    pr("The Apostles\u2019 Creed",P.creed)+pr("Our Father",P.ourFather)+pr("Hail Mary (three times, for faith, hope and charity)",P.hailMary)+tail;
+  const KP=(date>=KNOTS_INTERLEAVE_FROM)?knotsParts(T):null;
   m.decades.forEach((d,i)=>{const rd=C.mysteryReadings[T.mystery][i];
+    if(KP&&i===0)h+=KP.open;
     h+=`<h3 class="lu-step" data-step="decade">Decade ${i+1} &middot; ${esc(d.title)}</h3><p class="lu-muted">Fruit: ${esc(d.fruit)} &middot; ${esc(rd.reading)}</p><p>${esc(d.meditation)}</p>`+pr("Our Father",P.ourFather)+hm10+tail+
-    (active?`<div class="novena-decade" data-phase="${T.phase}">`+pr(pet?"Binding the bouquet (in Petition)":"Binding the bouquet (in Thanksgiving)",fill(pet?NT.petitionDecade:NT.thanksDecade))+`</div>`:"");});
+    (active?`<div class="novena-decade" data-phase="${T.phase}">`+pr(pet?"Binding the bouquet (in Petition)":"Binding the bouquet (in Thanksgiving)",fill(pet?NT.petitionDecade:NT.thanksDecade))+`</div>`:"");
+    if(KP&&i===2)h+=KP.mid;
+    if(KP&&i===4)h+=KP.close;});
   h+=`<h3 class="lu-step" data-step="closing">Closing</h3>`+pr("Spiritual Communion",NT.spiritualCommunion)+
    (active?`<div class="novena-closing" data-phase="${T.phase}">`+pr(pet?"Closing Prayer in Petition":"Closing Prayer in Thanksgiving",fill(pet?NT.petitionClosing:NT.thanksClosing))+`</div>`:"")+
    pr("Hail, Holy Queen",P.hailHolyQueen)+pr("Versicle",P.versicle)+pr("Let us pray",P.collect)+(date>="2026-10-24"&&SA?closingPrayers(date):purityBox())+pr("The Sign of the Cross",P.sign)+complineBox(date);
   h+=`<p><a class="lu-btn gold" href="../../novena/#pray">Novena section &raquo;</a></p></section>`;
   if(active)h+=`<section class="lu-panel" id="surrender"><div class="lu-tabhead">Surrender Novena (Don Dolindo Ruotolo) &middot; Day ${T.surrenderDay} of 9</div>`+pr("Day "+T.surrenderDay,C.surrender[T.surrenderDay-1])+pr("Ten times",C.surrenderRefrain)+pr("To Our Lady",C.surrenderMarian)+`</section>`;
   else h+=`<section class="lu-panel" id="surrender"><div class="lu-tabhead">Surrender Novena</div><p>${T.status==="done"?"The 54 day novena is finished. Deo gratias! You may begin the Surrender Novena again at any time:":""}</p>`+pr("Day 1",C.surrender[0])+pr("Ten times",C.surrenderRefrain)+`</section>`;
-  h+=knotsBox(T)+saintsNovenaBox(T);
+  h+=(KP?"":knotsBox(T))+saintsNovenaBox(T);
   // Nathan (live, Dec 9 2026 ~1:17 AM ET): "move our more info on Leviticus 4 up to right below Leviticus 4" -> only the Dec 8 page (Leviticus 4)
   if(date==="2026-12-08"){const se=h.indexOf("</section>",h.indexOf('<section class="lu-panel" id="scripture">'))+10;h=h.slice(0,se)+miBlock+h.slice(se);} else h+=miBlock; // all other days: More Info stays the last panel
   h+=`<script src="${root}js/logic.js?v=${GV}"></script><script>(function(){var p=document.querySelector("main [data-date]"),f=document.getElementById("today-flag");if(!p||!f||!window.NovenaLogic)return;if(p.getAttribute("data-date")===NovenaLogic.todayNY())f.removeAttribute("hidden");else f.setAttribute("hidden","");})();</script>`;
