@@ -111,6 +111,26 @@ for(const d of fs.readdirSync(path.join(__dirname,"day")).filter(x=>/^\d{4}-\d\d
   t(!h.includes('data-phase="'+(pet?"thanksgiving":"petition")+'"'),`${d}: no prayers from the wrong phase`);
 }
 const pd=L.compute("2026-09-20",site,books);t(pd.phase==="petition"&&L.compute("2026-10-07",site,books).day===27&&L.compute("2026-10-08",site,books).phase==="thanksgiving","day 27 = Oct 7 petition, day 28 = Oct 8 thanksgiving");
+// 6b. Spouse intention emphasized in every intention section (Nathan, live, Dec 9 2026 2:04 AM ET): day pages from 2026-12-08 on; past pages none
+{const SP="Especially: that we may never be separated from the one God intends as our spouse; that every challenge may be overcome; and for all who are still looking for their special someone, that God may lead them to the right person swiftly.";
+ for(const d of fs.readdirSync(path.join(__dirname,"day")).filter(x=>/^\d{4}-\d\d-\d\d$/.test(x))){const h=fs.readFileSync(path.join(__dirname,"day",d,"index.html"),"utf8");
+  const pos=[...h.matchAll(/<p class="spouse-especially" data-spouse-especially="1"><b>([^<]*)<\/b><\/p>/g)];
+  const okText=pos.every(x=>x[1]===esc(SP));
+  // expected anchors: right after each intention block
+  const after=(anchor,within=900)=>{const a=h.indexOf(anchor);if(a<0)return false;const e=h.indexOf('data-spouse-especially',a);return e>a&&e-a<within;};
+  const checks={
+   "54-day novena Intention line (date card)":after('<span class="lu-chip">Intention</span> <i>the favor I place in your hands</i></p>',200),
+   "Prayer of Intentions":after('id="intentions"',20000),
+   "Intentions to Mary, Undoer of Knots":after('id="knots-intentions"',20000),
+   "Undoer of Knots novena intention":after('data-knots-part="before-decade-1"',3000),
+   "saints novena intro":after('id="saints-novena"',3000),
+   "St. Jude intention":after('data-saint-novena="jude"',3000),
+   "St. Pio intention":after('data-saint-novena="pio"',3000),
+   "St. Joan intention":after('data-saint-novena="joan"',3000),
+   "St. Thomas intention":after('data-saint-novena="thomas"',3000)};
+  const missing=Object.keys(checks).filter(k=>!checks[k]);
+  if(d>="2026-12-08")t(pos.length===9&&okText&&!missing.length,`${d} spouse intention emphasized (bold "Especially:") after all 9 intention blocks${missing.length?" - missing: "+missing.join(", "):""}`);
+  else t(pos.length===0,`${d} no spouse-emphasis blocks (past page)`);}}
 // 6. /rewind/ OBS playlist page
 {const RW=require("./data/rewind.json"),id=RW.videoId,h=fs.readFileSync(path.join(__dirname,"rewind/index.html"),"utf8"),js=fs.readFileSync(path.join(__dirname,"js/rewind.js"),"utf8");
  t(/^[A-Za-z0-9_-]{11}$/.test(id)&&h.includes(`window.REWIND_YT_ID=${JSON.stringify(id)}`),"rewind fallback YouTube ID from data/rewind.json");

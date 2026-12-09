@@ -15,7 +15,7 @@ const fmt=d=>{const[y,m,dd]=d.split("-");return["January","February","March","Ap
 const wk=d=>["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"][new Date(d+"T12:00:00Z").getUTCDay()];
 const intention=()=>(site.intention||"").trim()||"the favor I place in your hands"; // used verbatim
 const INT=fs.existsSync(path.join(R,"data/intentions.json"))?J("data/intentions.json"):null,SA=fs.existsSync(path.join(R,"data/saints.json"))?J("data/saints.json"):null;
-const intentionsBox=()=>INT?`<div class="lu-prayer" id="intentions"><h4>${esc(INT.title)}</h4><p>${esc(INT.opening)}</p><ul>${INT.items.map(x=>"<li>"+esc(x)+"</li>").join("")}</ul><p>${esc(INT.closing)}</p></div>`:"";
+const intentionsBox=(date="")=>INT?`<div class="lu-prayer" id="intentions"><h4>${esc(INT.title)}</h4><p>${esc(INT.opening)}</p><ul>${INT.items.map(x=>"<li>"+esc(x)+"</li>").join("")}</ul><p>${esc(INT.closing)}</p>${spouseEmphasis(date)}</div>`:"";
 const closingPrayers=d=>{if(!SA)return "";const s=SA.days[d];return `<div class="closing-prayers" id="closing-prayers"><h3 class="lu-step" data-step="closing-prayers">Closing Prayers</h3>`+pr("St. Michael the Archangel",SA.michael)+pr("St. Padre Pio",SA.pio)+pr("St. Joan of Arc",SA.joan)+(s?`<div class="lu-prayer" data-saint="${esc(s.saint)}"><h4>${esc(s.saint)}</h4><p class="lu-muted saint-why">${esc(s.why)}</p><p>${esc(s.prayer)}</p></div>`:"")+purityBox()+`</div>`};
 const PURITY="Guardian of virgins, and holy father Joseph, to whose faithful custody Christ Jesus, Innocence itself, and Mary, Virgin of virgins, were committed; I pray and beseech thee, by these dear pledges, Jesus and Mary, that, being preserved from all uncleanness, I may with spotless mind, pure heart, and chaste body, ever serve Jesus and Mary most chastely all the days of my life. Amen.";
 const purityBox=()=>`<div class="lu-prayer" id="purity-prayer"><h4>Prayer for Purity (to St. Joseph)</h4><p>${esc(PURITY)}</p><p class="lu-muted purity-source">Source: Traditional; Raccolta (&ldquo;Virginum custos&rdquo;)</p></div>`;
@@ -27,7 +27,7 @@ const prs=(t,xs)=>`<div class="lu-prayer"><h4>${esc(t)}</h4>${xs.map(x=>"<p>"+es
 const knotsFocus=d=>{if(!KN||!KN.intentions||!KN.intentions.length)return 0;const k=L.diffDays("2026-10-23",d);return ((k%KN.intentions.length)+KN.intentions.length)%KN.intentions.length};
 const knotsIntentionsBox=d=>{if(!KN||!KN.intentions)return "";const focus=knotsFocus(d);
   const items=KN.intentions.map((x,i)=>`<li${i===focus?' class="knot-today"':""}>${i===focus?'<span class="lu-chip">Today</span> ':""}${esc(x)}</li>`).join("");
-  return `<div class="lu-prayer" id="knots-intentions"><h4>${esc(KN.intentionsTitle)}</h4><p>${esc(KN.intentionsOpening)}</p><p class="lu-muted">${esc(KN.focusNote)}</p><ul>${items}</ul>`+
+  return `<div class="lu-prayer" id="knots-intentions"><h4>${esc(KN.intentionsTitle)}</h4><p>${esc(KN.intentionsOpening)}</p><p class="lu-muted">${esc(KN.focusNote)}</p><ul>${items}</ul>`+spouseEmphasis(d)+
     `<h4>${esc(KN.shortPrayerTitle)}</h4>${[].concat(KN.shortPrayer).map(x=>"<p>"+esc(x)+"</p>").join("")}`+(KN.shortPrayerNote?`<p class="lu-muted">${esc(KN.shortPrayerNote)}</p>`:"")+`</div>`};
 const knotsBox=T=>{const n=T.knotsDay;if(!KN||!n)return "";return `<section class="lu-panel" id="undoer-knots"><div class="lu-tabhead">${esc(KN.title)} &middot; Day ${n} of 9</div>`+
   `<p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(KN.intention)}</i></p><p class="lu-muted">${esc(KN.intentionNote)}</p>`+
@@ -38,7 +38,7 @@ const knotsBox=T=>{const n=T.knotsDay;if(!KN||!n)return "";return `<section clas
 //    meditation for the day after Decade 3; closing Prayer to Mary, Undoer of Knots after Decade 5. Same text, moved only. Current + future day pages (>= 2026-12-08).
 const KNOTS_INTERLEAVE_FROM="2026-12-08";
 const knotsParts=T=>{const n=T.knotsDay;if(!KN||!n)return null;
-  const head=`<div class="lu-tabhead">${esc(KN.title)} &middot; Day ${n} of 9</div>`+`<p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(KN.intention)}</i></p><p class="lu-muted">${esc(KN.intentionNote)}</p>`;
+  const head=`<div class="lu-tabhead">${esc(KN.title)} &middot; Day ${n} of 9</div>`+`<p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(KN.intention)}</i></p><p class="lu-muted">${esc(KN.intentionNote)}</p>`+spouseEmphasis(T.date);
   return {
     open:`<div class="lu-note knots-part" id="undoer-knots" data-knots-part="before-decade-1">`+head+pr("Begin: Sign of the Cross",KN.sign)+pr("Act of Contrition",KN.contrition)+`<p class="lu-muted">${esc(KN.rosaryNote)}</p></div>`,
     mid:`<div class="lu-note knots-part" data-knots-part="after-decade-3">`+prs("Meditation for Day "+n,KN.days[n-1])+`</div>`,
@@ -47,11 +47,11 @@ const knotsParts=T=>{const n=T.knotsDay;if(!KN||!n)return null;
 const SN=fs.existsSync(path.join(R,"data/saints_novena.json"))?J("data/saints_novena.json"):null;
 const saintsNovenaBox=T=>{const n=T.saintsNovenaDay;if(!SN||!n)return "";const day=SN.days[n-1],P=C.prayers;
   let h=`<section class="lu-panel" id="saints-novena"><div class="lu-tabhead">${esc(SN.title)} &middot; Day ${n} of 9 &middot; ${esc(fmt(T.date))}</div>`+
-    `<p class="lu-muted">${esc(SN.intro)}</p><p class="lu-muted"><b>Today:</b> ${esc(day.focus)}</p>`+(SN.intentionNote?`<p class="lu-muted">${esc(SN.intentionNote)}</p>`:"")+
+    `<p class="lu-muted">${esc(SN.intro)}</p><p class="lu-muted"><b>Today:</b> ${esc(day.focus)}</p>`+(SN.intentionNote?`<p class="lu-muted">${esc(SN.intentionNote)}</p>`:"")+spouseEmphasis(T.date)+
     pr("Begin: Sign of the Cross",P.sign);
   SN.novenas.forEach(nv=>{
     h+=`<h3 class="lu-step" data-saint-novena="${esc(nv.id)}">${esc(nv.title)}</h3>`+
-      `<p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(nv.intention)}</i></p>`+
+      `<p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(nv.intention)}</i></p>`+spouseEmphasis(T.date)+
       prs(nv.openingTitle,nv.opening)+(nv.source?`<p class="lu-muted">${esc(nv.source)}</p>`:"")+
       pr("Our Father",P.ourFather)+pr("Hail Mary",P.hailMary)+pr("Glory Be",P.glory);
   });
@@ -59,6 +59,10 @@ const saintsNovenaBox=T=>{const n=T.saintsNovenaDay;if(!SN||!n)return "";const d
   return h};
 // Nathan (live, Dec 9 2026 ~1:41 AM ET): "going forward add a novena to saint dwynwen as well ..." -> continual 9-day novena, Day 1 = 2026-12-08, own panel after the saints novena; day pages from 2026-12-08 on only.
 // Nathan (live, Dec 9 2026 ~1:46-1:47 AM ET): the overarching intention of everything on the page: headline = the spouse intention; careers = short secondary line. Text lives in data/dwynwen_novena.json (intention, intentionSecondary). Day pages from 2026-12-08 on only.
+// Nathan (live, Dec 9 2026 2:04 AM ET): "the intention i mentioned to put emphasis on include that in all sections mentioning intentions".
+// -> after each intention block on day pages from 2026-12-08 on: bold "Especially: <spouse intention>", then careers as a small muted line. Existing intention text and all prayer wording unchanged.
+const SPOUSE_ESPECIALLY="Especially: that we may never be separated from the one God intends as our spouse; that every challenge may be overcome; and for all who are still looking for their special someone, that God may lead them to the right person swiftly.";
+const spouseEmphasis=(date,cls="")=>date<MAIN_INTENTION_FROM?"":`<p class="spouse-especially${cls}" data-spouse-especially="1"><b>${esc(SPOUSE_ESPECIALLY)}</b></p>`+(DW&&DW.intentionSecondary?`<p class="lu-muted spouse-careers">${esc(DW.intentionSecondary)}</p>`:"");
 const MAIN_INTENTION_FROM="2026-12-08";
 const mainIntentionBox=date=>(!DW||date<MAIN_INTENTION_FROM)?"":`<div class="lu-note main-intention" id="main-intention"><p class="lu-muted" style="margin:0 0 4px"><span class="lu-chip">Main Intention</span></p><p class="lu-intent" style="font-size:21px;line-height:1.35"><b>${esc(DW.intention)}</b></p>`+(DW.intentionSecondary?`<p class="lu-muted" style="margin-top:4px">${esc(DW.intentionSecondary)}</p>`:"")+`</div>`;
 const DW=fs.existsSync(path.join(R,"data/dwynwen_novena.json"))?J("data/dwynwen_novena.json"):null;
@@ -147,7 +151,7 @@ function dayPage(date){
   let h=scrip+`<section class="lu-panel lu-title" data-date="${date}"><div class="lu-tabhead">${esc(wk(date))} &middot; ${esc(fmt(date))} <span class="lu-chip" id="today-flag"${onToday?"":" hidden"}>Today</span></div>
 <div class="lu-stats">${active?`<div class="lu-stat"><b>Day ${T.day}</b><span>of 54</span><i class="lu-bar"><em style="width:${(T.day/54*100).toFixed(1)}%"></em></i></div><div class="lu-stat"><b>${pet?"Petition":"Thanksgiving"}</b><span>${pet?"Prayer in petition":"Prayer in thanksgiving"}</span></div>`:`<div class="lu-stat"><b>${T.status==="done"?"Novena complete":"Before the novena"}</b><span>${T.status==="done"?"The 54 days ended "+fmt(T.endDate)+". Daily Scripture continues.":"Day 1 is "+fmt(T.startDate)}</span></div>`}
 <div class="lu-stat"><b class="m-${T.mystery}">${MN[T.mystery]}</b><span>Mysteries</span></div><div class="lu-stat"><b>${esc(r.name)} ${r.chapter}</b><span>Today's chapter</span></div></div>
-${active?`<p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(intention())}</i></p>`:""}
+${active?`<p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(intention())}</i></p>`+spouseEmphasis(date):""}
 <p class="lu-pager"><a class="lu-btn" href="../${prev}/">&laquo; ${esc(fmt(prev))}</a> <a class="lu-btn gold" href="#pray">Pray</a> <a class="lu-btn" href="../${next}/">${esc(fmt(next))} &raquo;</a></p></section>`+loadEpisodes().filter(e=>e.onDay!==false&&e.date===date).map(e=>episodeHtml(e,root,{anchor:true})).join("");
   // ---- 1. PRAYERS FIRST: the full Rosary with the 54 Day Novena prayers in their traditional places ----
   const fill=x=>x.replace("{request}",intention()).replace("{bouquet}",NT.bouquet[T.mystery]);
@@ -155,7 +159,7 @@ ${active?`<p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(i
   h+=`<section class="lu-panel" id="pray"><div class="lu-tabhead">Prayers &middot; The Rosary${active?` Novena &middot; Day ${T.day} &middot; ${pet?"Petition":"Thanksgiving"}`:""}</div>${mainIntentionBox(date)}
 <p class="lu-muted">${active?(pet?"Days 1&ndash;27: prayed in petition.":"Days 28&ndash;54: prayed in thanksgiving.")+` <span class="m-${T.mystery}">${MN[T.mystery]} Mysteries</span>.`:`<span class="m-${T.mystery}">${MN[T.mystery]} Mysteries</span>.`}</p>
 <h3 class="lu-step" data-step="opening">Opening</h3>`.replace('<h3',rosaryArt(date,T.mystery)+'<h3')+pr("The Sign of the Cross",P.sign)+
-   (active?`<div class="novena-offering" data-phase="${T.phase}">`+pr(pet?"Novena Opening Offering (in Petition)":"Novena Opening Offering (in Thanksgiving)",fill(pet?NT.petitionOffering:NT.thanksOffering))+`</div>`:"")+(date>="2026-10-24"?intentionsBox():"")+knotsIntentionsBox(date)+
+   (active?`<div class="novena-offering" data-phase="${T.phase}">`+pr(pet?"Novena Opening Offering (in Petition)":"Novena Opening Offering (in Thanksgiving)",fill(pet?NT.petitionOffering:NT.thanksOffering))+`</div>`:"")+(date>="2026-10-24"?intentionsBox(date):"")+knotsIntentionsBox(date)+
    pr("The Apostles\u2019 Creed",P.creed)+pr("Our Father",P.ourFather)+pr("Hail Mary (three times, for faith, hope and charity)",P.hailMary)+tail;
   const KP=(date>=KNOTS_INTERLEAVE_FROM)?knotsParts(T):null;
   m.decades.forEach((d,i)=>{const rd=C.mysteryReadings[T.mystery][i];
