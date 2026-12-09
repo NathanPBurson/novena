@@ -57,6 +57,15 @@ const saintsNovenaBox=T=>{const n=T.saintsNovenaDay;if(!SN||!n)return "";const d
   });
   h+=pr("End: Sign of the Cross",P.sign)+`</section>`;
   return h};
+// Nathan (live, Dec 9 2026 ~1:41 AM ET): "going forward add a novena to saint dwynwen as well ..." -> continual 9-day novena, Day 1 = 2026-12-08, own panel after the saints novena; day pages from 2026-12-08 on only.
+const DW=fs.existsSync(path.join(R,"data/dwynwen_novena.json"))?J("data/dwynwen_novena.json"):null;
+const DWYNWEN_FROM="2026-12-08";
+const dwynwenDay=date=>{if(!DW)return null;const k=L.diffDays(DW.startDate,date);return k<0?null:k%9+1};
+const dwynwenBox=(T,date)=>{const n=dwynwenDay(date);if(!DW||!n||date<DWYNWEN_FROM)return "";const day=DW.days[n-1],P=C.prayers;
+  return `<section class="lu-panel" id="dwynwen-novena"><div class="lu-tabhead">${esc(DW.title)} &middot; Day ${n} of 9 &middot; ${esc(fmt(date))}</div>`+
+    `<p class="lu-muted">${esc(DW.intro)}</p><p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(DW.intention)}</i></p>`+(day&&day.focus?`<p class="lu-muted"><b>Today:</b> ${esc(day.focus)}</p>`:"")+
+    pr("Begin: Sign of the Cross",P.sign)+prs(DW.prayerTitle,DW.prayer)+
+    pr("Our Father",P.ourFather)+pr("Hail Mary",P.hailMary)+pr("Glory Be",P.glory)+pr("End: Sign of the Cross",P.sign)+`</section>`};
 function credit(t){const m=ART[t],c=CR[t]||{};return `<li><b>${esc(c.title||m.title)}</b> &mdash; ${esc(c.artist||m.artist)}${c.date?" ("+esc(c.date)+")":""} &middot; ${esc(m.license)} &middot; <a href="${esc(m.source)}" rel="noopener">source</a></li>`}
 const RA=(()=>{try{return J("data/rosary_art.json").pieces}catch(e){return {}}})();
 function rosaryArt(date,mystery){ // Fisk-style Rosary art (Nathan, Dec 8 2026): the date's own piece, else rotate through that mystery's pieces
@@ -158,7 +167,7 @@ ${active?`<p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(i
   h+=`<p><a class="lu-btn gold" href="../../novena/#pray">Novena section &raquo;</a></p></section>`;
   if(active)h+=`<section class="lu-panel" id="surrender"><div class="lu-tabhead">Surrender Novena (Don Dolindo Ruotolo) &middot; Day ${T.surrenderDay} of 9</div>`+pr("Day "+T.surrenderDay,C.surrender[T.surrenderDay-1])+pr("Ten times",C.surrenderRefrain)+pr("To Our Lady",C.surrenderMarian)+`</section>`;
   else h+=`<section class="lu-panel" id="surrender"><div class="lu-tabhead">Surrender Novena</div><p>${T.status==="done"?"The 54 day novena is finished. Deo gratias! You may begin the Surrender Novena again at any time:":""}</p>`+pr("Day 1",C.surrender[0])+pr("Ten times",C.surrenderRefrain)+`</section>`;
-  h+=(KP?"":knotsBox(T))+saintsNovenaBox(T);
+  h+=(KP?"":knotsBox(T))+saintsNovenaBox(T)+dwynwenBox(T,date);
   // Nathan (live, Dec 9 2026 ~1:17 AM ET): "move our more info on Leviticus 4 up to right below Leviticus 4" -> only the Dec 8 page (Leviticus 4)
   if(date==="2026-12-08"){const se=h.indexOf("</section>",h.indexOf('<section class="lu-panel" id="scripture">'))+10;h=h.slice(0,se)+miBlock+h.slice(se);} else h+=miBlock; // all other days: More Info stays the last panel
   h+=`<script src="${root}js/logic.js?v=${GV}"></script><script>(function(){var p=document.querySelector("main [data-date]"),f=document.getElementById("today-flag");if(!p||!f||!window.NovenaLogic)return;if(p.getAttribute("data-date")===NovenaLogic.todayNY())f.removeAttribute("hidden");else f.setAttribute("hidden","");})();</script>`;
