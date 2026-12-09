@@ -1,0 +1,1 @@
+Rosary Fisk art tools (Dec 8 2026). Sources are fetched from Wikimedia Commons (public domain only) into src/, cutouts via rembg into cut/ (python3 cut.py KEY...), then python3 compose.py [date] writes out/DATE.jpg; copy to images/rosary/ and add an entry to data/rosary_art.json. Run from this folder after creating src/ cut/ out/. No AI image generation.

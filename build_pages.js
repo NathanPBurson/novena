@@ -47,6 +47,11 @@ const saintsNovenaBox=T=>{const n=T.saintsNovenaDay;if(!SN||!n)return "";const d
   h+=pr("End: Sign of the Cross",P.sign)+`</section>`;
   return h};
 function credit(t){const m=ART[t],c=CR[t]||{};return `<li><b>${esc(c.title||m.title)}</b> &mdash; ${esc(c.artist||m.artist)}${c.date?" ("+esc(c.date)+")":""} &middot; ${esc(m.license)} &middot; <a href="${esc(m.source)}" rel="noopener">source</a></li>`}
+const RA=(()=>{try{return J("data/rosary_art.json").pieces}catch(e){return {}}})();
+function rosaryArt(date,mystery){ // Fisk-style Rosary art (Nathan, Dec 8 2026): the date's own piece, else rotate through that mystery's pieces
+  let k=RA[date]?date:null;
+  if(!k){const ks=Object.keys(RA).filter(x=>RA[x].mystery===mystery).sort();if(!ks.length)return "";k=ks[((L.diffDays("2026-12-08",date)%ks.length)+ks.length)%ks.length]}
+  const a=RA[k];return `<figure class="lu-collage lu-fisk"><div class="lu-frame"><img src="../../${imgv(a.image)}" alt="${esc(a.alt)}" width="1280" height="720" loading="lazy"></div><figcaption><span class="lu-chip">Mystery art</span> ${esc(a.scene)} &middot; <i>&ldquo;${esc(a.caption)}&rdquo;</i><ul>${a.credits.map(c=>`<li><b>${esc(c.title)}</b> (${esc(c.role.toLowerCase())}, ${esc(c.style.toLowerCase())}) &mdash; ${esc(c.artist)}${c.date?" ("+esc(c.date)+")":""} &middot; ${esc(c.license)} &middot; <a href="${esc(c.source)}" rel="noopener">source</a></li>`).join("")}</ul></figcaption></figure>`}
 function imgv(f){const p=path.join(R,f);return f+(fs.existsSync(p)?"?v="+require("crypto").createHash("sha1").update(fs.readFileSync(p)).digest("hex").slice(0,10):"")}
 const MI=fs.existsSync(path.join(R,"data/moreinfo.json"))?J("data/moreinfo.json"):{chapters:{}};
 // More Info (restored Dec 2 2026 to the Oct 24 shape, bfbea6b): Where we are / Reflection / Commentary & notes / Joan's note / For prayer / Discussion questions / sources.
@@ -114,7 +119,9 @@ function dayPage(date){
   const nl=L.nabreLink(b,r.chapter),active=T.status==="active",pet=T.phase==="petition",m=P.mysteries[T.mystery],rf=C.chapterReflections[r.book+":"+r.chapter];
   const prev=L.addDays(date,-1),next=L.addDays(date,1);
   const onToday=date===L.todayNY();
-  let h=`<section class="lu-panel lu-title" data-date="${date}"><div class="lu-tabhead">${esc(wk(date))} &middot; ${esc(fmt(date))} <span class="lu-chip" id="today-flag"${onToday?"":" hidden"}>Today</span></div>
+  // ---- 1. SCRIPTURE FIRST (Nathan, Dec 8 2026): the very first section on the page, before everything else ----
+  const scrip=`<section class="lu-panel" id="scripture"><div class="lu-tabhead">Scripture &middot; ${esc(r.name)} ${r.chapter} (CPDV) &middot; ${esc(wk(date))} ${esc(fmt(date))}</div><p class="lu-pager"><a class="lu-btn gold" href="#pray">Rosary prayers &darr;</a></p><p><a class="lu-btn blue" href="${nl.url}" rel="noopener">Read ${esc(r.name)} ${r.chapter} in the NABRE &rarr;</a></p>${nl.note?`<p class="lu-muted">${esc(nl.note)}</p>`:""}<p class="lu-verses">${vh}</p>${rf&&!MI.chapters[r.book+":"+r.chapter]?`<div class="lu-note"><b>Reflection</b><p>${esc(rf.reflection)}</p><ol>${rf.questions.map(q=>"<li>"+esc(q)+"</li>").join("")}</ol></div>`:""}</section>`,miBlock=moreInfo(r.book+":"+r.chapter,r.name,r.chapter);
+  let h=scrip+`<section class="lu-panel lu-title" data-date="${date}"><div class="lu-tabhead">${esc(wk(date))} &middot; ${esc(fmt(date))} <span class="lu-chip" id="today-flag"${onToday?"":" hidden"}>Today</span></div>
 <div class="lu-stats">${active?`<div class="lu-stat"><b>Day ${T.day}</b><span>of 54</span><i class="lu-bar"><em style="width:${(T.day/54*100).toFixed(1)}%"></em></i></div><div class="lu-stat"><b>${pet?"Petition":"Thanksgiving"}</b><span>${pet?"Prayer in petition":"Prayer in thanksgiving"}</span></div>`:`<div class="lu-stat"><b>${T.status==="done"?"Novena complete":"Before the novena"}</b><span>${T.status==="done"?"The 54 days ended "+fmt(T.endDate)+". Daily Scripture continues.":"Day 1 is "+fmt(T.startDate)}</span></div>`}
 <div class="lu-stat"><b class="m-${T.mystery}">${MN[T.mystery]}</b><span>Mysteries</span></div><div class="lu-stat"><b>${esc(r.name)} ${r.chapter}</b><span>Today's chapter</span></div></div>
 ${active?`<p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(intention())}</i></p>`:""}
@@ -124,7 +131,7 @@ ${active?`<p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(i
   const hm10=pr("Hail Mary (ten times)",P.hailMary),tail=pr("Glory Be",P.glory)+pr("Fatima Prayer",P.fatima);
   h+=`<section class="lu-panel" id="pray"><div class="lu-tabhead">Prayers &middot; The Rosary${active?` Novena &middot; Day ${T.day} &middot; ${pet?"Petition":"Thanksgiving"}`:""}</div>
 <p class="lu-muted">${active?(pet?"Days 1&ndash;27: prayed in petition.":"Days 28&ndash;54: prayed in thanksgiving.")+` <span class="m-${T.mystery}">${MN[T.mystery]} Mysteries</span>.`:`<span class="m-${T.mystery}">${MN[T.mystery]} Mysteries</span>.`}</p>
-<h3 class="lu-step" data-step="opening">Opening</h3>`+pr("The Sign of the Cross",P.sign)+
+<h3 class="lu-step" data-step="opening">Opening</h3>`.replace('<h3',rosaryArt(date,T.mystery)+'<h3')+pr("The Sign of the Cross",P.sign)+
    (active?`<div class="novena-offering" data-phase="${T.phase}">`+pr(pet?"Novena Opening Offering (in Petition)":"Novena Opening Offering (in Thanksgiving)",fill(pet?NT.petitionOffering:NT.thanksOffering))+`</div>`:"")+(date>="2026-10-24"?intentionsBox():"")+knotsIntentionsBox(date)+
    pr("The Apostles\u2019 Creed",P.creed)+pr("Our Father",P.ourFather)+pr("Hail Mary (three times, for faith, hope and charity)",P.hailMary)+tail;
   m.decades.forEach((d,i)=>{const rd=C.mysteryReadings[T.mystery][i];
@@ -137,15 +144,15 @@ ${active?`<p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(i
   if(active)h+=`<section class="lu-panel" id="surrender"><div class="lu-tabhead">Surrender Novena (Don Dolindo Ruotolo) &middot; Day ${T.surrenderDay} of 9</div>`+pr("Day "+T.surrenderDay,C.surrender[T.surrenderDay-1])+pr("Ten times",C.surrenderRefrain)+pr("To Our Lady",C.surrenderMarian)+`</section>`;
   else h+=`<section class="lu-panel" id="surrender"><div class="lu-tabhead">Surrender Novena</div><p>${T.status==="done"?"The 54 day novena is finished. Deo gratias! You may begin the Surrender Novena again at any time:":""}</p>`+pr("Day 1",C.surrender[0])+pr("Ten times",C.surrenderRefrain)+`</section>`;
   h+=knotsBox(T)+saintsNovenaBox(T);
-  // ---- 2. SCRIPTURE SECOND ----
-  h+=`<section class="lu-panel" id="scripture"><div class="lu-tabhead">Scripture &middot; ${esc(r.name)} ${r.chapter} (CPDV)</div><p><a class="lu-btn blue" href="${nl.url}" rel="noopener">Read ${esc(r.name)} ${r.chapter} in the NABRE &rarr;</a></p>${nl.note?`<p class="lu-muted">${esc(nl.note)}</p>`:""}<p class="lu-verses">${vh}</p>${rf&&!MI.chapters[r.book+":"+r.chapter]?`<div class="lu-note"><b>Reflection</b><p>${esc(rf.reflection)}</p><ol>${rf.questions.map(q=>"<li>"+esc(q)+"</li>").join("")}</ol></div>`:""}</section>`+moreInfo(r.book+":"+r.chapter,r.name,r.chapter);
+  h+=miBlock; // More Info stays the last panel
   h+=`<script src="${root}js/logic.js?v=${GV}"></script><script>(function(){var p=document.querySelector("main [data-date]"),f=document.getElementById("today-flag");if(!p||!f||!window.NovenaLogic)return;if(p.getAttribute("data-date")===NovenaLogic.todayNY())f.removeAttribute("hidden");else f.setAttribute("hidden","");})();</script>`;
   return shell(`${fmt(date)} · ${r.name} ${r.chapter} · Pio's Lost Sheep`,root,h);
 }
 const dates=[];for(let i=0;i<=ahead;i++)dates.push(L.addDays(from,i));
 // also rebuild every day page that already exists so older pages follow the current template
 const existing=fs.existsSync(path.join(R,"day"))?fs.readdirSync(path.join(R,"day")).filter(x=>/^\d{4}-\d\d-\d\d$/.test(x)):[];
-const toBuild=[...new Set([...existing,...dates])].sort();
+const todayKeep=L.todayNY(); // Nathan Dec 8 2026: past day pages are left alone; only today and later are rebuilt
+const toBuild=[...new Set([...existing.filter(x=>x>=todayKeep),...dates])].sort();
 for(const d of toBuild){const dir=path.join(R,"day",d);fs.mkdirSync(dir,{recursive:true});fs.writeFileSync(path.join(dir,"index.html"),dayPage(d));}
 const all=fs.readdirSync(path.join(R,"day")).filter(x=>/^\d{4}-\d\d-\d\d$/.test(x)).sort();
 const today=L.todayNY(),T0=L.compute(today,site,C.books);

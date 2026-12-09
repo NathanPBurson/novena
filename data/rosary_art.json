@@ -1,0 +1,347 @@
+{
+ "_comment": "Fisk-style Rosary art per day page (Nathan, Dec 8 2026). Built by tools/rosary_art/compose.py from public-domain Wikimedia Commons art; no AI generation. build_pages.js uses the entry for the date, else rotates through entries of that day's mystery.",
+ "pieces": {
+  "2026-12-08": {
+   "image": "images/rosary/2026-12-08.jpg",
+   "mystery": "sorrowful",
+   "scene": "The Agony in the Garden",
+   "alt": "Sorrowful Mysteries: Christ in Gethsemane with the comforting angel, Renaissance and Romantic painting collage — Fisk-style collage of public-domain sacred art",
+   "caption": "Stay here and keep watch with me.",
+   "credits": [
+    {
+     "role": "Background",
+     "style": "Watercolour/gouache",
+     "artist": "James Tissot",
+     "title": "The Grotto of the Agony",
+     "date": "",
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Grotto_of_the_Agony_(La_Grotte_de_l'agonie)_-_James_Tissot.jpg"
+    },
+    {
+     "role": "Main subject",
+     "style": "Romantic oil painting",
+     "artist": "Carl Heinrich Bloch",
+     "title": "Christ in Gethsemane",
+     "date": "1873",
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:'Christ_in_Gethsemane'_by_Carl_Heinrich_Bloch,_1880.jpg"
+    },
+    {
+     "role": "Side panel",
+     "style": "Northern Renaissance oil",
+     "artist": "Jan Gossaert",
+     "title": "Christ on the Mount of Olives",
+     "date": "",
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Jan_Gossaert_-_Christ_on_the_Mount_of_Olives_(Gemäldegalerie,_Berlin).jpg"
+    }
+   ]
+  },
+  "2026-12-09": {
+   "image": "images/rosary/2026-12-09.jpg",
+   "mystery": "glorious",
+   "scene": "The Resurrection",
+   "alt": "Glorious Mysteries: the risen Christ with an angel — Fisk-style collage of public-domain sacred art",
+   "caption": "He is not here. He is risen!",
+   "credits": [
+    {
+     "role": "Background",
+     "style": "Russian icon",
+     "artist": "Anonymous Russian icon painter",
+     "title": "Icon of the Resurrection",
+     "date": "",
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Icon_of_Resurrection_(19th_c.,_Russia,_private_coll.).jpg"
+    },
+    {
+     "role": "Main subject",
+     "style": "Romantic oil painting",
+     "artist": "Carl Heinrich Bloch",
+     "title": "The Resurrection",
+     "date": "1873",
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Carl_Heinrich_Bloch_-_The_Resurrection.jpg"
+    },
+    {
+     "role": "Side panel",
+     "style": "Baroque oil triptych",
+     "artist": "Peter Paul Rubens",
+     "title": "The Resurrection of Christ (central panel)",
+     "date": "",
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_The_Resurrection_of_Christ_-_WGA20209.jpg"
+    }
+   ]
+  },
+  "2026-12-10": {
+   "image": "images/rosary/2026-12-10.jpg",
+   "mystery": "luminous",
+   "scene": "The Transfiguration and the Wedding at Cana",
+   "alt": "Luminous Mysteries: the Transfiguration of Christ — Fisk-style collage of public-domain sacred art",
+   "caption": "This is my beloved Son.",
+   "credits": [
+    {
+     "role": "Background",
+     "style": "Byzantine/Russian icon",
+     "artist": "Theophanes the Greek",
+     "title": "The Transfiguration",
+     "date": "",
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:1400-10_Theophanes_the_Greek_Transfiguration_anagoria.JPG"
+    },
+    {
+     "role": "Main subject",
+     "style": "High Renaissance oil",
+     "artist": "Raphael",
+     "title": "The Transfiguration",
+     "date": "1516-20",
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Transfiguration_Raphael.jpg"
+    },
+    {
+     "role": "Side panel",
+     "style": "Venetian Renaissance oil",
+     "artist": "Paolo Veronese",
+     "title": "The Wedding Feast at Cana",
+     "date": "1563",
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Les_Noces_de_Cana_-_Paolo_Veronese_-_Musée_du_Louvre_Peintures_INV_142_;_MR_384.jpg"
+    },
+    {
+     "role": "Side panel",
+     "style": "Engraving",
+     "artist": "Gustave Doré",
+     "title": "The Transfiguration",
+     "date": "",
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Gustave_Dore_-_The_Transfiguration.jpg"
+    }
+   ]
+  },
+  "2026-12-11": {
+   "image": "images/rosary/2026-12-11.jpg",
+   "mystery": "sorrowful",
+   "scene": "The Crucifixion",
+   "alt": "Sorrowful Mysteries: Christ crucified — Fisk-style collage of public-domain sacred art",
+   "caption": "It is finished.",
+   "credits": [
+    {
+     "role": "Background",
+     "style": "Engraving",
+     "artist": "Gustave Doré (engraved by J. Gauchard)",
+     "title": "The Crucifixion",
+     "date": "",
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Gustave_Doré_-_Crucifixion_of_Jesus.jpg"
+    },
+    {
+     "role": "Main subject",
+     "style": "Spanish Baroque oil",
+     "artist": "Diego Velázquez",
+     "title": "Christ Crucified",
+     "date": "",
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Diego_Velázquez_-_Christ_on_the_Cross_-_WGA24389.jpg"
+    },
+    {
+     "role": "Side panel",
+     "style": "German Renaissance oil",
+     "artist": "Matthias Grünewald",
+     "title": "The Crucifixion",
+     "date": "",
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Matthias_Grünewald_-_The_Crucifixion_-_WGA10723.jpg"
+    },
+    {
+     "role": "Side panel",
+     "style": "Medieval tempera panel",
+     "artist": "Giotto di Bondone",
+     "title": "The Crucifixion",
+     "date": "",
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_-_Crucifixion_-_WGA09337.jpg"
+    }
+   ]
+  },
+  "2026-12-12": {
+   "image": "images/rosary/2026-12-12.jpg",
+   "mystery": "joyful",
+   "scene": "The Annunciation",
+   "alt": "Joyful Mysteries: the Archangel Gabriel and Mary — Fisk-style collage of public-domain sacred art",
+   "caption": "Hail, full of grace.",
+   "credits": [
+    {
+     "role": "Background",
+     "style": "Byzantine icon",
+     "artist": "Unknown Ohrid icon painter",
+     "title": "The Annunciation (Archangel Gabriel panel)",
+     "date": "",
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Annunciation,_Late_XIV_Century,_St_Constantine_and_Helena_Church,_Ohrid_Icon_Gallery.jpg"
+    },
+    {
+     "role": "Main subject",
+     "style": "Early Renaissance fresco/tempera",
+     "artist": "Fra Angelico",
+     "title": "The Annunciation",
+     "date": "",
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Fra_Angelico_-_The_Annunciation_-_WGA0455.jpg"
+    },
+    {
+     "role": "Side panel",
+     "style": "High Renaissance oil",
+     "artist": "Leonardo da Vinci",
+     "title": "The Annunciation",
+     "date": "",
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Annunciazione_-_Google_Art_Project.jpg"
+    },
+    {
+     "role": "Side panel",
+     "style": "Venetian Renaissance oil",
+     "artist": "Titian",
+     "title": "The Annunciation",
+     "date": "",
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Titian_-_Annunciation_-_San_Rocco.jpg"
+    }
+   ]
+  },
+  "2026-12-13": {
+   "image": "images/rosary/2026-12-13.jpg",
+   "mystery": "glorious",
+   "scene": "The Descent of the Holy Spirit",
+   "alt": "Glorious Mysteries: Pentecost — Fisk-style collage of public-domain sacred art",
+   "caption": "Come, Holy Spirit.",
+   "credits": [
+    {
+     "role": "Background",
+     "style": "Russian icon",
+     "artist": "Anonymous Russian icon painter",
+     "title": "Icon of Pentecost",
+     "date": "",
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Icon_of_Pentecost_(18th_c.,_Russia._Priv.coll.).jpg"
+    },
+    {
+     "role": "Main subject",
+     "style": "Venetian Renaissance oil",
+     "artist": "Titian",
+     "title": "The Descent of the Holy Spirit",
+     "date": "",
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Tiziano_Pentecostés.jpg"
+    },
+    {
+     "role": "Side panel",
+     "style": "Dutch Baroque oil",
+     "artist": "Rembrandt van Rijn",
+     "title": "The Ascension",
+     "date": "1636",
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_The_Ascension_1636_Oil_on_canvas_Alte_Pinakothek_Munich_Germany.jpg"
+    },
+    {
+     "role": "Side panel",
+     "style": "Engraving",
+     "artist": "Gustave Doré",
+     "title": "The Ascension",
+     "date": "",
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Gusta_Dore_-_The_Ascension.jpg"
+    }
+   ]
+  },
+  "2026-12-14": {
+   "image": "images/rosary/2026-12-14.jpg",
+   "mystery": "joyful",
+   "scene": "The Nativity",
+   "alt": "Joyful Mysteries: the Nativity — Fisk-style collage of public-domain sacred art",
+   "caption": "Glory to God in the highest.",
+   "credits": [
+    {
+     "role": "Background",
+     "style": "Byzantine icon",
+     "artist": "Anonymous Byzantine painter",
+     "title": "The Nativity",
+     "date": "",
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Byzantine_School_-_The_Nativity_-_RCIN_403381_-_Royal_Collection.jpg"
+    },
+    {
+     "role": "Main subject",
+     "style": "Dutch Baroque candlelight oil",
+     "artist": "Gerard van Honthorst",
+     "title": "Adoration of the Child",
+     "date": "1620",
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Gerard_van_Honthorst_-_Adoration_of_the_Child_-_WGA11655.jpg"
+    },
+    {
+     "role": "Side panel",
+     "style": "Cretan-school icon",
+     "artist": "Unknown Cretan painter",
+     "title": "The Nativity",
+     "date": "",
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Nativity_(Cretan_school,_15th_c.).jpg"
+    },
+    {
+     "role": "Side panel",
+     "style": "Watercolour/gouache",
+     "artist": "James Tissot",
+     "title": "The Birth of Our Lord Jesus Christ",
+     "date": "",
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_The_Birth_of_Our_Lord_Jesus_Christ_(La_nativité_de_Notre-Seigneur_Jésus-Christ)_-_James_Tissot_-_overall.jpg"
+    }
+   ]
+  },
+  "2026-12-15": {
+   "image": "images/rosary/2026-12-15.jpg",
+   "mystery": "sorrowful",
+   "scene": "The Crowning with Thorns",
+   "alt": "Sorrowful Mysteries: Christ crowned with thorns — Fisk-style collage of public-domain sacred art",
+   "caption": "Behold the man.",
+   "credits": [
+    {
+     "role": "Background",
+     "style": "Engraving",
+     "artist": "Gustave Doré",
+     "title": "The Crown of Thorns (Ecce Homo)",
+     "date": "",
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:TheCrownofThornsDore.jpg"
+    },
+    {
+     "role": "Main subject",
+     "style": "Pencil/charcoal drawing",
+     "artist": "Carl Bloch",
+     "title": "Crown of Thorns (head of Christ)",
+     "date": "",
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Crown_of_Thorns,_Carl_Bloch.jpg"
+    },
+    {
+     "role": "Side panel",
+     "style": "German Renaissance oil",
+     "artist": "Albrecht Dürer (workshop)",
+     "title": "Christ as the Man of Sorrows",
+     "date": "",
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Albrecht_Dürer_-_Christ_as_the_Man_of_Sorrows_-_WGA06911.jpg"
+    },
+    {
+     "role": "Side panel",
+     "style": "Late-medieval engraving",
+     "artist": "Israhel van Meckenem",
+     "title": "Imago Pietatis",
+     "date": "",
+     "license": "Public domain",
+     "source": "https://commons.wikimedia.org/wiki/File:Imago_pietatis_meckenem.jpg"
+    }
+   ]
+  }
+ }
+}

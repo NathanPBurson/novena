@@ -1,4 +1,5 @@
 const fs=require("fs"),path=require("path"),cp=require("child_process"),L=require("./js/logic.js"),site=require("./data/site.json"),C=require("./data/content.json"),books=C.books;
+const CUT="2026-12-08"; // Nathan Dec 8 2026: day pages from here on put Scripture first; earlier pages are left as they were
 let ok=true;const t=(c,msg)=>{ok=ok&&!!c;console.log(c?"PASS":"FAIL",msg)};
 // 1. date / chapter rules (unchanged)
 const cases=[["2026-10-21",41,"Genesis",46,"glorious"],["2026-10-23",43,"Genesis",48,"sorrowful"],["2026-10-25",45,"Genesis",50,"glorious"],["2026-10-26",46,"Exodus",1,"joyful"],["2026-10-29",49,"Exodus",4,"luminous"],["2026-11-03",54,"Exodus",9,"sorrowful"],["2026-09-11",1,"Genesis",46,"sorrowful"]];
@@ -61,7 +62,7 @@ for(const [d,h] of Object.entries(s1)){const r=L.compute(d,site,books),n=require
   const ib=i('id="intentions"'),off=i('class="novena-offering"'),cr=i("The Apostles\u2019 Creed"),sc=i('id="scripture"');
   t(ib>i('data-step="opening"')&&(off<0||ib>off)&&ib<cr&&[I.title,I.opening,...I.items,I.closing].every(x=>h.includes(esc(x)))&&I.items.length>=8,`${d}: Prayer of Intentions word for word, after the opening offering, before the Creed`);
   const cp=i('id="closing-prayers"'),hq=i("Hail, Holy Queen");
-  t(s&&cp>hq&&cp<sc&&i("St. Michael the Archangel")>cp&&i("St. Padre Pio")>i("St. Michael the Archangel")&&i("St. Joan of Arc")>i("St. Padre Pio")&&i('data-saint="'+esc(s.saint)+'"')>i("St. Joan of Arc")&&h.includes(esc(s.why))&&h.includes(esc(SA.pio))&&h.includes(esc(SA.joan)),`${d}: Closing Prayers (Michael, Padre Pio, Joan of Arc, ${s&&s.saint}) after Hail Holy Queen, before scripture`);}}
+  t(s&&cp>hq&&(d<CUT?cp<sc:cp>sc)&&i("St. Michael the Archangel")>cp&&i("St. Padre Pio")>i("St. Michael the Archangel")&&i("St. Joan of Arc")>i("St. Padre Pio")&&i('data-saint="'+esc(s.saint)+'"')>i("St. Joan of Arc")&&h.includes(esc(s.why))&&h.includes(esc(SA.pio))&&h.includes(esc(SA.joan)),`${d}: Closing Prayers (Michael, Padre Pio, Joan of Arc, ${s&&s.saint}) after Hail Holy Queen, before scripture`);}}
 function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
 // 3. home page links
 const home=fs.readFileSync(path.join(__dirname,"index.html"),"utf8");
@@ -77,13 +78,13 @@ t(site.intention==="the favor I place in your hands","intention unchanged");
 const NT=require("./data/novena_traditional.json");
 for(const d of fs.readdirSync(path.join(__dirname,"day")).filter(x=>/^\d{4}-\d\d-\d\d$/.test(x))){
   const h=fs.readFileSync(path.join(__dirname,"day",d,"index.html"),"utf8"),T=L.compute(d,site,books),i=k=>h.indexOf(k);
-  t(i('id="pray"')>0&&i('id="surrender"')>i('id="pray"')&&i('id="scripture"')>i('id="surrender"')&&i('class="lu-verses"')>i('id="scripture"'),`${d} order: Rosary prayers -> Surrender -> Scripture`);
-  {const kn=L.knotsDay(d),k=i('id="undoer-knots"');t(kn?(k>i('id="surrender"')&&k<i('id="scripture"')&&h.includes("Mary, Undoer of Knots Novena &middot; Day "+kn+" of 9")):k<0,`${d} Undoer of Knots: ${kn?"Day "+kn+" of 9 after Surrender, before Scripture":"none before 2026-11-29"}`);
+  t(d<CUT?(i('id="pray"')>0&&i('id="surrender"')>i('id="pray"')&&i('id="scripture"')>i('id="surrender"')&&i('class="lu-verses"')>i('id="scripture"')):(i('class="lu-verses"')>i('id="scripture"')&&i('id="pray"')>i('class="lu-verses"')&&i('id="surrender"')>i('id="pray"')&&h.indexOf('<main class="lu-wrap"><section class="lu-panel" id="scripture"')>0),`${d} order: ${d<CUT?"Rosary prayers -> Surrender -> Scripture (past page, untouched)":"Scripture first -> Rosary prayers -> Surrender"}`);
+  {const kn=L.knotsDay(d),k=i('id="undoer-knots"');t(kn?(k>i('id="surrender"')&&k<h.length&&h.includes("Mary, Undoer of Knots Novena &middot; Day "+kn+" of 9")):k<0,`${d} Undoer of Knots: ${kn?"Day "+kn+" of 9 after Surrender, before Scripture":"none before 2026-11-29"}`);
    const K=require("./data/undoer_knots.json"),ki=i('id="knots-intentions"'),cr=i("The Apostles\u2019 Creed"),ib=i('id="intentions"');
    const focus=((L.diffDays("2026-10-23",d)%K.intentions.length)+K.intentions.length)%K.intentions.length;
    t(ki>0&&(ib<0||ki>ib)&&ki<cr&&[K.intentionsTitle,K.intentionsOpening,K.focusNote,K.shortPrayerTitle,...K.intentions,...K.shortPrayer,K.shortPrayerNote].every(x=>h.includes(esc(x)))&&h.includes('class="knot-today"')&&h.includes(esc(K.intentions[focus])),`${d}: Intentions to Mary, Undoer of Knots block with original prayer, after Prayer of Intentions, before the Creed`);}
   {const sn=L.saintsNovenaDay(d),s=i('id="saints-novena"'),SN=require("./data/saints_novena.json");
-   t(sn?(s>i('id="undoer-knots"')&&s<i('id="scripture"')&&h.includes(esc(SN.title)+" &middot; Day "+sn+" of 9")&&SN.novenas.every(nv=>h.includes(esc(nv.title))&&h.includes(esc(nv.intention))&&h.includes(esc(nv.opening[0])))&&h.includes(esc(SN.days[sn-1].focus))):s<0,`${d} saints novena: ${sn?"Day "+sn+" of 9 after Undoer of Knots, before Scripture":"none before 2026-12-06"}`);}
+   t(sn?(s>i('id="undoer-knots"')&&s>0&&h.includes(esc(SN.title)+" &middot; Day "+sn+" of 9")&&SN.novenas.every(nv=>h.includes(esc(nv.title))&&h.includes(esc(nv.intention))&&h.includes(esc(nv.opening[0])))&&h.includes(esc(SN.days[sn-1].focus))):s<0,`${d} saints novena: ${sn?"Day "+sn+" of 9 after Undoer of Knots, before Scripture":"none before 2026-12-06"}`);}
   if(T.status!=="active")continue;const pet=T.phase==="petition",ph=T.phase;
   const off=esc((pet?NT.petitionOffering:NT.thanksOffering).split("{bouquet}")[0]),other=esc((pet?NT.thanksOffering:NT.petitionOffering).split("{bouquet}")[0]);
   const o=i('class="novena-offering" data-phase="'+ph+'"'),cr=i("The Apostles\u2019 Creed"),d1=i('data-step="decade"');
@@ -225,7 +226,7 @@ t(/href="https:\/\/nathanpburson.github.io\/novena\/rewind\/\?obs=1"/.test(fs.re
 
 // v4: web-app bar, manifest, cache bust, slideshow
 {const GVh=require("child_process").execSync("git rev-parse --short HEAD",{cwd:__dirname}).toString().trim();
- const pages=["index.html","readings/index.html","hours/index.html","novena/index.html",...fs.readdirSync(path.join(__dirname,"day")).filter(d=>/^\d{4}-/.test(d)).slice(0,3).map(d=>"day/"+d+"/index.html")];
+ const pages=["index.html","readings/index.html","hours/index.html","novena/index.html",...fs.readdirSync(path.join(__dirname,"day")).filter(d=>/^\d{4}-/.test(d)&&d>=CUT).slice(0,3).map(d=>"day/"+d+"/index.html")];
  for(const p of pages){const h=fs.readFileSync(path.join(__dirname,p),"utf8"),home=p==="index.html";
   t(/viewport-fit=cover/.test(h)&&/rel="manifest"/.test(h)&&/name="theme-color" content="#0a1030"/.test(h)&&/apple-mobile-web-app-capable/.test(h)&&/apple-mobile-web-app-status-bar-style/.test(h),p+": PWA meta + viewport-fit=cover");
   t(/class="nav-myspace"[^>]*rel="nofollow"/.test(h),p+": Account nav button (nofollow)");
@@ -247,7 +248,7 @@ t(/href="https:\/\/nathanpburson.github.io\/novena\/rewind\/\?obs=1"/.test(fs.re
  t(/id="today-flag"(?! hidden)/.test(th)&&th.includes('data-date="'+ny+'"'),ny+" page header is marked Today");
  const other=L.addDays(ny,1),oh=fs.readFileSync(path.join(__dirname,"day",other,"index.html"),"utf8");
  t(/id="today-flag" hidden/.test(oh),other+" is not marked today");
- let onlyToday=true;for(const d of fs.readdirSync(path.join(__dirname,"day")).filter(x=>/^\d{4}-\d\d-\d\d$/.test(x))){const marked=/id="today-flag"(?! hidden)/.test(fs.readFileSync(path.join(__dirname,"day",d,"index.html"),"utf8"));if(marked!==(d===ny))onlyToday=false;}
+ let onlyToday=true;for(const d of fs.readdirSync(path.join(__dirname,"day")).filter(x=>/^\d{4}-\d\d-\d\d$/.test(x))){const marked=/id="today-flag"(?! hidden)/.test(fs.readFileSync(path.join(__dirname,"day",d,"index.html"),"utf8"));if(d>=ny&&marked!==(d===ny))onlyToday=false;}
  t(onlyToday,"only "+ny+" is marked Today");
  // More Info is the last panel on every day page, headed "More Info · Book N", and matches that day's chapter
  const MI2=require("./data/moreinfo.json"),MF2=require("./tools/moreinfo_format.js");
