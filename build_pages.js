@@ -58,12 +58,15 @@ const saintsNovenaBox=T=>{const n=T.saintsNovenaDay;if(!SN||!n)return "";const d
   h+=pr("End: Sign of the Cross",P.sign)+`</section>`;
   return h};
 // Nathan (live, Dec 9 2026 ~1:41 AM ET): "going forward add a novena to saint dwynwen as well ..." -> continual 9-day novena, Day 1 = 2026-12-08, own panel after the saints novena; day pages from 2026-12-08 on only.
+// Nathan (live, Dec 9 2026 ~1:46-1:47 AM ET): the overarching intention of everything on the page: headline = the spouse intention; careers = short secondary line. Text lives in data/dwynwen_novena.json (intention, intentionSecondary). Day pages from 2026-12-08 on only.
+const MAIN_INTENTION_FROM="2026-12-08";
+const mainIntentionBox=date=>(!DW||date<MAIN_INTENTION_FROM)?"":`<div class="lu-note main-intention" id="main-intention"><p class="lu-muted" style="margin:0 0 4px"><span class="lu-chip">Main Intention</span></p><p class="lu-intent" style="font-size:21px;line-height:1.35"><b>${esc(DW.intention)}</b></p>`+(DW.intentionSecondary?`<p class="lu-muted" style="margin-top:4px">${esc(DW.intentionSecondary)}</p>`:"")+`</div>`;
 const DW=fs.existsSync(path.join(R,"data/dwynwen_novena.json"))?J("data/dwynwen_novena.json"):null;
 const DWYNWEN_FROM="2026-12-08";
 const dwynwenDay=date=>{if(!DW)return null;const k=L.diffDays(DW.startDate,date);return k<0?null:k%9+1};
 const dwynwenBox=(T,date)=>{const n=dwynwenDay(date);if(!DW||!n||date<DWYNWEN_FROM)return "";const day=DW.days[n-1],P=C.prayers;
   return `<section class="lu-panel" id="dwynwen-novena"><div class="lu-tabhead">${esc(DW.title)} &middot; Day ${n} of 9 &middot; ${esc(fmt(date))}</div>`+
-    `<p class="lu-muted">${esc(DW.intro)}</p><p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(DW.intention)}</i></p>`+(day&&day.focus?`<p class="lu-muted"><b>Today:</b> ${esc(day.focus)}</p>`:"")+
+    `<p class="lu-muted">${esc(DW.intro)}</p><p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(DW.intention)}</i></p>`+(DW.intentionSecondary?`<p class="lu-muted">${esc(DW.intentionSecondary)}</p>`:"")+(day&&day.focus?`<p class="lu-muted"><b>Today:</b> ${esc(day.focus)}</p>`:"")+
     pr("Begin: Sign of the Cross",P.sign)+prs(DW.prayerTitle,DW.prayer)+
     pr("Our Father",P.ourFather)+pr("Hail Mary",P.hailMary)+pr("Glory Be",P.glory)+pr("End: Sign of the Cross",P.sign)+`</section>`};
 function credit(t){const m=ART[t],c=CR[t]||{};return `<li><b>${esc(c.title||m.title)}</b> &mdash; ${esc(c.artist||m.artist)}${c.date?" ("+esc(c.date)+")":""} &middot; ${esc(m.license)} &middot; <a href="${esc(m.source)}" rel="noopener">source</a></li>`}
@@ -149,7 +152,7 @@ ${active?`<p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(i
   // ---- 1. PRAYERS FIRST: the full Rosary with the 54 Day Novena prayers in their traditional places ----
   const fill=x=>x.replace("{request}",intention()).replace("{bouquet}",NT.bouquet[T.mystery]);
   const hm10=pr("Hail Mary (ten times)",P.hailMary),tail=pr("Glory Be",P.glory)+pr("Fatima Prayer",P.fatima);
-  h+=`<section class="lu-panel" id="pray"><div class="lu-tabhead">Prayers &middot; The Rosary${active?` Novena &middot; Day ${T.day} &middot; ${pet?"Petition":"Thanksgiving"}`:""}</div>
+  h+=`<section class="lu-panel" id="pray"><div class="lu-tabhead">Prayers &middot; The Rosary${active?` Novena &middot; Day ${T.day} &middot; ${pet?"Petition":"Thanksgiving"}`:""}</div>${mainIntentionBox(date)}
 <p class="lu-muted">${active?(pet?"Days 1&ndash;27: prayed in petition.":"Days 28&ndash;54: prayed in thanksgiving.")+` <span class="m-${T.mystery}">${MN[T.mystery]} Mysteries</span>.`:`<span class="m-${T.mystery}">${MN[T.mystery]} Mysteries</span>.`}</p>
 <h3 class="lu-step" data-step="opening">Opening</h3>`.replace('<h3',rosaryArt(date,T.mystery)+'<h3')+pr("The Sign of the Cross",P.sign)+
    (active?`<div class="novena-offering" data-phase="${T.phase}">`+pr(pet?"Novena Opening Offering (in Petition)":"Novena Opening Offering (in Thanksgiving)",fill(pet?NT.petitionOffering:NT.thanksOffering))+`</div>`:"")+(date>="2026-10-24"?intentionsBox():"")+knotsIntentionsBox(date)+
