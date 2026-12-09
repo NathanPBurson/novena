@@ -144,7 +144,8 @@ ${active?`<p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(i
   if(active)h+=`<section class="lu-panel" id="surrender"><div class="lu-tabhead">Surrender Novena (Don Dolindo Ruotolo) &middot; Day ${T.surrenderDay} of 9</div>`+pr("Day "+T.surrenderDay,C.surrender[T.surrenderDay-1])+pr("Ten times",C.surrenderRefrain)+pr("To Our Lady",C.surrenderMarian)+`</section>`;
   else h+=`<section class="lu-panel" id="surrender"><div class="lu-tabhead">Surrender Novena</div><p>${T.status==="done"?"The 54 day novena is finished. Deo gratias! You may begin the Surrender Novena again at any time:":""}</p>`+pr("Day 1",C.surrender[0])+pr("Ten times",C.surrenderRefrain)+`</section>`;
   h+=knotsBox(T)+saintsNovenaBox(T);
-  h+=miBlock; // More Info stays the last panel
+  // Nathan (live, Dec 9 2026 ~1:17 AM ET): "move our more info on Leviticus 4 up to right below Leviticus 4" -> only the Dec 8 page (Leviticus 4)
+  if(date==="2026-12-08"){const se=h.indexOf("</section>",h.indexOf('<section class="lu-panel" id="scripture">'))+10;h=h.slice(0,se)+miBlock+h.slice(se);} else h+=miBlock; // all other days: More Info stays the last panel
   h+=`<script src="${root}js/logic.js?v=${GV}"></script><script>(function(){var p=document.querySelector("main [data-date]"),f=document.getElementById("today-flag");if(!p||!f||!window.NovenaLogic)return;if(p.getAttribute("data-date")===NovenaLogic.todayNY())f.removeAttribute("hidden");else f.setAttribute("hidden","");})();</script>`;
   return shell(`${fmt(date)} · ${r.name} ${r.chapter} · Pio's Lost Sheep`,root,h);
 }
