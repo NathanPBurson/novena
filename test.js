@@ -294,12 +294,12 @@ t(/href="https:\/\/nathanpburson.github.io\/novena\/rewind\/\?obs=1"/.test(fs.re
  t(/id="today-flag" hidden/.test(oh),other+" is not marked today");
  let onlyToday=true;for(const d of fs.readdirSync(path.join(__dirname,"day")).filter(x=>/^\d{4}-\d\d-\d\d$/.test(x))){const marked=/id="today-flag"(?! hidden)/.test(fs.readFileSync(path.join(__dirname,"day",d,"index.html"),"utf8"));if(d>=ny&&marked!==(d===ny))onlyToday=false;}
  t(onlyToday,"only "+ny+" is marked Today");
- // More Info is the last panel on every day page (except Dec 8 2026 / Leviticus 4, where Nathan asked it right below the Scripture; checked there instead), headed "More Info · Book N", and matches that day's chapter
+ // Nathan Dec 10 2026 2:31 PM ET: More Info (trivia) directly after the Scripture on every day page, headed "More Info · Book N", and matches that day's chapter
  const MI2=require("./data/moreinfo.json"),MF2=require("./tools/moreinfo_format.js");
  let mi=true,seen=0;for(const d of fs.readdirSync(path.join(__dirname,"day")).filter(x=>/^\d{4}-\d\d-\d\d$/.test(x))){const h=fs.readFileSync(path.join(__dirname,"day",d,"index.html"),"utf8"),r=L.compute(d,site,books),entry=MI2.chapters[r.reading.book+":"+r.reading.chapter];
   const at=h.indexOf('id="more-info"'),after=at<0?"":h.slice(h.indexOf("</section>",at)+10).split("<script")[0];
-  if(!(MF2.ready(entry)&&at>h.indexOf('id="scripture"')&&h.includes(`More Info &middot; ${r.reading.name} ${r.reading.chapter}`)&&(d==="2026-12-08"?h.slice(h.indexOf("</section>",h.indexOf('<section class="lu-panel" id="scripture">'))+10).startsWith('<section class="lu-panel" id="more-info">'):!/<section[\s>]/.test(after))&&(h.match(/<section class="lu-panel" id="more-info">/g)||[]).length===1&&!/id="trivia"|id="biay"/.test(h)))mi=false;else seen++;}
- t(mi&&seen>=1,"More Info on every day page, last, once, headed More Info · book chapter, no Trivia or Bible in a Year panel ("+seen+" pages)");
+  if(!(MF2.ready(entry)&&at>h.indexOf('id="scripture"')&&h.includes(`More Info &middot; ${r.reading.name} ${r.reading.chapter}`)&&h.slice(h.indexOf("</section>",h.indexOf('<section class="lu-panel" id="scripture">'))+10).startsWith('<section class="lu-panel" id="more-info">')&&(h.match(/<section class="lu-panel" id="more-info">/g)||[]).length===1&&!/id="trivia"|id="biay"/.test(h)))mi=false;else seen++;}
+ t(mi&&seen>=1,"More Info on every day page, right after the Scripture, once, headed More Info · book chapter, no Trivia or Bible in a Year panel ("+seen+" pages)");
  let windowOk=true;for(let d=ny;d<=last;d=L.addDays(d,1)){const h=fs.readFileSync(path.join(__dirname,"day",d,"index.html"),"utf8"),r=L.compute(d,site,books);
   if(!h.includes(`More Info &middot; ${r.reading.name} ${r.reading.chapter}`))windowOk=false;}
  t(windowOk,"More Info is on each day through the Tuesday refill ("+ny+" to "+last+") and matches that day's chapter");
