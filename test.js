@@ -129,8 +129,15 @@ const pd=L.compute("2026-09-20",site,books);t(pd.phase==="petition"&&L.compute("
    "St. Joan intention":after('data-saint-novena="joan"',3000),
    "St. Thomas intention":after('data-saint-novena="thomas"',3000)};
   const missing=Object.keys(checks).filter(k=>!checks[k]);
-  if(d>="2026-12-08")t(pos.length===9&&okText&&!missing.length,`${d} spouse intention emphasized (bold "Especially:") after all 9 intention blocks${missing.length?" - missing: "+missing.join(", "):""}`);
-  else t(pos.length===0,`${d} no spouse-emphasis blocks (past page)`);}}
+  // Nathan (voice call, Dec 10 2026 ~3:47 AM ET): new "Prayer for Holy Marriage and the Spouses God Intends" block right after the Prayer of Intentions, with its own "Especially:" line; day pages from 2026-12-09 on -> 10 emphasized blocks.
+  const MI=fs.existsSync(path.join(__dirname,"data/marriage_intentions.json"))?require("./data/marriage_intentions.json"):null,mFrom=(MI&&MI.fromDate)||"2026-12-09";
+  const miN=(h.match(/id="marriage-intentions"/g)||[]).length,ib0=h.indexOf('id="intentions"'),mi=h.indexOf('id="marriage-intentions"'),ki0=h.indexOf('id="knots-intentions"');
+  const miOk=MI&&miN===1&&ib0<mi&&mi<ki0&&[MI.title,MI.opening,...MI.items].every(x=>h.includes(esc(x)))&&after('id="marriage-intentions"',4000)&&!/Genevieve|Genny|Jenny|Nathan/i.test(JSON.stringify([MI.title,MI.opening,MI.items]));
+  if(d>=mFrom){checks["Prayer for Holy Marriage and the Spouses God Intends"]=after('id="marriage-intentions"',4000);
+   const missing2=Object.keys(checks).filter(k=>!checks[k]);
+   t(pos.length===10&&okText&&!missing2.length&&miOk,`${d} spouse intention emphasized (bold "Especially:") after all 10 intention blocks, incl. new marriage/spouse block after the Prayer of Intentions${missing2.length?" - missing: "+missing2.join(", "):""}`);}
+  else if(d>="2026-12-08")t(pos.length===9&&okText&&!missing.length&&miN===0,`${d} spouse intention emphasized (bold "Especially:") after all 9 intention blocks; no marriage block (before Dec 9)${missing.length?" - missing: "+missing.join(", "):""}`);
+  else t(pos.length===0&&miN===0,`${d} no spouse-emphasis blocks (past page)`);}}
 // 6. /rewind/ OBS playlist page
 {const RW=require("./data/rewind.json"),id=RW.videoId,h=fs.readFileSync(path.join(__dirname,"rewind/index.html"),"utf8"),js=fs.readFileSync(path.join(__dirname,"js/rewind.js"),"utf8");
  t(/^[A-Za-z0-9_-]{11}$/.test(id)&&h.includes(`window.REWIND_YT_ID=${JSON.stringify(id)}`),"rewind fallback YouTube ID from data/rewind.json");

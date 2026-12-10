@@ -66,6 +66,11 @@ const spouseEmphasis=(date,cls="")=>date<MAIN_INTENTION_FROM?"":`<p class="spous
 const MAIN_INTENTION_FROM="2026-12-08";
 const mainIntentionBox=date=>(!DW||date<MAIN_INTENTION_FROM)?"":`<div class="lu-note main-intention" id="main-intention"><p class="lu-muted" style="margin:0 0 4px"><span class="lu-chip">Main Intention</span></p><p class="lu-intent" style="font-size:21px;line-height:1.35"><b>${esc(DW.intention)}</b></p>`+(DW.intentionSecondary?`<p class="lu-muted" style="margin-top:4px">${esc(DW.intentionSecondary)}</p>`:"")+`</div>`;
 const DW=fs.existsSync(path.join(R,"data/dwynwen_novena.json"))?J("data/dwynwen_novena.json"):null;
+// Nathan (voice call, Dec 10 2026 ~3:47 AM ET): add a new intention block for holy marriage, the spouses God intends (Genesis 2:18; Matthew 19:6),
+// the healing and restoration of all marriages and families, the right relationships God intends, and extra grace for the whole world and all of us.
+// Text lives in data/marriage_intentions.json. Own block right after the Prayer of Intentions, followed by the bold "Especially:" spouse line like every intention block. Day pages from the site day 2026-12-09 on only; past pages untouched.
+const MI_=fs.existsSync(path.join(R,"data/marriage_intentions.json"))?J("data/marriage_intentions.json"):null;
+const marriageIntentionsBox=date=>(!MI_||date<(MI_.fromDate||"2026-12-09"))?"":`<div class="lu-prayer" id="marriage-intentions"><h4>${esc(MI_.title)}</h4><p>${esc(MI_.opening)}</p><ul>${MI_.items.map(x=>"<li>"+esc(x)+"</li>").join("")}</ul>${spouseEmphasis(date)}</div>`;
 const DWYNWEN_FROM="2026-12-08";
 const dwynwenDay=date=>{if(!DW)return null;const k=L.diffDays(DW.startDate,date);return k<0?null:k%9+1};
 const dwynwenBox=(T,date)=>{const n=dwynwenDay(date);if(!DW||!n||date<DWYNWEN_FROM)return "";const day=DW.days[n-1],P=C.prayers;
@@ -159,7 +164,7 @@ ${active?`<p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(i
   h+=`<section class="lu-panel" id="pray"><div class="lu-tabhead">Prayers &middot; The Rosary${active?` Novena &middot; Day ${T.day} &middot; ${pet?"Petition":"Thanksgiving"}`:""}</div>${mainIntentionBox(date)}
 <p class="lu-muted">${active?(pet?"Days 1&ndash;27: prayed in petition.":"Days 28&ndash;54: prayed in thanksgiving.")+` <span class="m-${T.mystery}">${MN[T.mystery]} Mysteries</span>.`:`<span class="m-${T.mystery}">${MN[T.mystery]} Mysteries</span>.`}</p>
 <h3 class="lu-step" data-step="opening">Opening</h3>`.replace('<h3',rosaryArt(date,T.mystery)+'<h3')+pr("The Sign of the Cross",P.sign)+
-   (active?`<div class="novena-offering" data-phase="${T.phase}">`+pr(pet?"Novena Opening Offering (in Petition)":"Novena Opening Offering (in Thanksgiving)",fill(pet?NT.petitionOffering:NT.thanksOffering))+`</div>`:"")+(date>="2026-10-24"?intentionsBox(date):"")+knotsIntentionsBox(date)+
+   (active?`<div class="novena-offering" data-phase="${T.phase}">`+pr(pet?"Novena Opening Offering (in Petition)":"Novena Opening Offering (in Thanksgiving)",fill(pet?NT.petitionOffering:NT.thanksOffering))+`</div>`:"")+(date>="2026-10-24"?intentionsBox(date):"")+marriageIntentionsBox(date)+knotsIntentionsBox(date)+
    pr("The Apostles\u2019 Creed",P.creed)+pr("Our Father",P.ourFather)+pr("Hail Mary (three times, for faith, hope and charity)",P.hailMary)+tail;
   const KP=(date>=KNOTS_INTERLEAVE_FROM)?knotsParts(T):null;
   m.decades.forEach((d,i)=>{const rd=C.mysteryReadings[T.mystery][i];
