@@ -119,7 +119,7 @@ const pd=L.compute("2026-09-20",site,books);t(pd.phase==="petition"&&L.compute("
   // expected anchors: right after each intention block
   const after=(anchor,within=900)=>{const a=h.indexOf(anchor);if(a<0)return false;const e=h.indexOf('data-spouse-especially',a);return e>a&&e-a<within;};
   const checks={
-   "54-day novena Intention line (date card)":after('<span class="lu-chip">Intention</span> <i>the favor I place in your hands</i></p>',200),
+   "54-day novena Intention line (date card)":after('<span class="lu-chip">Intention</span> <i>the favor I place in your hands</i></p>',1400), // 1400: from Dec 10 on, the new First Major Intention line (Nathan, Dec 10 2026 6:56 PM ET) sits between the date-card Intention line and the "Especially:" spouse line
    "Prayer of Intentions":after('id="intentions"',20000),
    "Intentions to Mary, Undoer of Knots":after('id="knots-intentions"',20000),
    "Undoer of Knots novena intention":after('data-knots-part="before-decade-1"',3000),
@@ -317,6 +317,21 @@ t(/href="https:\/\/nathanpburson.github.io\/novena\/rewind\/\?obs=1"/.test(fs.re
  t(home.includes(leadEmbed)&&home.includes(esc(lead.title))&&home.includes("https://i.ytimg.com/vi/oQA8JcV-YgM/maxresdefault.jpg")&&(!lead.duration||home.includes(lead.duration))&&newest.length===6&&newest.every(s=>home.includes('src="https://www.youtube.com/embed/'+s.id+'"')&&home.includes(esc(s.title))&&home.includes(esc(s.summary))&&home.includes(s.duration))&&home.includes("Newest Shorts on the channel.")&&(home.match(/class="ep-short empty"/g)||[]).length===0&&home.includes('href="day/'+ny+'/"')&&home.includes("https://discord.gg/HqXPUEd5JQ")&&home.includes("Tithe Your Shekels: https://ko-fi.com/pioslostsheep")&&!/\bdonate\b/i.test(home)&&!/\btip\b/i.test(home),"home embeds the newest long upload with its thumbnail and the six newest Shorts, links today's page, and keeps tithing shekels");
  t(!/original live|unlisted source/i.test(eh+home+dayh)&&fs.existsSync(path.join(__dirname,"images/episodes/3A509tCcfCw.jpg")),"episode pages stay on the public upload; approved thumbnail is on disk");
 }
+// First Major Intention (Nathan, Dec 10 2026, 6:56 PM ET): "let's add as our major intent on our prayers for me to stop begging and trust God. I need this remembered and prioritized".
+// -> new FIRST major intention, emphasized, above the spouse "Main Intention" box, above every "Especially:" spouse line, and above the St. Dwynwen novena's own spouse intention. Day pages from 2026-12-10 on; past pages none.
+{const FM=fs.existsSync(path.join(__dirname,"data/first_major_intention.json"))?require("./data/first_major_intention.json"):null,ff=(FM&&FM.fromDate)||"2026-12-10";
+ t(FM&&/stop begging and grasping/.test(FM.text)&&/trust God completely/.test(FM.text)&&/^First and above all/.test(FM.text)&&!/Genevieve|Genny|Jenny|Nathan|Gen\b/i.test(JSON.stringify(FM.text)),"first major intention data: stop begging + trust God completely; generic, no private names");
+ for(const d of fs.readdirSync(path.join(__dirname,"day")).filter(x=>/^\d{4}-\d\d-\d\d$/.test(x))){const h=fs.readFileSync(path.join(__dirname,"day",d,"index.html"),"utf8");
+  const fm=[...h.matchAll(/data-first-major="1"/g)].map(m=>m.index),sp=[...h.matchAll(/data-spouse-especially="1"/g)].map(m=>m.index);
+  const top=h.indexOf('class="first-major-top"'),mi=h.indexOf('id="main-intention"');
+  const dw=h.indexOf('id="dwynwen-novena"'),dwInt=dw<0?-1:h.indexOf('<p class="lu-intent"><span class="lu-chip">Intention</span>',dw);
+  const dwFm=dw<0?-1:h.indexOf('data-first-major="1"',dw);
+  if(d>=ff){
+   // every spouse "Especially:" line has a first-major line directly before it
+   const paired=sp.every(p=>{const prev=fm.filter(x=>x<p).pop();return prev!==undefined&&p-prev<1500&&!sp.some(q=>q>prev&&q<p);});
+   const dwOk=dw<0||(dwFm>dw&&dwFm<dwInt);
+   t(top>=0&&mi>top&&paired&&fm.length===sp.length+2&&dwOk&&h.includes(esc(FM.text)),`${d} First Major Intention (stop begging, trust God) emphasized above the Main Intention box, above all ${sp.length} "Especially:" spouse lines, and above the St. Dwynwen spouse intention`);
+  } else t(fm.length===0&&top<0,`${d} no First Major Intention (before ${ff})`);}}
 console.log("NY today:",L.todayNY());process.exit(ok?0:1);
 
 
