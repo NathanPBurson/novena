@@ -1562,6 +1562,151 @@
    "callout": "“Be holy, for I am Holy” · 11:44",
    "image": "images/scenes/lev-11-40.jpg",
    "pop": true
+  },
+  {
+   "ref": "lev:13",
+   "after": 10,
+   "scene": "A physician examines the marks of leprosy",
+   "art": [
+    "File:Leprosy diagnosis, 16th century.jpg"
+   ],
+   "callout": "“at his judgment he shall be separated” · 13:3",
+   "pop": true,
+   "image": "images/scenes/lev-13-10.jpg"
+  },
+  {
+   "ref": "lev:13",
+   "after": 20,
+   "scene": "King Uzziah struck with leprosy",
+   "art": [
+    "File:Koning Uzziah geteisterd door melaatsheid, RP-P-OB-32.619.jpg"
+   ],
+   "callout": "“the plague of leprosy” · 13:20",
+   "pop": true,
+   "image": "images/scenes/lev-13-20.jpg"
+  },
+  {
+   "ref": "lev:13",
+   "after": 30,
+   "scene": "Gehazi is struck with Naaman’s leprosy",
+   "art": [
+    "File:Augustin Hirschvogel, Elisha Punishes Gehazi with Naaman's Leprosy, 1547, NGA 39366.jpg"
+   ],
+   "callout": "“the leprosy of the head and the beard” · 13:30",
+   "pop": true,
+   "image": "images/scenes/lev-13-30.jpg"
+  },
+  {
+   "ref": "lev:13",
+   "after": 40,
+   "scene": "King Uzziah leprous on the forehead",
+   "art": [
+    "File:Koning Uzziah geteisterd door melaatsheid, RP-P-1898-A-20080.jpg"
+   ],
+   "callout": "“leprosy, which has arisen in the baldness” · 13:43",
+   "pop": true,
+   "image": "images/scenes/lev-13-40.jpg"
+  },
+  {
+   "ref": "lev:13",
+   "after": 50,
+   "scene": "A leprous child set apart with beggars",
+   "art": [
+    "File:Twee bedelaars met een melaats kind, RP-P-1903-A-23252.jpg"
+   ],
+   "callout": "“he shall live alone outside the camp” · 13:46",
+   "pop": true,
+   "image": "images/scenes/lev-13-50.jpg"
+  },
+  {
+   "ref": "lev:14",
+   "after": 10,
+   "scene": "Naaman washes in the Jordan and is made clean",
+   "art": [
+    "File:Naaman washes in Jordan.jpg"
+   ],
+   "callout": "“he shall be washed with water” · 14:8",
+   "pop": true,
+   "image": "images/scenes/lev-14-10.jpg"
+  },
+  {
+   "ref": "lev:14",
+   "after": 20,
+   "scene": "Christ cleanses a leper",
+   "art": [
+    "File:CodexEgberti-Fol021vCleansingOfTheLeper.jpg"
+   ],
+   "callout": "“the man will be duly cleansed” · 14:20",
+   "pop": true,
+   "image": "images/scenes/lev-14-20.jpg"
+  },
+  {
+   "ref": "lev:14",
+   "after": 30,
+   "scene": "Christ heals ten lepers",
+   "art": [
+    "File:Brooklyn Museum - The Healing of Ten Lepers (Guérison de dix lépreux) - James Tissot - overall.jpg"
+   ],
+   "callout": "“if he is poor” · 14:21",
+   "pop": true,
+   "image": "images/scenes/lev-14-30.jpg"
+  },
+  {
+   "ref": "lev:14",
+   "after": 40,
+   "scene": "Christ cleanses a leper, in the Monreale mosaics",
+   "art": [
+    "File:Christ and leper man.jpg"
+   ],
+   "callout": "“the sacrifice of a leper” · 14:32",
+   "pop": true,
+   "image": "images/scenes/lev-14-40.jpg"
+  },
+  {
+   "ref": "lev:14",
+   "after": 50,
+   "scene": "Christ cleanses ten lepers, from the Codex Aureus",
+   "art": [
+    "File:CodexAureus Cleansing of the ten lepers.jpg"
+   ],
+   "callout": "“every kind of leprosy and plague” · 14:54",
+   "pop": true,
+   "image": "images/scenes/lev-14-50.jpg"
+  },
+  {
+   "ref": "lev:15",
+   "after": 10,
+   "scene": "Naaman is healed after he washes",
+   "art": [
+    "File:Genezing van Naäman, RP-P-1898-A-19980.jpg"
+   ],
+   "callout": "“having washed with water, he shall be unclean until evening” · 15:10",
+   "pop": true,
+   "image": "images/scenes/lev-15-10.jpg"
+  },
+  {
+   "ref": "lev:15",
+   "after": 20,
+   "scene": "The woman with a flow of blood reaches toward Christ",
+   "art": [
+    "File:Monreale - Healing of the Woman with an Issue of Blood.jpg",
+    "File:Healing of a bleeding women Marcellinus-Peter-Catacomb.jpg"
+   ],
+   "callout": "“she shall be separated for seven days” · 15:19",
+   "pop": true,
+   "image": "images/scenes/lev-15-20.jpg"
+  },
+  {
+   "ref": "lev:15",
+   "after": 30,
+   "scene": "The woman with a flow of blood is healed",
+   "art": [
+    "File:Brooklyn Museum - The Woman with an Issue of Blood (L'hémoroïsse) - James Tissot.jpg",
+    "File:Jesus healing the bleeding woman Louvre OA7876-7877-7878.jpg"
+   ],
+   "callout": "“on the eighth day she shall offer for herself” · 15:29",
+   "pop": true,
+   "image": "images/scenes/lev-15-30.jpg"
   }
  ]
 }
