@@ -10,8 +10,9 @@ for(const [d,day,b,ch,m] of cases){const r=L.compute(d,site,books);t(r.day===day
  t(c("2026-12-01").day===28&&c("2026-12-01").phase==="thanksgiving"&&c("2026-11-30").day===27&&c("2026-11-30").phase==="petition","days 1-27 petition, 28-54 thanksgiving after the restart");
  t(c("2026-11-03").day===54&&c("2026-10-22").day===42&&c("2026-09-11").day===1,"history unchanged: Sep 11 = Day 1, Oct 22 = Day 42, Nov 3 = Day 54 (same numbers modulo 54)");
  let okd=true;for(let i=0;i<400;i++){const d=L.addDays("2026-11-04",i),r=c(d);if(r.day!==i%54+1||r.surrenderDay!==(r.day-1)%9+1||r.status!=="active")okd=false}t(okd,"400 days after restart: day = days since anchor mod 54, never done/waiting");
- const tot=books.reduce((a,b)=>a+b.chapters,0),last=L.addDays("2026-10-21",tot-46+0);
- const w=c(L.addDays("2026-10-21",tot-45));t(tot===1334&&c(L.addDays("2026-10-21",tot-46)).reading.book==="rev"&&c(L.addDays("2026-10-21",tot-46)).reading.chapter===22&&w.reading.book==="gen"&&w.reading.chapter===1,"Scripture loops: Revelation 22 is followed by Genesis 1 (1334 chapters)");
+ const tot=books.reduce((a,b)=>a+b.chapters,0),plan=L.readingPlan(books),end=L.addDays("2026-10-21",tot-1),wrap=L.addDays(end,1);
+ t(tot===1334&&plan.length===tot&&plan[0].book==="gen"&&plan[0].chapter===46&&plan[tot-1].book==="gen"&&plan[tot-1].chapter===45&&c(end).reading.book==="gen"&&c(end).reading.chapter===45&&c(wrap).reading.book==="gen"&&c(wrap).reading.chapter===46,"Scripture loops: Genesis 45 is followed by Genesis 46 (1334 chapters, each once)");
+ t(c("2026-12-12").reading.book==="lev"&&c("2026-12-12").reading.chapter===8&&c("2026-12-13").reading.book==="job"&&c("2026-12-13").reading.chapter===1&&c("2027-01-23").reading.book==="job"&&c("2027-01-23").reading.chapter===42&&c("2027-01-24").reading.book==="lev"&&c("2027-01-24").reading.chapter===9,"Job is read between Leviticus 8 (Dec 12) and Leviticus 9 (Jan 24 2027)");
  t(L.todayNY(new Date("2026-11-04T10:59:00Z"))==="2026-11-03"&&c(L.todayNY(new Date("2026-11-04T10:59:00Z"))).day===54&&c(L.todayNY(new Date("2026-11-04T11:00:00Z"))).day===1,"Day 1 begins at 6 AM ET on Nov 4 (11:00Z EST): 5:59 AM is still Day 54");}
 // 1b. Mary, Undoer of Knots (Nathan, Nov 29 2026 3:11 AM): continual 9-day loop, Day 1 = 2026-11-29, nothing before
 {const K=require("./data/undoer_knots.json");let okk=true;for(let i=0;i<400;i++){if(L.knotsDay(L.addDays("2026-11-29",i))!==i%9+1)okk=false}
@@ -53,9 +54,9 @@ for(const [d,h] of Object.entries(s1)){const r=L.compute(d,site,books),T=r;
 }
 // 2b. Nathan, Oct 24: one collage set after every 10 verses (v10, v20, ...) on today..+7, smaller and centered
 for(const [d,h] of Object.entries(s1)){const r=L.compute(d,site,books),n=require("./bible/cpdv/"+r.reading.book+".json").chapters[r.reading.chapter-1].length,ref=r.reading.book+":"+r.reading.chapter;
-  const want=[];for(let k=10;k<=n;k+=10)want.push(k);
-  const okSets=want.every(k=>{const sc=scenes.find(s=>s.ref===ref&&s.after===k),a=h.indexOf(`<span id="v${k}">`),f=h.indexOf('class="lu-collage"',a),b=h.indexOf(`<span id="v${k+1}">`);return sc&&a>0&&f>a&&(b<0||f<b)&&sc.art.every(x=>cred[x])});
-  t(okSets&&(h.match(/class="lu-collage"/g)||[]).length===want.length,`${d} ${r.reading.name} ${r.reading.chapter}: ${want.length} collage set(s), one after every 10 verses (${want.map(k=>"v"+k).join(", ")})`);}
+  const want=L.sceneAnchors(n);
+  const okSets=want.every(k=>{const sc=scenes.find(s=>s.ref===ref&&s.after===k)||(n<10&&scenes.find(s=>s.ref===ref&&s.after===n)),a=h.indexOf(`<span id="v${k}">`),f=h.indexOf('class="lu-collage"',a),b=h.indexOf(`<span id="v${k+1}">`);return sc&&a>0&&f>a&&(b<0||f<b)&&sc.art.every(x=>cred[x])});
+  t(okSets&&(h.match(/class="lu-collage"/g)||[]).length===want.length,`${d} ${r.reading.name} ${r.reading.chapter}: ${want.length} collage set(s) at ${want.map(k=>"v"+k).join(", ")||"(none)"}`);}
 {const py=fs.readFileSync(path.join(__dirname,"tools/build_collages.py"),"utf8"),win=Object.keys(s1).map(d=>{const r=L.compute(d,site,books);return r.reading.book+":"+r.reading.chapter});
  const ws=scenes.filter(s=>win.includes(s.ref));t(/C=pop\(C,sc\)/.test(py)&&/def torn/.test(py)&&/def halftone/.test(py)&&/def label/.test(py)&&!/outline=\(255,255,255/.test(py)&&ws.every(s=>s.pop===true&&s.callout&&/\d+:\d+$/.test(s.callout)),`Fisk pop overlays (torn corners, halftone, scripture callout label) built into every set in the window (${ws.length})`);}
 {const css=fs.readFileSync(path.join(__dirname,"css/lu.css"),"utf8");t(/\.lu-collage\{width:80%;max-width:640px;margin:18px auto;/.test(css)&&/@media\(max-width:640px\)\{\.lu-collage\{width:100%\}\}/.test(css),"collages 80% wide (max 640px), centered, full width on phones");}
@@ -307,7 +308,7 @@ t(/href="https:\/\/nathanpburson.github.io\/novena\/rewind\/\?obs=1"/.test(fs.re
   if(!h.includes(`More Info &middot; ${r.reading.name} ${r.reading.chapter}`))windowOk=false;}
  t(windowOk,"More Info is on each day through the Tuesday refill ("+ny+" to "+last+") and matches that day's chapter");
  const nf=fs.readFileSync(path.join(__dirname,"tools/nightly_fill.js"),"utf8");
- t(/moreinfo_format/.test(nf)&&/moreInfoReady\(/.test(nf)&&/break/.test(nf)&&!/reused:true/.test(nf),"nightly fill will not plan a day that lacks a complete More Info entry or its own art, and never clones another chapter's collage");
+ t(/moreinfo_format/.test(nf)&&/moreInfoReady\(/.test(nf)&&/break/.test(nf)&&!/reused:true/.test(nf)&&/color_guard/.test(nf)&&/sceneAnchors/.test(nf)&&/sceneAnchors/.test(fs.readFileSync(path.join(__dirname,"build_pages.js"),"utf8")),"nightly fill will not plan a day that lacks a complete More Info entry or its own full-color art, and never clones another chapter's collage");
  const allEps=require("./data/episodes.json").episodes,ep=allEps.find(e=>e.id==="3A509tCcfCw"),lead=allEps.find(e=>e.id==="oQA8JcV-YgM");
  const eh=fs.readFileSync(path.join(__dirname,"episodes/169/index.html"),"utf8"),home=fs.readFileSync(path.join(__dirname,"index.html"),"utf8"),dayh=fs.readFileSync(path.join(__dirname,"day/2026-11-07/index.html"),"utf8"),epi=fs.readFileSync(path.join(__dirname,"episodes/index.html"),"utf8");
  const embed='src="https://www.youtube.com/embed/3A509tCcfCw"';
@@ -347,7 +348,9 @@ t(/href="https:\/\/nathanpburson.github.io\/novena\/rewind\/\?obs=1"/.test(fs.re
  t(DW.days[2].focus===FOCUS&&!/swiftly/.test(DW.prayer.join(" ")),"rewrites data: St. Dwynwen Day 3 focus is the thanksgiving rewrite; Dwynwen prayer has no 'swiftly'");
  for(const d of fs.readdirSync(path.join(__dirname,"day")).filter(x=>/^\d{4}-\d\d-\d\d$/.test(x))){const h=fs.readFileSync(path.join(__dirname,"day",d,"index.html"),"utf8");
   if(d>="2026-12-10"){const fm=(h.match(/data-first-major="1"/g)||[]).length;
-   const okR=!/swiftly/.test(h)&&h.includes(esc(MERGED))&&h.includes(esc(HAPPY))&&h.includes(esc(M4))&&!/for an end to (suffering|pain|the feeling of loneliness)/.test(h)&&!/not just content but happy/.test(h)&&!/never to fail to recognize/.test(h)&&h.includes(esc(THANKS))&&fm===12&&(d!=="2026-12-10"||h.includes("<b>Today:</b> "+esc(FOCUS)));
+   const scripture=h.slice(h.indexOf('id="scripture"'), h.indexOf('id="more-info"')>0?h.indexOf('id="more-info"'):h.indexOf('id="pray"'));
+   const aside=h.replace(scripture,""); // Job 6 (and other chapters) use "swiftly" in the CPDV text; the ban is on the intention copy
+   const okR=!/swiftly/.test(aside)&&h.includes(esc(MERGED))&&h.includes(esc(HAPPY))&&h.includes(esc(M4))&&!/for an end to (suffering|pain|the feeling of loneliness)/.test(aside)&&!/not just content but happy/.test(aside)&&!/never to fail to recognize/.test(aside)&&h.includes(esc(THANKS))&&fm===12&&(d!=="2026-12-10"||h.includes("<b>Today:</b> "+esc(FOCUS)));
    t(okR,`${d} begging rewrites applied (no "swiftly"; merged suffering/pain/loneliness, joy/vocation, marriage item 4${d==="2026-12-10"?"; Dwynwen Today focus":""}) and First Major Intention present`);}
   else if(d>="2026-12-08")t(/swiftly/.test(h)&&!h.includes(esc(MERGED)),`${d} past page keeps earlier wording (untouched)`);}}
 console.log("NY today:",L.todayNY());process.exit(ok?0:1);
