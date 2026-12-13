@@ -1707,6 +1707,160 @@
    "callout": "“on the eighth day she shall offer for herself” · 15:29",
    "pop": true,
    "image": "images/scenes/lev-15-30.jpg"
+  },
+  {
+   "ref": "job:1",
+   "after": 10,
+   "scene": "Satan is given leave to touch all that Job has, and fire and ruin hang over the household",
+   "art": [
+    "File:Triptych of Job Bosch Groeningemuseum 01052015 1.jpg"
+   ],
+   "callout": "“everything that he has is in your hand” · 1:12",
+   "pop": true,
+   "image": "images/scenes/job-1-10.jpg"
+  },
+  {
+   "ref": "job:1",
+   "after": 20,
+   "scene": "The house falls, and Job is left among the wreck of his children and his goods",
+   "art": [
+    "File:The Mocking of Job (Jan Mandijn).jpg"
+   ],
+   "callout": "“The Lord gave, and the Lord has taken away” · 1:21",
+   "pop": true,
+   "image": "images/scenes/job-1-20.jpg"
+  },
+  {
+   "ref": "job:2",
+   "after": 10,
+   "scene": "Job's wife holds a candle to his sores and tells him to curse God and die",
+   "art": [
+    "File:La Tour Job IMG 4267-1.jpg"
+   ],
+   "callout": "“Bless God and die” · 2:9",
+   "pop": true,
+   "image": "images/scenes/job-2-10.jpg"
+  },
+  {
+   "ref": "job:3",
+   "after": 10,
+   "scene": "Job sits alone in the dark and curses the day he was born",
+   "art": [
+    "File:Léon Bonnat - Job.jpg"
+   ],
+   "callout": "“May the day perish on which I was born” · 3:3",
+   "pop": true,
+   "image": "images/scenes/job-3-10.jpg"
+  },
+  {
+   "ref": "job:3",
+   "after": 20,
+   "scene": "The terror Job feared comes down on him under a sky split by light and darkness",
+   "art": [
+    "File:William Blake - Satan Smiting Job with Sore Boils - Google Art Project.jpg"
+   ],
+   "callout": "“the terror that I feared has happened to me” · 3:25",
+   "pop": true,
+   "image": "images/scenes/job-3-20.jpg"
+  },
+  {
+   "ref": "job:4",
+   "after": 10,
+   "scene": "The three friends stand over Job, and Eliphaz asks who ever perished while innocent",
+   "art": [
+    "File:Jean Fouquet - Job and his False Comforters - WGA08033.jpg"
+   ],
+   "callout": "“who ever perished being innocent?” · 4:7",
+   "pop": true,
+   "image": "images/scenes/job-4-10.jpg"
+  },
+  {
+   "ref": "job:4",
+   "after": 20,
+   "scene": "Light breaks through a starry sky as Eliphaz tells of a vision in the night",
+   "art": [
+    "File:Bibliothèque Inguimbertine - MS 61 - Job et ses amis.jpg"
+   ],
+   "callout": "“in the horror of a vision by night” · 4:13",
+   "pop": true,
+   "image": "images/scenes/job-4-20.jpg"
+  },
+  {
+   "ref": "job:5",
+   "after": 10,
+   "scene": "Eliphaz keeps teaching Job: man is born to labor, and he will lay his case before God",
+   "art": [
+    "File:Abbot Frowin - Title Page of St. Gregory's \"Moralia\"- Job Visited by His Three Friends (ab - 1955.74 - Cleveland Museum of Art.tif"
+   ],
+   "callout": "“Man is born to labor, and the bird to fly” · 5:7",
+   "pop": true,
+   "image": "images/scenes/job-5-10.jpg"
+  },
+  {
+   "ref": "job:5",
+   "after": 20,
+   "scene": "Job looks up while Eliphaz says the God who wounds is the God who will heal",
+   "art": [
+    "File:Augustins - Job sur le tas de fumier - Gaspar de Crayer 2004 1 18.jpg"
+   ],
+   "callout": "“he wounds and he cures” · 5:18",
+   "pop": true,
+   "image": "images/scenes/job-5-20.jpg"
+  },
+  {
+   "ref": "job:6",
+   "after": 10,
+   "scene": "Job shows his sores and says the arrows of the Lord are in him",
+   "art": [
+    "File:José de Ribera - Job on the Ash Heap (ca. 1630).jpg"
+   ],
+   "callout": "“the arrows of the Lord are in me” · 6:4",
+   "pop": true,
+   "image": "images/scenes/job-6-10.jpg"
+  },
+  {
+   "ref": "job:6",
+   "after": 20,
+   "scene": "The friends stand back, afraid of his grief, like a stream that has run dry",
+   "art": [
+    "File:Job and his friends.jpg"
+   ],
+   "callout": "“merely by seeing my affliction, you are afraid” · 6:21",
+   "pop": true,
+   "image": "images/scenes/job-6-20.jpg"
+  },
+  {
+   "ref": "job:6",
+   "after": 30,
+   "scene": "Job asks his friends to listen and says they will find no iniquity on his tongue",
+   "art": [
+    "File:SAAM-XX105 1.jpg"
+   ],
+   "callout": "“you will not find iniquity on my tongue” · 6:30",
+   "pop": true,
+   "image": "images/scenes/job-6-30.jpg"
+  },
+  {
+   "ref": "job:7",
+   "after": 10,
+   "scene": "Job's flesh is covered with sores, and his days drag like a hired man's",
+   "art": [
+    "File:Kristian Zahrtmann - Job and His Friends - KMS1661 - Statens Museum for Kunst.jpg"
+   ],
+   "callout": "“My flesh is clothed with particles of rottenness” · 7:5",
+   "pop": true,
+   "image": "images/scenes/job-7-10.jpg"
+  },
+  {
+   "ref": "job:7",
+   "after": 20,
+   "scene": "Under the eyes of his friends, Job asks what man is that God examines him",
+   "art": [
+    "File:Giobbe visitato dagli amici - M. Preti.jpg"
+   ],
+   "callout": "“What is man, that you should praise him?” · 7:17",
+   "pop": true,
+   "image": "images/scenes/job-7-20.jpg"
   }
  ]
 }

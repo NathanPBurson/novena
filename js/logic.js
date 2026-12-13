@@ -27,15 +27,12 @@
     var phase = day <= n.petitionDays ? "petition" : "thanksgiving";
     var pd = Math.min(tot, Math.max(1, day));
     var mystery = site.mysteryMode === "novenaDay" ? CYCLE[(pd - 1) % 4] : WEEK[weekday(date)];
-    // Scripture: one chapter a day, in order through the whole canon. Independent of the 54-day loop; with reading.loop it wraps from the last chapter back to Genesis 1.
-    var idx = Math.max(0, diffDays(r.startDate, date)), total = 0, before = 0, seen = false;
-    books.forEach(function (bk) { if (bk.id === r.startBook) { seen = true; before = total + r.startChapter - 1; } total += bk.chapters; });
-    var pos = before + idx; if (r.loop) pos = pos % total;
-    var reading = null;
-    for (var b = 0, left = pos; b < books.length && !reading; b++) {
-      if (left < books[b].chapters) reading = { book: books[b].id, name: books[b].name, chapter: left + 1, usccb: books[b].usccb };
-      else left -= books[b].chapters;
-    }
+    // Scripture: one chapter a day through the Catholic chronological cycle (readingPlan).
+    // Independent of the 54-day loop. With reading.loop the day after the last chapter returns to the first (Genesis 46).
+    var plan = readingPlan(books), idx = Math.max(0, diffDays(r.startDate, date)), total = plan.length;
+    var pos = idx; if (r.loop && total) pos = ((pos % total) + total) % total;
+    var slot = plan[pos] || null;
+    var reading = slot ? { book: slot.book, name: slot.name, chapter: slot.chapter, usccb: slot.usccb } : null;
     var start = addDays(date, -(day - 1));
     return { date: date, day: day, cycle: cycle, prayerDay: pd, status: status, phase: phase, mystery: mystery,
       surrenderDay: (pd - 1) % 9 + 1, knotsDay: knotsDay(date), saintsNovenaDay: saintsNovenaDay(date), readingIndex: idx, reading: reading, startDate: start, endDate: addDays(start, tot - 1) };
@@ -74,6 +71,160 @@
     var m = Math.floor(ms / 6e4), d = Math.floor(m / 1440), h = Math.floor(m % 1440 / 60);
     return "in " + (d ? d + "d " : "") + h + "h " + (m % 60) + "m";
   }
-  var api = { nextStream: nextStream, streamForToday: streamForToday, countdown: countdown, ROLLOVER_HOURS: ROLLOVER_HOURS, todayNY: todayNY, compute: compute, addDays: addDays, diffDays: diffDays, nabreLink: nabreLink, knotsDay: knotsDay, KNOTS_START: KNOTS_START, saintsNovenaDay: saintsNovenaDay, SAINTS_NOVENA_START: SAINTS_NOVENA_START };
+  // Catholic chronological (salvation-history) cycle. One flat list of [bookId, chapter].
+  // Days on and after reading.startDate walk this list. The first entry is Genesis 46, so
+  // 2026-10-21 through 2026-12-12 stay Genesis 46–50, Exodus 1–40, Leviticus 1–8.
+  // 2026-12-13 through 2027-01-23 are Job 1–42 (the patriarchal book, read now, between Leviticus 8 and 9).
+  // 2027-01-24 resumes at Leviticus 9. The cycle ends with Genesis 1–45, so the wrap joins Genesis 45 to Genesis 46.
+  // Psalms are interleaved at the historical seams (Moses, David, Solomon, exile, return), not left in a block at the end.
+  var PS_MOSES = [90];
+  var PS_YOUTH = [8, 19, 23, 29, 144];
+  var PS_FLIGHT = [3, 4, 5, 7, 11, 12, 13, 17, 22, 25, 26, 27, 31, 34, 35, 36, 52, 54, 56, 57, 59, 63, 64, 70, 86, 140, 141, 142];
+  var PS_ROYAL = [2, 18, 20, 21, 24, 30, 68, 89, 101, 110, 132];
+  var PS_PEN = [6, 32, 38, 51];
+  var PS_DAVID = [9, 14, 15, 16, 28, 37, 39, 40, 41, 53, 55, 58, 60, 61, 62, 65, 69, 103, 108, 109, 122, 124, 131, 133, 138, 139, 143, 145];
+  var PS_SOL = [72, 127];
+  var PS_EXILE = [44, 74, 79, 80, 85, 102, 137];
+  var PS_RETURN = [107, 120, 126, 129, 130];
+  function chronology() {
+    var out = [], used = {};
+    function span(id, a, b) { for (var c = a; c <= b; c++) out.push([id, c]); }
+    function mark(list) { for (var i = 0; i < list.length; i++) used[list[i]] = 1; }
+    function pss(list) { mark(list); for (var i = 0; i < list.length; i++) out.push(["psa", list[i]]); }
+    span("gen", 46, 50);
+    span("exo", 1, 40);
+    span("lev", 1, 8);
+    span("job", 1, 42);
+    span("lev", 9, 27);
+    span("num", 1, 36);
+    span("deu", 1, 34);
+    pss(PS_MOSES);
+    span("jos", 1, 24);
+    span("jdg", 1, 21);
+    span("rut", 1, 4);
+    span("1sa", 1, 17);
+    pss(PS_YOUTH);
+    span("1sa", 18, 24);
+    pss(PS_FLIGHT);
+    span("1sa", 25, 31);
+    span("2sa", 1, 7);
+    pss(PS_ROYAL);
+    span("2sa", 8, 12);
+    pss(PS_PEN);
+    span("2sa", 13, 24);
+    pss(PS_DAVID);
+    span("1ch", 1, 29);
+    span("1ki", 1, 10);
+    span("pro", 1, 31);
+    span("ecc", 1, 12);
+    span("sng", 1, 8);
+    pss(PS_SOL);
+    span("1ki", 11, 11);
+    span("2ch", 1, 9);
+    // Exile and return psalms are reserved for their own centuries; everything else is the temple hymnbook.
+    mark(PS_EXILE);
+    mark(PS_RETURN);
+    var temple = [];
+    for (var i = 1; i <= 150; i++) if (!used[i]) temple.push(i);
+    pss(temple);
+    span("1ki", 12, 16);
+    span("2ch", 10, 16);
+    span("1ki", 17, 22);
+    span("2ch", 17, 20);
+    span("2ki", 1, 13);
+    span("2ch", 21, 24);
+    span("jon", 1, 4);
+    span("2ki", 14, 14);
+    span("2ch", 25, 25);
+    span("amo", 1, 9);
+    span("hos", 1, 14);
+    span("2ch", 26, 28);
+    span("2ki", 15, 17);
+    span("tob", 1, 14);
+    span("2ki", 18, 20);
+    span("2ch", 29, 32);
+    span("isa", 1, 39);
+    span("mic", 1, 7);
+    span("nah", 1, 3);
+    span("zep", 1, 3);
+    span("hab", 1, 3);
+    span("2ki", 21, 23);
+    span("2ch", 33, 35);
+    span("jer", 1, 52);
+    span("2ki", 24, 25);
+    span("2ch", 36, 36);
+    span("oba", 1, 1);
+    span("lam", 1, 5);
+    span("bar", 1, 6);
+    pss(PS_EXILE);
+    span("jdt", 1, 16);
+    span("ezk", 1, 48);
+    span("dan", 1, 14);
+    span("isa", 40, 66);
+    span("ezr", 1, 6);
+    span("hag", 1, 2);
+    span("zec", 1, 8);
+    span("est", 1, 16);
+    span("ezr", 7, 10);
+    span("neh", 1, 13);
+    pss(PS_RETURN);
+    span("zec", 9, 14);
+    span("mal", 1, 4);
+    span("jol", 1, 3);
+    span("sir", 1, 51);
+    span("1ma", 1, 16);
+    span("2ma", 1, 15);
+    span("wis", 1, 19);
+    span("mat", 1, 28);
+    span("mrk", 1, 16);
+    span("luk", 1, 24);
+    span("jhn", 1, 21);
+    span("act", 1, 14);
+    span("gal", 1, 6);
+    span("act", 15, 18);
+    span("1th", 1, 5);
+    span("2th", 1, 3);
+    span("act", 19, 20);
+    span("1co", 1, 16);
+    span("2co", 1, 13);
+    span("rom", 1, 16);
+    span("act", 21, 28);
+    span("eph", 1, 6);
+    span("php", 1, 4);
+    span("col", 1, 4);
+    span("phm", 1, 1);
+    span("heb", 1, 13);
+    span("1ti", 1, 6);
+    span("tit", 1, 3);
+    span("2ti", 1, 4);
+    span("jas", 1, 5);
+    span("1pe", 1, 5);
+    span("2pe", 1, 3);
+    span("1jn", 1, 5);
+    span("2jn", 1, 1);
+    span("3jn", 1, 1);
+    span("jud", 1, 1);
+    span("rev", 1, 22);
+    span("gen", 1, 45);
+    return out;
+  }
+  function readingPlan(books) {
+    var by = {}, seq = chronology();
+    (books || []).forEach(function (b) { by[b.id] = b; });
+    return seq.map(function (p) {
+      var b = by[p[0]];
+      return { book: p[0], name: b ? b.name : p[0], chapter: p[1], usccb: b ? b.usccb : "" };
+    });
+  }
+  // Where a chapter illustration is anchored. Every 10th verse, and for a chapter
+  // shorter than 10 verses, once, after the midpoint (so an 8-verse chapter still has a picture).
+  function sceneAnchors(n) {
+    var a = [], k;
+    n = n | 0;
+    for (k = 10; k <= n; k += 10) a.push(k);
+    if (n > 0 && n < 10) a.push(Math.ceil(n / 2));
+    return a;
+  }
+  var api = { nextStream: nextStream, streamForToday: streamForToday, countdown: countdown, ROLLOVER_HOURS: ROLLOVER_HOURS, todayNY: todayNY, compute: compute, addDays: addDays, diffDays: diffDays, nabreLink: nabreLink, knotsDay: knotsDay, KNOTS_START: KNOTS_START, saintsNovenaDay: saintsNovenaDay, SAINTS_NOVENA_START: SAINTS_NOVENA_START, readingPlan: readingPlan, sceneAnchors: sceneAnchors, chronology: chronology };
   if (typeof module !== "undefined") module.exports = api; else root.NovenaLogic = api;
 })(this);

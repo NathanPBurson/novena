@@ -152,7 +152,14 @@ ${root?`<script src="${root}js/appbar.js?v=${GV}"></script>`:""}<main class="lu-
 function dayPage(date){
   const T=L.compute(date,site,C.books),r=T.reading,b=byId[r.book],P=C.prayers,root="../../";
   const verses=J("bible/cpdv/"+r.book+".json").chapters[r.chapter-1]||[];
-  const scenes=SC.filter(s=>s.ref===r.book+":"+r.chapter).sort((x,y)=>x.after-y.after);
+  // Illustrations sit after every 10th verse. A chapter shorter than 10 verses still gets one,
+  // after the midpoint (sceneAnchors), or after the last verse if that is where it was anchored.
+  let scenes=SC.filter(s=>s.ref===r.book+":"+r.chapter).sort((x,y)=>x.after-y.after);
+  if(verses.length>0&&verses.length<10&&scenes.length){
+    const mid=L.sceneAnchors(verses.length)[0];
+    const inside=scenes.filter(s=>s.after>=1&&s.after<=verses.length);
+    scenes=inside.length?inside:[Object.assign({},scenes[0],{after:mid})];
+  }
   let vh="",si=0;verses.forEach((v,i)=>{vh+=`<span id="v${i+1}"><sup>${i+1}</sup>${esc(v)} </span>`;while(si<scenes.length&&scenes[si].after===i+1)vh+="</p>"+collage(scenes[si++],root)+"<p class=\"lu-verses\">"});
   const nl=L.nabreLink(b,r.chapter),active=T.status==="active",pet=T.phase==="petition",m=P.mysteries[T.mystery],rf=C.chapterReflections[r.book+":"+r.chapter];
   const prev=L.addDays(date,-1),next=L.addDays(date,1);
