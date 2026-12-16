@@ -1,0 +1,189 @@
+{
+ "id": "french-prayers",
+ "title": "French Catholic Prayers · Prières",
+ "language": "French",
+ "description": "The Sign of the Cross, Our Father, Hail Mary and Glory Be in French, whole and line by line.",
+ "sources": [
+  "Église catholique en France, Notre Père (current translation, in force since Dec 3, 2017): https://eglise.catholique.fr/approfondir-sa-foi/prier/prieres/372214-notre-pere/",
+  "Compendium of the Catechism of the Catholic Church, French edition, Appendix (Prières communes): https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_fr.html"
+ ],
+ "cards": [
+  {
+   "id": "fr-sign-cross",
+   "group": "Sign of the Cross",
+   "front": "Au nom du Père, et du Fils, et du Saint-Esprit. Amen.",
+   "meaning": "In the name of the Father, and of the Son, and of the Holy Spirit. Amen.",
+   "pronunciation": "oh NOHM duu PEHR, ay duu FEESS, ay duu san tess-PREE. ah-MEN.",
+   "example": "Said while tracing the cross: forehead, chest, left shoulder, right shoulder.",
+   "source": "Compendium of the Catechism of the Catholic Church, French edition, Appendix: Prières communes (Signe de la croix)"
+  },
+  {
+   "id": "fr-sign-cross-1",
+   "group": "Sign of the Cross",
+   "front": "Au nom du Père",
+   "meaning": "In the name of the Father",
+   "pronunciation": "oh NOHM duu PEHR"
+  },
+  {
+   "id": "fr-sign-cross-2",
+   "group": "Sign of the Cross",
+   "front": "et du Fils",
+   "meaning": "and of the Son",
+   "pronunciation": "ay duu FEESS"
+  },
+  {
+   "id": "fr-sign-cross-3",
+   "group": "Sign of the Cross",
+   "front": "et du Saint-Esprit. Amen.",
+   "meaning": "and of the Holy Spirit. Amen.",
+   "pronunciation": "ay duu san tess-PREE. ah-MEN."
+  },
+  {
+   "id": "fr-our-father",
+   "group": "Our Father (Notre Père)",
+   "front": "Notre Père, qui es aux cieux, que ton nom soit sanctifié, que ton règne vienne, que ta volonté soit faite sur la terre comme au ciel. Donne-nous aujourd'hui notre pain de ce jour. Pardonne-nous nos offenses, comme nous pardonnons aussi à ceux qui nous ont offensés. Et ne nous laisse pas entrer en tentation, mais délivre-nous du Mal. Amen",
+   "meaning": "Our Father, who art in heaven, hallowed be thy name; thy kingdom come; thy will be done on earth as it is in heaven. Give us this day our daily bread; and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil. Amen.",
+   "pronunciation": "NOTR PEHR, kee eh oh SYUH, kuh tohn NOHM swah sahnk-tee-FYAY...",
+   "example": "The whole prayer, current French translation (in use since December 3, 2017).",
+   "source": "Église catholique en France, eglise.catholique.fr, 'Notre Père' (current translation, in force since Dec 3, 2017)"
+  },
+  {
+   "id": "fr-our-father-1",
+   "group": "Our Father (Notre Père)",
+   "front": "Notre Père, qui es aux cieux",
+   "meaning": "Our Father, who art in heaven",
+   "pronunciation": "NOTR PEHR, kee eh oh SYUH"
+  },
+  {
+   "id": "fr-our-father-2",
+   "group": "Our Father (Notre Père)",
+   "front": "que ton nom soit sanctifié",
+   "meaning": "hallowed be thy name",
+   "pronunciation": "kuh tohn NOHM swah sahnk-tee-FYAY"
+  },
+  {
+   "id": "fr-our-father-3",
+   "group": "Our Father (Notre Père)",
+   "front": "que ton règne vienne",
+   "meaning": "thy kingdom come",
+   "pronunciation": "kuh tohn REN-yuh VYEN"
+  },
+  {
+   "id": "fr-our-father-4",
+   "group": "Our Father (Notre Père)",
+   "front": "que ta volonté soit faite sur la terre comme au ciel",
+   "meaning": "thy will be done on earth as it is in heaven",
+   "pronunciation": "kuh tah voh-lohn-TAY swah FET suur lah TEHR kum oh SYEL"
+  },
+  {
+   "id": "fr-our-father-5",
+   "group": "Our Father (Notre Père)",
+   "front": "Donne-nous aujourd'hui notre pain de ce jour",
+   "meaning": "Give us this day our daily bread",
+   "pronunciation": "dun-NOO oh-zhoor-DWEE NOTR pan duh suh ZHOOR"
+  },
+  {
+   "id": "fr-our-father-6",
+   "group": "Our Father (Notre Père)",
+   "front": "Pardonne-nous nos offenses, comme nous pardonnons aussi à ceux qui nous ont offensés",
+   "meaning": "and forgive us our trespasses, as we forgive those who trespass against us",
+   "pronunciation": "par-DUN-noo noh zoh-FAHNSS, kum noo par-duh-NOHN oh-SEE ah suh kee noo zohn toh-fahn-SAY"
+  },
+  {
+   "id": "fr-our-father-7",
+   "group": "Our Father (Notre Père)",
+   "front": "Et ne nous laisse pas entrer en tentation, mais délivre-nous du Mal. Amen",
+   "meaning": "and lead us not into temptation, but deliver us from evil. Amen.",
+   "pronunciation": "ay nuh noo LESS pah ahn-TRAY ahn tahn-tah-SYOHN, meh day-leevr-NOO duu MAL. ah-MEN."
+  },
+  {
+   "id": "fr-hail-mary",
+   "group": "Hail Mary (Je vous salue, Marie)",
+   "front": "Je vous salue, Marie, pleine de grâce ; le Seigneur est avec vous. Vous êtes bénie entre toutes les femmes, et Jésus, le fruit de vos entrailles, est béni. Sainte Marie, Mère de Dieu, priez pour nous, pauvres pécheurs, maintenant et à l'heure de notre mort. Amen.",
+   "meaning": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou among women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+   "pronunciation": "zhuh voo sah-LUU, mah-REE, PLEN duh GRAHSS...",
+   "example": "The whole prayer.",
+   "joke": "Oui, French uses 'vous' with Our Lady. Very polite sheep.",
+   "source": "Compendium of the Catechism of the Catholic Church, French edition, Appendix: Je vous salue, Marie"
+  },
+  {
+   "id": "fr-hail-mary-1",
+   "group": "Hail Mary (Je vous salue, Marie)",
+   "front": "Je vous salue, Marie, pleine de grâce",
+   "meaning": "Hail Mary, full of grace",
+   "pronunciation": "zhuh voo sah-LUU, mah-REE, PLEN duh GRAHSS"
+  },
+  {
+   "id": "fr-hail-mary-2",
+   "group": "Hail Mary (Je vous salue, Marie)",
+   "front": "le Seigneur est avec vous",
+   "meaning": "the Lord is with thee",
+   "pronunciation": "luh seh-NYUR eh tah-VEK VOO"
+  },
+  {
+   "id": "fr-hail-mary-3",
+   "group": "Hail Mary (Je vous salue, Marie)",
+   "front": "Vous êtes bénie entre toutes les femmes",
+   "meaning": "Blessed art thou among women",
+   "pronunciation": "voo ZET bay-NEE AHNTR TOOT lay FAM"
+  },
+  {
+   "id": "fr-hail-mary-4",
+   "group": "Hail Mary (Je vous salue, Marie)",
+   "front": "et Jésus, le fruit de vos entrailles, est béni",
+   "meaning": "and blessed is the fruit of thy womb, Jesus",
+   "pronunciation": "ay zhay-ZUU, luh FRWEE duh voh zahn-TRY, eh bay-NEE"
+  },
+  {
+   "id": "fr-hail-mary-5",
+   "group": "Hail Mary (Je vous salue, Marie)",
+   "front": "Sainte Marie, Mère de Dieu",
+   "meaning": "Holy Mary, Mother of God",
+   "pronunciation": "sant mah-REE, MEHR duh DYUH"
+  },
+  {
+   "id": "fr-hail-mary-6",
+   "group": "Hail Mary (Je vous salue, Marie)",
+   "front": "priez pour nous, pauvres pécheurs",
+   "meaning": "pray for us sinners",
+   "pronunciation": "pree-YAY poor NOO, POHVR pay-SHUR"
+  },
+  {
+   "id": "fr-hail-mary-7",
+   "group": "Hail Mary (Je vous salue, Marie)",
+   "front": "maintenant et à l'heure de notre mort. Amen.",
+   "meaning": "now and at the hour of our death. Amen.",
+   "pronunciation": "mant-NAHN ay ah LUR duh NOTR MOR. ah-MEN."
+  },
+  {
+   "id": "fr-glory-be",
+   "group": "Glory Be (Gloire au Père)",
+   "front": "Gloire au Père, au Fils, et au Saint-Esprit. Comme il était au commencement, maintenant et toujours et dans les siècles des siècles. Amen.",
+   "meaning": "Glory be to the Father, and to the Son, and to the Holy Spirit. As it was in the beginning, is now, and ever shall be, world without end. Amen.",
+   "pronunciation": "GLWAHR oh PEHR, oh FEESS, ay oh san tess-PREE...",
+   "example": "The doxology said at the end of each decade of the Rosary.",
+   "source": "Compendium of the Catechism of the Catholic Church, French edition, Appendix: Doxologie"
+  },
+  {
+   "id": "fr-glory-be-1",
+   "group": "Glory Be (Gloire au Père)",
+   "front": "Gloire au Père, au Fils, et au Saint-Esprit.",
+   "meaning": "Glory be to the Father, and to the Son, and to the Holy Spirit.",
+   "pronunciation": "GLWAHR oh PEHR, oh FEESS, ay oh san tess-PREE."
+  },
+  {
+   "id": "fr-glory-be-2",
+   "group": "Glory Be (Gloire au Père)",
+   "front": "Comme il était au commencement, maintenant et toujours",
+   "meaning": "As it was in the beginning, is now, and ever shall be",
+   "pronunciation": "kum eel ay-TEH oh koh-mahnss-MAHN, mant-NAHN ay too-ZHOOR"
+  },
+  {
+   "id": "fr-glory-be-3",
+   "group": "Glory Be (Gloire au Père)",
+   "front": "et dans les siècles des siècles. Amen.",
+   "meaning": "world without end. Amen.",
+   "pronunciation": "ay dahn lay SYEKL day SYEKL. ah-MEN."
+  }
+ ]
+}

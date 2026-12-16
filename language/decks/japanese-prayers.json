@@ -1,0 +1,204 @@
+{
+ "id": "japanese-prayers",
+ "title": "Japanese Catholic Prayers · 祈り",
+ "language": "Japanese",
+ "description": "The Sign of the Cross, Our Father, Hail Mary and Glory Be in Japanese, whole and line by line, with romaji help.",
+ "sources": [
+  "Archdiocese of Tokyo, 祈りのガイド (Prayer Guide): https://tokyo.catholic.jp/religious-life/prayer-guide/",
+  "Catholic Bishops' Conference of Japan, Roman Missal 2022, Order of Mass: https://www.cbcj.catholic.jp/wp-content/uploads/2021/10/mass2022wLM3.pdf"
+ ],
+ "cards": [
+  {
+   "id": "ja-sign-cross",
+   "group": "Sign of the Cross (十字架のしるし)",
+   "front": "父と子と聖霊のみ名によって。アーメン。",
+   "meaning": "In the name of the Father, and of the Son, and of the Holy Spirit. Amen.",
+   "pronunciation": "Chichi to Ko to Seirei no mi-na ni yotte. Āmen.",
+   "example": "Said at the start of Mass while making the Sign of the Cross.",
+   "romaji": "Chichi to Ko to Seirei no mi-na ni yotte. Āmen.",
+   "source": "Catholic Bishops' Conference of Japan, Roman Missal 2022, Order of Mass: https://www.cbcj.catholic.jp/wp-content/uploads/2021/10/mass2022wLM3.pdf"
+  },
+  {
+   "id": "ja-sign-cross-1",
+   "group": "Sign of the Cross (十字架のしるし)",
+   "front": "父と子と",
+   "meaning": "of the Father and of the Son",
+   "pronunciation": "Chichi to Ko to",
+   "romaji": "Chichi to Ko to"
+  },
+  {
+   "id": "ja-sign-cross-2",
+   "group": "Sign of the Cross (十字架のしるし)",
+   "front": "聖霊のみ名によって。",
+   "meaning": "in the name of the Holy Spirit.",
+   "pronunciation": "Seirei no mi-na ni yotte.",
+   "romaji": "Seirei no mi-na ni yotte."
+  },
+  {
+   "id": "ja-sign-cross-3",
+   "group": "Sign of the Cross (十字架のしるし)",
+   "front": "アーメン。",
+   "meaning": "Amen.",
+   "pronunciation": "Āmen.",
+   "romaji": "Āmen."
+  },
+  {
+   "id": "ja-our-father",
+   "group": "Our Father (主の祈り)",
+   "front": "天におられるわたしたちの父よ、み名が聖とされますように。み国が来ますように。みこころが天に行われるとおり地にも行われますように。わたしたちの日ごとの糧を今日もお与えください。わたしたちの罪をおゆるしください。わたしたちも人をゆるします。わたしたちを誘惑におちいらせず、悪からお救いください。",
+   "meaning": "Our Father, who art in heaven, hallowed be thy name; thy kingdom come; thy will be done on earth as it is in heaven. Give us this day our daily bread; and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil.",
+   "pronunciation": "Ten ni orareru watashitachi no chichi yo, mi-na ga sei to saremasu yō ni...",
+   "example": "The whole prayer.",
+   "romaji": "Ten ni orareru watashitachi no chichi yo, mi-na ga sei to saremasu yō ni. Mi-kuni ga kimasu yō ni. Mi-kokoro ga ten ni okonawareru tōri chi ni mo okonawaremasu yō ni. Watashitachi no higoto no kate o kyō mo o-atae kudasai. Watashitachi no tsumi o o-yurushi kudasai. Watashitachi mo hito o yurushimasu. Watashitachi o yūwaku ni ochiirasezu, aku kara o-sukui kudasai.",
+   "source": "Archdiocese of Tokyo, 祈りのガイド (Prayer Guide): https://tokyo.catholic.jp/religious-life/prayer-guide/"
+  },
+  {
+   "id": "ja-our-father-1",
+   "group": "Our Father (主の祈り)",
+   "front": "天におられるわたしたちの父よ、",
+   "meaning": "Our Father, who art in heaven,",
+   "pronunciation": "Ten ni orareru watashitachi no chichi yo,",
+   "romaji": "Ten ni orareru watashitachi no chichi yo,"
+  },
+  {
+   "id": "ja-our-father-2",
+   "group": "Our Father (主の祈り)",
+   "front": "み名が聖とされますように。",
+   "meaning": "hallowed be thy name.",
+   "pronunciation": "Mi-na ga sei to saremasu yō ni.",
+   "romaji": "Mi-na ga sei to saremasu yō ni."
+  },
+  {
+   "id": "ja-our-father-3",
+   "group": "Our Father (主の祈り)",
+   "front": "み国が来ますように。",
+   "meaning": "thy kingdom come.",
+   "pronunciation": "Mi-kuni ga kimasu yō ni.",
+   "romaji": "Mi-kuni ga kimasu yō ni."
+  },
+  {
+   "id": "ja-our-father-4",
+   "group": "Our Father (主の祈り)",
+   "front": "みこころが天に行われるとおり地にも行われますように。",
+   "meaning": "thy will be done on earth as it is in heaven.",
+   "pronunciation": "Mi-kokoro ga ten ni okonawareru tōri chi ni mo okonawaremasu yō ni.",
+   "romaji": "Mi-kokoro ga ten ni okonawareru tōri chi ni mo okonawaremasu yō ni."
+  },
+  {
+   "id": "ja-our-father-5",
+   "group": "Our Father (主の祈り)",
+   "front": "わたしたちの日ごとの糧を今日もお与えください。",
+   "meaning": "Give us this day our daily bread.",
+   "pronunciation": "Watashitachi no higoto no kate o kyō mo o-atae kudasai.",
+   "romaji": "Watashitachi no higoto no kate o kyō mo o-atae kudasai."
+  },
+  {
+   "id": "ja-our-father-6",
+   "group": "Our Father (主の祈り)",
+   "front": "わたしたちの罪をおゆるしください。わたしたちも人をゆるします。",
+   "meaning": "and forgive us our trespasses, as we forgive those who trespass against us.",
+   "pronunciation": "Watashitachi no tsumi o o-yurushi kudasai. Watashitachi mo hito o yurushimasu.",
+   "romaji": "Watashitachi no tsumi o o-yurushi kudasai. Watashitachi mo hito o yurushimasu."
+  },
+  {
+   "id": "ja-our-father-7",
+   "group": "Our Father (主の祈り)",
+   "front": "わたしたちを誘惑におちいらせず、悪からお救いください。",
+   "meaning": "and lead us not into temptation, but deliver us from evil.",
+   "pronunciation": "Watashitachi o yūwaku ni ochiirasezu, aku kara o-sukui kudasai.",
+   "romaji": "Watashitachi o yūwaku ni ochiirasezu, aku kara o-sukui kudasai."
+  },
+  {
+   "id": "ja-hail-mary",
+   "group": "Hail Mary (アヴェ・マリアの祈り)",
+   "front": "アヴェ、マリア、恵みに満ちた方、主はあなたとともにおられます。あなたは女のうちで祝福され、ご胎内の御子イエスも祝福されています。神の母聖マリア、わたしたち罪びとのために、今も、死を迎える時も、お祈りください。アーメン。",
+   "meaning": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou among women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+   "pronunciation": "Ave, Maria, megumi ni michita kata, Shu wa anata to tomo ni oraremasu...",
+   "example": "The whole prayer.",
+   "romaji": "Ave, Maria, megumi ni michita kata, Shu wa anata to tomo ni oraremasu. Anata wa onna no uchi de shukufuku sare, go-tainai no on-ko Iesu mo shukufuku sarete imasu. Kami no haha Sei Maria, watashitachi tsumibito no tame ni, ima mo, shi o mukaeru toki mo, o-inori kudasai. Āmen.",
+   "source": "Archdiocese of Tokyo, 祈りのガイド (Prayer Guide): https://tokyo.catholic.jp/religious-life/prayer-guide/"
+  },
+  {
+   "id": "ja-hail-mary-1",
+   "group": "Hail Mary (アヴェ・マリアの祈り)",
+   "front": "アヴェ、マリア、恵みに満ちた方、",
+   "meaning": "Hail Mary, full of grace,",
+   "pronunciation": "Ave, Maria, megumi ni michita kata,",
+   "romaji": "Ave, Maria, megumi ni michita kata,"
+  },
+  {
+   "id": "ja-hail-mary-2",
+   "group": "Hail Mary (アヴェ・マリアの祈り)",
+   "front": "主はあなたとともにおられます。",
+   "meaning": "the Lord is with thee.",
+   "pronunciation": "Shu wa anata to tomo ni oraremasu.",
+   "romaji": "Shu wa anata to tomo ni oraremasu."
+  },
+  {
+   "id": "ja-hail-mary-3",
+   "group": "Hail Mary (アヴェ・マリアの祈り)",
+   "front": "あなたは女のうちで祝福され、",
+   "meaning": "Blessed art thou among women,",
+   "pronunciation": "Anata wa onna no uchi de shukufuku sare,",
+   "romaji": "Anata wa onna no uchi de shukufuku sare,"
+  },
+  {
+   "id": "ja-hail-mary-4",
+   "group": "Hail Mary (アヴェ・マリアの祈り)",
+   "front": "ご胎内の御子イエスも祝福されています。",
+   "meaning": "and blessed is the fruit of thy womb, Jesus.",
+   "pronunciation": "Go-tainai no on-ko Iesu mo shukufuku sarete imasu.",
+   "romaji": "Go-tainai no on-ko Iesu mo shukufuku sarete imasu."
+  },
+  {
+   "id": "ja-hail-mary-5",
+   "group": "Hail Mary (アヴェ・マリアの祈り)",
+   "front": "神の母聖マリア、",
+   "meaning": "Holy Mary, Mother of God,",
+   "pronunciation": "Kami no haha Sei Maria,",
+   "romaji": "Kami no haha Sei Maria,"
+  },
+  {
+   "id": "ja-hail-mary-6",
+   "group": "Hail Mary (アヴェ・マリアの祈り)",
+   "front": "わたしたち罪びとのために、",
+   "meaning": "pray for us sinners,",
+   "pronunciation": "Watashitachi tsumibito no tame ni,",
+   "romaji": "Watashitachi tsumibito no tame ni,"
+  },
+  {
+   "id": "ja-hail-mary-7",
+   "group": "Hail Mary (アヴェ・マリアの祈り)",
+   "front": "今も、死を迎える時も、お祈りください。アーメン。",
+   "meaning": "now and at the hour of our death. Amen.",
+   "pronunciation": "Ima mo, shi o mukaeru toki mo, o-inori kudasai. Āmen.",
+   "romaji": "Ima mo, shi o mukaeru toki mo, o-inori kudasai. Āmen."
+  },
+  {
+   "id": "ja-glory-be",
+   "group": "Glory Be (栄唱)",
+   "front": "栄光は父と子と聖霊に。初めのように今もいつも世々に。アーメン。",
+   "meaning": "Glory be to the Father, and to the Son, and to the Holy Spirit. As it was in the beginning, is now, and ever shall be, world without end. Amen.",
+   "pronunciation": "Eikō wa Chichi to Ko to Seirei ni. Hajime no yō ni ima mo itsu mo yoyo ni. Āmen.",
+   "example": "The doxology said at the end of each decade of the Rosary.",
+   "romaji": "Eikō wa Chichi to Ko to Seirei ni. Hajime no yō ni ima mo itsu mo yoyo ni. Āmen.",
+   "source": "Archdiocese of Tokyo, 祈りのガイド (Prayer Guide): https://tokyo.catholic.jp/religious-life/prayer-guide/"
+  },
+  {
+   "id": "ja-glory-be-1",
+   "group": "Glory Be (栄唱)",
+   "front": "栄光は父と子と聖霊に。",
+   "meaning": "Glory be to the Father, and to the Son, and to the Holy Spirit.",
+   "pronunciation": "Eikō wa Chichi to Ko to Seirei ni.",
+   "romaji": "Eikō wa Chichi to Ko to Seirei ni."
+  },
+  {
+   "id": "ja-glory-be-2",
+   "group": "Glory Be (栄唱)",
+   "front": "初めのように今もいつも世々に。アーメン。",
+   "meaning": "As it was in the beginning, is now, and ever shall be, world without end. Amen.",
+   "pronunciation": "Hajime no yō ni ima mo itsu mo yoyo ni. Āmen.",
+   "romaji": "Hajime no yō ni ima mo itsu mo yoyo ni. Āmen."
+  }
+ ]
+}

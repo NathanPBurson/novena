@@ -1,0 +1,250 @@
+{
+ "id": "spanish-basics",
+ "title": "Spanish Basics · Español",
+ "language": "Spanish",
+ "description": "Greetings, thank-yous, church words and numbers 1–10. ¡Hola, flock!",
+ "cards": [
+  {
+   "id": "es-hola",
+   "group": "Basics",
+   "front": "Hola",
+   "meaning": "Hello",
+   "pronunciation": "OH-lah",
+   "example": "¡Hola a todos! (Hello, everyone!)"
+  },
+  {
+   "id": "es-buenos-dias",
+   "group": "Basics",
+   "front": "Buenos días",
+   "meaning": "Good morning",
+   "pronunciation": "BWEH-nohs DEE-ahs"
+  },
+  {
+   "id": "es-buenas-tardes",
+   "group": "Basics",
+   "front": "Buenas tardes",
+   "meaning": "Good afternoon",
+   "pronunciation": "BWEH-nahs TAR-dehs"
+  },
+  {
+   "id": "es-buenas-noches",
+   "group": "Basics",
+   "front": "Buenas noches",
+   "meaning": "Good evening / Good night",
+   "pronunciation": "BWEH-nahs NOH-chehs"
+  },
+  {
+   "id": "es-adios",
+   "group": "Basics",
+   "front": "Adiós",
+   "meaning": "Goodbye",
+   "pronunciation": "ah-DYOHS"
+  },
+  {
+   "id": "es-gracias",
+   "group": "Basics",
+   "front": "Gracias",
+   "meaning": "Thank you",
+   "pronunciation": "GRAH-syahs",
+   "example": "Muchas gracias. (Thank you very much.)"
+  },
+  {
+   "id": "es-por-favor",
+   "group": "Basics",
+   "front": "Por favor",
+   "meaning": "Please",
+   "pronunciation": "por fah-VOR"
+  },
+  {
+   "id": "es-si",
+   "group": "Basics",
+   "front": "Sí",
+   "meaning": "Yes",
+   "pronunciation": "see"
+  },
+  {
+   "id": "es-no",
+   "group": "Basics",
+   "front": "No",
+   "meaning": "No",
+   "pronunciation": "noh"
+  },
+  {
+   "id": "es-perdon",
+   "group": "Basics",
+   "front": "Perdón",
+   "meaning": "Sorry / Excuse me",
+   "pronunciation": "pehr-DOHN"
+  },
+  {
+   "id": "es-como-estas",
+   "group": "Basics",
+   "front": "¿Cómo estás?",
+   "meaning": "How are you?",
+   "pronunciation": "KOH-moh ehs-TAHS"
+  },
+  {
+   "id": "es-muy-bien",
+   "group": "Basics",
+   "front": "Muy bien",
+   "meaning": "Very well",
+   "pronunciation": "mwee BYEN"
+  },
+  {
+   "id": "es-me-llamo",
+   "group": "Basics",
+   "front": "Me llamo...",
+   "meaning": "My name is...",
+   "pronunciation": "meh YAH-moh",
+   "example": "Me llamo Joan. (My name is Joan.)"
+  },
+  {
+   "id": "es-dios",
+   "group": "Basics",
+   "front": "Dios",
+   "meaning": "God",
+   "pronunciation": "DYOHS"
+  },
+  {
+   "id": "es-jesus",
+   "group": "Basics",
+   "front": "Jesús",
+   "meaning": "Jesus",
+   "pronunciation": "heh-SOOS"
+  },
+  {
+   "id": "es-maria",
+   "group": "Basics",
+   "front": "María",
+   "meaning": "Mary",
+   "pronunciation": "mah-REE-ah"
+  },
+  {
+   "id": "es-iglesia",
+   "group": "Basics",
+   "front": "la iglesia",
+   "meaning": "the church",
+   "pronunciation": "lah ee-GLEH-syah"
+  },
+  {
+   "id": "es-oracion",
+   "group": "Basics",
+   "front": "la oración",
+   "meaning": "the prayer",
+   "pronunciation": "lah oh-rah-SYOHN"
+  },
+  {
+   "id": "es-misa",
+   "group": "Basics",
+   "front": "la misa",
+   "meaning": "the Mass",
+   "pronunciation": "lah MEE-sah"
+  },
+  {
+   "id": "es-cruz",
+   "group": "Basics",
+   "front": "la cruz",
+   "meaning": "the cross",
+   "pronunciation": "lah KROOS"
+  },
+  {
+   "id": "es-paz",
+   "group": "Basics",
+   "front": "la paz",
+   "meaning": "peace",
+   "pronunciation": "lah PAHS"
+  },
+  {
+   "id": "es-amor",
+   "group": "Basics",
+   "front": "el amor",
+   "meaning": "love",
+   "pronunciation": "el ah-MOR"
+  },
+  {
+   "id": "es-oveja",
+   "group": "Basics",
+   "front": "la oveja",
+   "meaning": "the sheep",
+   "pronunciation": "lah oh-VEH-hah",
+   "joke": "Lost sheep: la oveja perdida. Wilson prefers 'la oveja encontrada'."
+  },
+  {
+   "id": "es-amigo",
+   "group": "Basics",
+   "front": "un amigo / una amiga",
+   "meaning": "a friend",
+   "pronunciation": "oon ah-MEE-goh"
+  },
+  {
+   "id": "es-uno",
+   "group": "Numbers",
+   "front": "uno",
+   "meaning": "one",
+   "pronunciation": "OO-noh"
+  },
+  {
+   "id": "es-dos",
+   "group": "Numbers",
+   "front": "dos",
+   "meaning": "two",
+   "pronunciation": "dohs"
+  },
+  {
+   "id": "es-tres",
+   "group": "Numbers",
+   "front": "tres",
+   "meaning": "three",
+   "pronunciation": "trehs"
+  },
+  {
+   "id": "es-cuatro",
+   "group": "Numbers",
+   "front": "cuatro",
+   "meaning": "four",
+   "pronunciation": "KWAH-troh"
+  },
+  {
+   "id": "es-cinco",
+   "group": "Numbers",
+   "front": "cinco",
+   "meaning": "five",
+   "pronunciation": "SEEN-koh"
+  },
+  {
+   "id": "es-seis",
+   "group": "Numbers",
+   "front": "seis",
+   "meaning": "six",
+   "pronunciation": "says"
+  },
+  {
+   "id": "es-siete",
+   "group": "Numbers",
+   "front": "siete",
+   "meaning": "seven",
+   "pronunciation": "SYEH-teh"
+  },
+  {
+   "id": "es-ocho",
+   "group": "Numbers",
+   "front": "ocho",
+   "meaning": "eight",
+   "pronunciation": "OH-choh"
+  },
+  {
+   "id": "es-nueve",
+   "group": "Numbers",
+   "front": "nueve",
+   "meaning": "nine",
+   "pronunciation": "NWEH-veh"
+  },
+  {
+   "id": "es-diez",
+   "group": "Numbers",
+   "front": "diez",
+   "meaning": "ten",
+   "pronunciation": "dyehs"
+  }
+ ]
+}

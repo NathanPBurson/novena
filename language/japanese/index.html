@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><link rel="manifest" href="../../manifest.webmanifest"><meta name="theme-color" content="#0a1030"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Lost Sheep">
+<title>Japanese Language School · Pio's Lost Sheep</title><meta name="description" content="Japanese flashcards: hiragana and katakana with romaji help, basics, and the Sign of the Cross, Our Father, Hail Mary and Glory Be in Japanese."><link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png"><link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png"><link rel="stylesheet" href="../../css/lu.css?v=46b40e0"><link rel="canonical" href="https://nathanpburson.github.io/novena/language/japanese/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Pio's Lost Sheep"><meta property="og:title" content="Japanese Language School · Pio's Lost Sheep"><meta property="og:description" content="Japanese flashcards: hiragana and katakana with romaji help, basics, and the Sign of the Cross, Our Father, Hail Mary and Glory Be in Japanese."><meta property="og:url" content="https://nathanpburson.github.io/novena/language/japanese/"><meta property="og:image" content="https://nathanpburson.github.io/novena/images/header.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="../language.css?v=2"><link rel="stylesheet" href="../../css/share.css?v=8556c4d"></head>
+<body class="lu" data-base="../" data-track="japanese"><div class="lu-hud-top app-bar"><a class="app-btn" id="app-back" href="../../" aria-label="Back">&#8249; Back</a><a class="app-btn" href="../../" aria-label="Home">&#8962; Home</a><a class="lu-brand" href="../../"><img class="lu-avatar" src="../../images/channel_avatar_96.png" alt="" width="32" height="32" style="width:32px;height:32px;border-radius:50%;object-fit:cover;vertical-align:middle;margin-right:8px">Pio's Lost Sheep</a>
+<span class="lu-clock" id="lu-clock" aria-hidden="true"></span><nav class="lu-nav"><a href="../../">Home</a><a href="../../novena/">Novena</a><a href="../../day/">Daily Pages</a><a href="../../readings/">Mass Readings</a><a href="../../hours/">Liturgy of the Hours</a><a href="../">Language School</a><a href="../../episodes/">Episodes</a><a href="https://www.youtube.com/channel/UCSadxDY_Q3o_ELwXacDTP6A/live" rel="noopener">Live</a><a class="nav-myspace" href="../../p-3614753af323c33dbbf24ebd/" rel="nofollow">&#128274; Account</a></nav></div><script>(function(){var c=document.getElementById("lu-clock");function t(){c.textContent=new Date().toLocaleString("en-US",{timeZone:"America/New_York",weekday:"short",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})}t();setInterval(t,30000)})()</script>
+<script src="../../js/appbar.js?v=46b40e0"></script>
+<main class="lu-wrap ls-wrap">
+
+<section class="lu-panel ls-hero" id="ls-hero">
+  <img class="ls-joan" src="../img/joan_reading.webp" alt="Joan reading a book with Wilson the sheep on the bench beside her" width="440" height="587">
+  <div class="ls-hero-text">
+    <div class="lu-tabhead">Japanese Language School · 日本語</div>
+    <p>Konnichiwa, flock! Start with hiragana and katakana (romaji help sits right under each kana), then basics and the Catholic prayers in Japanese. Free, no account, no green owl sending threatening letters.</p>
+    <div class="ls-stats" aria-live="polite">
+      <div class="ls-stat"><b id="ls-streak">0</b><span>&#128293; day streak</span></div>
+      <div class="ls-stat"><b id="ls-today">0</b><span>reviewed today</span></div>
+      <div class="ls-stat"><b id="ls-learned">0</b><span>learned</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="lu-panel" id="ls-tracks-panel">
+  <div class="lu-tabhead">Languages</div>
+  <div class="ls-tracks" id="ls-tracks"></div>
+</section>
+
+<section class="lu-panel" id="ls-decks-panel">
+  <div class="lu-tabhead">Pick a deck</div>
+  <div class="ls-decks" id="ls-decks"><p class="lu-muted">Loading decks&hellip;</p></div>
+</section>
+
+<section class="lu-panel ls-study" id="ls-study" hidden>
+  <div class="ls-study-head">
+    <button type="button" class="lu-btn sm" id="ls-back-decks">&larr; Decks</button>
+    <h2 id="ls-deck-title">Deck</h2>
+    <span class="ls-progress-label" id="ls-left"></span>
+  </div>
+  <div class="ls-bar" aria-hidden="true"><i id="ls-bar"></i></div>
+  <p class="ls-counts" id="ls-counts"></p>
+
+  <div class="ls-card" id="ls-card" tabindex="0" role="button" aria-label="Flashcard. Tap to reveal the answer.">
+    <div class="ls-card-group" id="ls-card-group"></div>
+    <div class="ls-front" id="ls-front" lang="la"></div>
+    <div class="ls-front-romaji" id="ls-front-romaji" hidden></div>
+    <div class="ls-tap" id="ls-tap">Tap the card to reveal</div>
+    <div class="ls-answer" id="ls-answer" hidden>
+      <p class="ls-meaning" id="ls-meaning"></p>
+      <p class="ls-pron" id="ls-pron"></p>
+      <p class="ls-example" id="ls-example"></p>
+      <p class="ls-joke" id="ls-joke"></p>
+    </div>
+  </div>
+
+  <div class="ls-actions" id="ls-actions">
+    <button type="button" class="lu-btn gold ls-reveal" id="ls-reveal">Show answer</button>
+  </div>
+  <div class="ls-grades" id="ls-grades" hidden>
+    <button type="button" class="ls-grade again" data-grade="again"><b>Again</b><span>soon</span></button>
+    <button type="button" class="ls-grade good" data-grade="good"><b>Good</b><span id="ls-good-int"></span></button>
+    <button type="button" class="ls-grade easy" data-grade="easy"><b>Easy</b><span id="ls-easy-int"></span></button>
+  </div>
+  <p class="ls-hint lu-muted">Again = show it again soon &middot; Good = I knew it &middot; Easy = too easy, see it much later. Keyboard: Space reveals, 1 Again, 2 Good, 3 Easy.</p>
+</section>
+
+<section class="lu-panel ls-done" id="ls-done" hidden>
+  <img class="ls-joan-small" src="../img/joan_praying.webp" alt="Joan praying the Rosary with Wilson the sheep beside her" width="360" height="480">
+  <div class="lu-tabhead" id="ls-done-title">Session complete!</div>
+  <p id="ls-done-text"></p>
+  <p class="lu-muted" id="ls-done-next"></p>
+  <p><button type="button" class="lu-btn" id="ls-practice">Practice more anyway</button> <button type="button" class="lu-btn gold" id="ls-done-decks">Back to decks</button></p>
+</section>
+
+<section class="lu-panel ls-about" id="ls-about">
+  <div class="lu-tabhead">How it works</div>
+  <ul>
+    <li><b>Spaced repetition:</b> cards you find easy come back days or weeks later; cards you miss come back in minutes. Your progress is saved in this browser only (no account, nothing sent anywhere).</li>
+    <li><b>Streak:</b> review at least one card a day to keep the flame going. Miss a day and Wilson eats the streak. Not really. He would never.</li>
+    <li><b>Pronunciation</b> is written in plain English letters. For Latin it is ecclesiastical (Church) Latin, and CAPITALS mark the stressed syllable. Japanese cards show romaji right under the kana, so you can start reading on day one.</li>
+    <li><b>Share:</b> every language has its own link, like <a href="./">this page</a>. The button below copies the link to paste in Discord.</li>
+  </ul>
+  <p class="lu-muted" id="ls-sources"></p>
+  <p class="lu-muted"><button type="button" class="ls-reset" id="ls-reset">Reset my progress on this device</button></p>
+</section>
+
+</main>
+<noscript><p style="text-align:center;color:#fff">The Language School needs JavaScript to run the flashcards.</p></noscript>
+<footer class="lu-foot">Scripture: Catholic Public Domain Version &middot; NABRE links to USCCB.org &middot; Art: public-domain paintings via Wikimedia Commons &middot; Fonts: Nunito, Varela Round, Lilita One (SIL OFL, <a href="../../fonts/">licenses</a>)<br>Fan-made devotional site; not affiliated with any game or toy company. Ad Jesum per Mariam.</footer>
+<script src="../language.js?v=2"></script>
+<script src="../../js/share.js?v=8556c4d" defer></script>
+</body></html>

@@ -1,16 +1,19 @@
 {
   "decks": [
-    {
-      "id": "latin-mass",
-      "file": "decks/latin-mass.json",
-      "title": "Latin Mass Prayers & Responses",
-      "icon": "✝"
-    },
-    {
-      "id": "word-of-the-day",
-      "file": "decks/word-of-the-day.json",
-      "title": "Gazette Word of the Day",
-      "icon": "📰"
-    }
+    { "id": "latin-mass", "file": "decks/latin-mass.json", "title": "Latin Mass Prayers & Responses", "icon": "✝", "track": "latin" },
+    { "id": "word-of-the-day", "file": "decks/word-of-the-day.json", "title": "Gazette Word of the Day", "icon": "📰", "track": "latin" },
+    { "id": "french-basics", "file": "decks/french-basics.json", "title": "French Basics · Français", "icon": "🥖", "track": "french" },
+    { "id": "french-prayers", "file": "decks/french-prayers.json", "title": "French Catholic Prayers · Prières", "icon": "🙏", "track": "french" },
+    { "id": "spanish-basics", "file": "decks/spanish-basics.json", "title": "Spanish Basics · Español", "icon": "☀️", "track": "spanish" },
+    { "id": "spanish-prayers", "file": "decks/spanish-prayers.json", "title": "Spanish Catholic Prayers · Oraciones", "icon": "🙏", "track": "spanish" },
+    { "id": "japanese-kana", "file": "decks/japanese-kana.json", "title": "Japanese Kana · かな", "icon": "あ", "track": "japanese" },
+    { "id": "japanese-basics", "file": "decks/japanese-basics.json", "title": "Japanese Basics · 日本語", "icon": "🗾", "track": "japanese" },
+    { "id": "japanese-prayers", "file": "decks/japanese-prayers.json", "title": "Japanese Catholic Prayers · 祈り", "icon": "🙏", "track": "japanese" }
+  ],
+  "tracks": [
+    { "id": "latin", "name": "Latin", "native": "Latina", "icon": "✝", "blurb": "The prayers and responses of the Mass, plus the Gazette Word of the Day." },
+    { "id": "french", "name": "French", "native": "Français", "icon": "⚜️", "blurb": "Basics and the Catholic prayers in French. Joan's home turf, obviously." },
+    { "id": "spanish", "name": "Spanish", "native": "Español", "icon": "☀️", "blurb": "Basics and the Catholic prayers in Spanish." },
+    { "id": "japanese", "name": "Japanese", "native": "日本語", "icon": "⛩️", "blurb": "Hiragana and katakana with romaji help, basics, and the Catholic prayers." }
   ]
 }

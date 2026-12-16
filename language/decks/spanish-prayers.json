@@ -1,0 +1,187 @@
+{
+ "id": "spanish-prayers",
+ "title": "Spanish Catholic Prayers · Oraciones",
+ "language": "Spanish",
+ "description": "The Sign of the Cross, Our Father, Hail Mary and Glory Be in Spanish, whole and line by line.",
+ "sources": [
+  "Compendium of the Catechism of the Catholic Church, Spanish edition, Appendix (Oraciones comunes): https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_sp.html"
+ ],
+ "cards": [
+  {
+   "id": "es-sign-cross",
+   "group": "Sign of the Cross (Señal de la Cruz)",
+   "front": "En el nombre del Padre, y del Hijo, y del Espíritu Santo. Amén.",
+   "meaning": "In the name of the Father, and of the Son, and of the Holy Spirit. Amen.",
+   "pronunciation": "en el NOHM-breh del PAH-dreh, ee del EE-hoh, ee del ehs-PEE-ree-too SAHN-toh. ah-MEN.",
+   "example": "Said while tracing the cross.",
+   "source": "Compendium of the Catechism of the Catholic Church, Spanish edition, Appendix: Señal de la Cruz"
+  },
+  {
+   "id": "es-sign-cross-1",
+   "group": "Sign of the Cross (Señal de la Cruz)",
+   "front": "En el nombre del Padre",
+   "meaning": "In the name of the Father",
+   "pronunciation": "en el NOHM-breh del PAH-dreh"
+  },
+  {
+   "id": "es-sign-cross-2",
+   "group": "Sign of the Cross (Señal de la Cruz)",
+   "front": "y del Hijo",
+   "meaning": "and of the Son",
+   "pronunciation": "ee del EE-hoh"
+  },
+  {
+   "id": "es-sign-cross-3",
+   "group": "Sign of the Cross (Señal de la Cruz)",
+   "front": "y del Espíritu Santo. Amén.",
+   "meaning": "and of the Holy Spirit. Amen.",
+   "pronunciation": "ee del ehs-PEE-ree-too SAHN-toh. ah-MEN."
+  },
+  {
+   "id": "es-our-father",
+   "group": "Our Father (Padre nuestro)",
+   "front": "Padre nuestro, que estás en el cielo, santificado sea tu Nombre; venga a nosotros tu Reino; hágase tu voluntad en la tierra como en el cielo. Danos hoy nuestro pan de cada día; perdona nuestras ofensas, como también nosotros perdonamos a los que nos ofenden; no nos dejes caer en la tentación, y líbranos del mal. Amén.",
+   "meaning": "Our Father, who art in heaven, hallowed be thy name; thy kingdom come; thy will be done on earth as it is in heaven. Give us this day our daily bread; and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil. Amen.",
+   "pronunciation": "PAH-dreh NWEHS-troh, keh ehs-TAHS en el SYEH-loh...",
+   "example": "The whole prayer.",
+   "source": "Compendium of the Catechism of the Catholic Church, Spanish edition, Appendix: Padre nuestro"
+  },
+  {
+   "id": "es-our-father-1",
+   "group": "Our Father (Padre nuestro)",
+   "front": "Padre nuestro, que estás en el cielo",
+   "meaning": "Our Father, who art in heaven",
+   "pronunciation": "PAH-dreh NWEHS-troh, keh ehs-TAHS en el SYEH-loh"
+  },
+  {
+   "id": "es-our-father-2",
+   "group": "Our Father (Padre nuestro)",
+   "front": "santificado sea tu Nombre",
+   "meaning": "hallowed be thy name",
+   "pronunciation": "sahn-tee-fee-KAH-doh SEH-ah too NOHM-breh"
+  },
+  {
+   "id": "es-our-father-3",
+   "group": "Our Father (Padre nuestro)",
+   "front": "venga a nosotros tu Reino",
+   "meaning": "thy kingdom come",
+   "pronunciation": "BEHN-gah ah noh-SOH-trohs too RAY-noh"
+  },
+  {
+   "id": "es-our-father-4",
+   "group": "Our Father (Padre nuestro)",
+   "front": "hágase tu voluntad en la tierra como en el cielo",
+   "meaning": "thy will be done on earth as it is in heaven",
+   "pronunciation": "AH-gah-seh too boh-loon-TAHD en lah TYEH-rah KOH-moh en el SYEH-loh"
+  },
+  {
+   "id": "es-our-father-5",
+   "group": "Our Father (Padre nuestro)",
+   "front": "Danos hoy nuestro pan de cada día",
+   "meaning": "Give us this day our daily bread",
+   "pronunciation": "DAH-nohs oy NWEHS-troh pahn deh KAH-dah DEE-ah"
+  },
+  {
+   "id": "es-our-father-6",
+   "group": "Our Father (Padre nuestro)",
+   "front": "perdona nuestras ofensas, como también nosotros perdonamos a los que nos ofenden",
+   "meaning": "and forgive us our trespasses, as we forgive those who trespass against us",
+   "pronunciation": "pehr-DOH-nah NWEHS-trahs oh-FEHN-sahs, KOH-moh tahm-BYEN noh-SOH-trohs pehr-doh-NAH-mohs ah lohs keh nohs oh-FEHN-dehn"
+  },
+  {
+   "id": "es-our-father-7",
+   "group": "Our Father (Padre nuestro)",
+   "front": "no nos dejes caer en la tentación, y líbranos del mal. Amén.",
+   "meaning": "and lead us not into temptation, but deliver us from evil. Amen.",
+   "pronunciation": "noh nohs DEH-hehs kah-EHR en lah tehn-tah-SYOHN, ee LEE-brah-nohs del mahl. ah-MEN."
+  },
+  {
+   "id": "es-hail-mary",
+   "group": "Hail Mary (Ave María)",
+   "front": "Dios te salve, María, llena eres de gracia; el Señor es contigo. Bendita tú eres entre todas las mujeres, y bendito es el fruto de tu vientre, Jesús. Santa María, Madre de Dios, ruega por nosotros, pecadores, ahora y en la hora de nuestra muerte. Amén.",
+   "meaning": "Hail Mary, full of grace, the Lord is with thee. Blessed art thou among women, and blessed is the fruit of thy womb, Jesus. Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+   "pronunciation": "DYOHS teh SAHL-beh, mah-REE-ah, YEH-nah EH-rehs deh GRAH-syah...",
+   "example": "The whole prayer.",
+   "source": "Compendium of the Catechism of the Catholic Church, Spanish edition, Appendix: Ave María"
+  },
+  {
+   "id": "es-hail-mary-1",
+   "group": "Hail Mary (Ave María)",
+   "front": "Dios te salve, María, llena eres de gracia",
+   "meaning": "Hail Mary, full of grace",
+   "pronunciation": "DYOHS teh SAHL-beh, mah-REE-ah, YEH-nah EH-rehs deh GRAH-syah"
+  },
+  {
+   "id": "es-hail-mary-2",
+   "group": "Hail Mary (Ave María)",
+   "front": "el Señor es contigo",
+   "meaning": "the Lord is with thee",
+   "pronunciation": "el seh-NYOR ehs kohn-TEE-goh"
+  },
+  {
+   "id": "es-hail-mary-3",
+   "group": "Hail Mary (Ave María)",
+   "front": "Bendita tú eres entre todas las mujeres",
+   "meaning": "Blessed art thou among women",
+   "pronunciation": "behn-DEE-tah too EH-rehs EHN-treh TOH-dahs lahs moo-HEH-rehs"
+  },
+  {
+   "id": "es-hail-mary-4",
+   "group": "Hail Mary (Ave María)",
+   "front": "y bendito es el fruto de tu vientre, Jesús",
+   "meaning": "and blessed is the fruit of thy womb, Jesus",
+   "pronunciation": "ee behn-DEE-toh ehs el FROO-toh deh too BYEHN-treh, heh-SOOS"
+  },
+  {
+   "id": "es-hail-mary-5",
+   "group": "Hail Mary (Ave María)",
+   "front": "Santa María, Madre de Dios",
+   "meaning": "Holy Mary, Mother of God",
+   "pronunciation": "SAHN-tah mah-REE-ah, MAH-dreh deh DYOHS"
+  },
+  {
+   "id": "es-hail-mary-6",
+   "group": "Hail Mary (Ave María)",
+   "front": "ruega por nosotros, pecadores",
+   "meaning": "pray for us sinners",
+   "pronunciation": "RWEH-gah por noh-SOH-trohs, peh-kah-DOH-rehs"
+  },
+  {
+   "id": "es-hail-mary-7",
+   "group": "Hail Mary (Ave María)",
+   "front": "ahora y en la hora de nuestra muerte. Amén.",
+   "meaning": "now and at the hour of our death. Amen.",
+   "pronunciation": "ah-OH-rah ee en lah OH-rah deh NWEHS-trah MWEHR-teh. ah-MEN."
+  },
+  {
+   "id": "es-glory-be",
+   "group": "Glory Be (Gloria al Padre)",
+   "front": "Gloria al Padre, y al Hijo, y al Espíritu Santo. Como era en el principio, ahora y siempre, por los siglos de los siglos. Amén.",
+   "meaning": "Glory be to the Father, and to the Son, and to the Holy Spirit. As it was in the beginning, is now, and ever shall be, world without end. Amen.",
+   "pronunciation": "GLOH-ryah ahl PAH-dreh, ee ahl EE-hoh, ee ahl ehs-PEE-ree-too SAHN-toh...",
+   "example": "The doxology said at the end of each decade of the Rosary.",
+   "source": "Compendium of the Catechism of the Catholic Church, Spanish edition, Appendix: Gloria al Padre"
+  },
+  {
+   "id": "es-glory-be-1",
+   "group": "Glory Be (Gloria al Padre)",
+   "front": "Gloria al Padre, y al Hijo, y al Espíritu Santo.",
+   "meaning": "Glory be to the Father, and to the Son, and to the Holy Spirit.",
+   "pronunciation": "GLOH-ryah ahl PAH-dreh, ee ahl EE-hoh, ee ahl ehs-PEE-ree-too SAHN-toh."
+  },
+  {
+   "id": "es-glory-be-2",
+   "group": "Glory Be (Gloria al Padre)",
+   "front": "Como era en el principio, ahora y siempre",
+   "meaning": "As it was in the beginning, is now, and ever shall be",
+   "pronunciation": "KOH-moh EH-rah en el preen-SEE-pyoh, ah-OH-rah ee SYEHM-preh"
+  },
+  {
+   "id": "es-glory-be-3",
+   "group": "Glory Be (Gloria al Padre)",
+   "front": "por los siglos de los siglos. Amén.",
+   "meaning": "world without end. Amen.",
+   "pronunciation": "por lohs SEE-glohs deh lohs SEE-glohs. ah-MEN."
+  }
+ ]
+}

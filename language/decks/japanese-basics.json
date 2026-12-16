@@ -1,0 +1,261 @@
+{
+ "id": "japanese-basics",
+ "title": "Japanese Basics · 日本語",
+ "language": "Japanese",
+ "description": "Greetings, thank-yous, church words and numbers 1–10, with kana and romaji. Konnichiwa, flock!",
+ "cards": [
+  {
+   "id": "ja-konnichiwa",
+   "group": "Basics",
+   "front": "こんにちは",
+   "meaning": "Hello / Good afternoon",
+   "pronunciation": "kohn-nee-chee-wah",
+   "example": "The last は is read 'wa' here.",
+   "romaji": "Konnichiwa"
+  },
+  {
+   "id": "ja-ohayou",
+   "group": "Basics",
+   "front": "おはよう",
+   "meaning": "Good morning (casual)",
+   "pronunciation": "oh-hah-yoh",
+   "example": "Politely: おはようございます (ohayō gozaimasu).",
+   "romaji": "Ohayō"
+  },
+  {
+   "id": "ja-konbanwa",
+   "group": "Basics",
+   "front": "こんばんは",
+   "meaning": "Good evening",
+   "pronunciation": "kohn-bahn-wah",
+   "romaji": "Konbanwa"
+  },
+  {
+   "id": "ja-arigatou",
+   "group": "Basics",
+   "front": "ありがとう",
+   "meaning": "Thank you",
+   "pronunciation": "ah-ree-gah-toh",
+   "example": "Politely: ありがとうございます (arigatō gozaimasu).",
+   "romaji": "Arigatō"
+  },
+  {
+   "id": "ja-sayounara",
+   "group": "Basics",
+   "front": "さようなら",
+   "meaning": "Goodbye",
+   "pronunciation": "sah-yoh-nah-rah",
+   "romaji": "Sayōnara"
+  },
+  {
+   "id": "ja-hai",
+   "group": "Basics",
+   "front": "はい",
+   "meaning": "Yes",
+   "pronunciation": "hai",
+   "romaji": "Hai"
+  },
+  {
+   "id": "ja-iie",
+   "group": "Basics",
+   "front": "いいえ",
+   "meaning": "No",
+   "pronunciation": "ee-eh",
+   "romaji": "Iie"
+  },
+  {
+   "id": "ja-sumimasen",
+   "group": "Basics",
+   "front": "すみません",
+   "meaning": "Excuse me / Sorry",
+   "pronunciation": "soo-mee-mah-sen",
+   "romaji": "Sumimasen"
+  },
+  {
+   "id": "ja-ohayou-gozaimasu",
+   "group": "Basics",
+   "front": "おはようございます",
+   "meaning": "Good morning (polite)",
+   "pronunciation": "oh-hah-yoh goh-zah-ee-mahs",
+   "romaji": "Ohayō gozaimasu"
+  },
+  {
+   "id": "ja-kami",
+   "group": "Basics",
+   "front": "神（かみ）",
+   "meaning": "God",
+   "pronunciation": "kah-mee",
+   "joke": "Yes, it's also the word for paper, and for hair. Context is doing a lot of work.",
+   "romaji": "Kami"
+  },
+  {
+   "id": "ja-iesu",
+   "group": "Basics",
+   "front": "イエス",
+   "meaning": "Jesus",
+   "pronunciation": "ee-eh-soo",
+   "romaji": "Iesu"
+  },
+  {
+   "id": "ja-kirisuto",
+   "group": "Basics",
+   "front": "キリスト",
+   "meaning": "Christ",
+   "pronunciation": "kee-ree-soo-toh",
+   "romaji": "Kirisuto"
+  },
+  {
+   "id": "ja-maria",
+   "group": "Basics",
+   "front": "マリア",
+   "meaning": "Mary",
+   "pronunciation": "mah-ree-ah",
+   "romaji": "Maria"
+  },
+  {
+   "id": "ja-kyoukai",
+   "group": "Basics",
+   "front": "教会（きょうかい）",
+   "meaning": "church",
+   "pronunciation": "kyoh-kai",
+   "romaji": "Kyōkai"
+  },
+  {
+   "id": "ja-inori",
+   "group": "Basics",
+   "front": "祈り（いのり）",
+   "meaning": "prayer",
+   "pronunciation": "ee-noh-ree",
+   "romaji": "Inori"
+  },
+  {
+   "id": "ja-misa",
+   "group": "Basics",
+   "front": "ミサ",
+   "meaning": "the Mass",
+   "pronunciation": "mee-sah",
+   "romaji": "Misa"
+  },
+  {
+   "id": "ja-juujika",
+   "group": "Basics",
+   "front": "十字架（じゅうじか）",
+   "meaning": "the cross",
+   "pronunciation": "joo-jee-kah",
+   "romaji": "Jūjika"
+  },
+  {
+   "id": "ja-heiwa",
+   "group": "Basics",
+   "front": "平和（へいわ）",
+   "meaning": "peace",
+   "pronunciation": "hay-wah",
+   "romaji": "Heiwa"
+  },
+  {
+   "id": "ja-ai",
+   "group": "Basics",
+   "front": "愛（あい）",
+   "meaning": "love",
+   "pronunciation": "ai",
+   "romaji": "Ai"
+  },
+  {
+   "id": "ja-hitsuji",
+   "group": "Basics",
+   "front": "羊（ひつじ）",
+   "meaning": "sheep",
+   "pronunciation": "hee-tsoo-jee",
+   "joke": "Lost sheep: 迷える羊 (mayoeru hitsuji).",
+   "romaji": "Hitsuji"
+  },
+  {
+   "id": "ja-tomodachi",
+   "group": "Basics",
+   "front": "友達（ともだち）",
+   "meaning": "friend",
+   "pronunciation": "toh-moh-dah-chee",
+   "romaji": "Tomodachi"
+  },
+  {
+   "id": "ja-ichi",
+   "group": "Numbers",
+   "front": "一（いち）",
+   "meaning": "one",
+   "pronunciation": "ee-chee",
+   "romaji": "Ichi"
+  },
+  {
+   "id": "ja-ni",
+   "group": "Numbers",
+   "front": "二（に）",
+   "meaning": "two",
+   "pronunciation": "nee",
+   "romaji": "Ni"
+  },
+  {
+   "id": "ja-san",
+   "group": "Numbers",
+   "front": "三（さん）",
+   "meaning": "three",
+   "pronunciation": "sahn",
+   "romaji": "San"
+  },
+  {
+   "id": "ja-shi",
+   "group": "Numbers",
+   "front": "四（し・よん）",
+   "meaning": "four",
+   "pronunciation": "shee / yohn",
+   "romaji": "Shi / Yon"
+  },
+  {
+   "id": "ja-go",
+   "group": "Numbers",
+   "front": "五（ご）",
+   "meaning": "five",
+   "pronunciation": "goh",
+   "romaji": "Go"
+  },
+  {
+   "id": "ja-roku",
+   "group": "Numbers",
+   "front": "六（ろく）",
+   "meaning": "six",
+   "pronunciation": "roh-koo",
+   "romaji": "Roku"
+  },
+  {
+   "id": "ja-shichi",
+   "group": "Numbers",
+   "front": "七（しち・なな）",
+   "meaning": "seven",
+   "pronunciation": "shee-chee / nah-nah",
+   "romaji": "Shichi / Nana"
+  },
+  {
+   "id": "ja-hachi",
+   "group": "Numbers",
+   "front": "八（はち）",
+   "meaning": "eight",
+   "pronunciation": "hah-chee",
+   "romaji": "Hachi"
+  },
+  {
+   "id": "ja-kyuu",
+   "group": "Numbers",
+   "front": "九（きゅう）",
+   "meaning": "nine",
+   "pronunciation": "kyoo",
+   "romaji": "Kyū"
+  },
+  {
+   "id": "ja-juu",
+   "group": "Numbers",
+   "front": "十（じゅう）",
+   "meaning": "ten",
+   "pronunciation": "joo",
+   "romaji": "Jū"
+  }
+ ]
+}
