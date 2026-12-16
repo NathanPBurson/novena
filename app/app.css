@@ -1,0 +1,29 @@
+/* Lost Sheep app hub (/app/). Joan, Dec 15 2026. */
+.ja-body{background:#070b1c}
+.ja-wrap{max-width:760px;margin:0 auto;padding:14px 14px 40px;padding-bottom:calc(40px + env(safe-area-inset-bottom))}
+.ja-hero{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:24px;background:linear-gradient(135deg,#14204a,#0b1230 60%,#1a1638);border:2px solid #3a6ab0;box-shadow:0 0 18px rgba(60,180,255,.25)}
+.ja-joan{width:88px;height:88px;border-radius:22px;border:3px solid #e8c25a;box-shadow:0 0 14px rgba(232,194,90,.45);flex:none;object-fit:cover}
+.ja-kicker{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:#e8c25a}
+.ja-hero h1{margin:2px 0 4px;font-size:2rem;line-height:1.05;color:#fff}
+.ja-hello{margin:0;color:#cfdcf5;font-size:.95rem}
+.ja-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.ja-tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-height:168px;padding:16px 10px;text-align:center;text-decoration:none!important;border-radius:26px;color:#fff!important;border:2px solid rgba(255,255,255,.18);box-shadow:0 6px 0 rgba(0,0,0,.45),0 0 16px rgba(60,180,255,.18);transition:transform .08s ease}
+.ja-tile:active{transform:translateY(3px);box-shadow:0 3px 0 rgba(0,0,0,.45)}
+.ja-tile b{font-size:1.2rem;line-height:1.15}
+.ja-tile span:not(.ja-ico){font-size:.82rem;opacity:.88;line-height:1.25}
+.ja-ico{font-size:2.6rem;line-height:1;filter:drop-shadow(0 2px 2px rgba(0,0,0,.5))}
+.ja-prayer{background:linear-gradient(160deg,#3b2a78,#1d1646)}
+.ja-lang{background:linear-gradient(160deg,#1f6b4a,#0f3a2a)}
+.ja-gazette{background:linear-gradient(160deg,#8a5a12,#4a2f08)}
+.ja-streams{background:linear-gradient(160deg,#9a2233,#4d0f1b)}
+.ja-more{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:6px 0 16px}
+.ja-more a{padding:9px 13px;border-radius:999px;background:#121a38;border:1px solid #3a6ab0;color:#dbe7ff!important;text-decoration:none!important;font-size:.9rem}
+.ja-install{padding:14px 16px;border-radius:22px;background:#0e1530;border:2px dashed #e8c25a;color:#dbe7ff}
+.ja-install-head{font-weight:bold;color:#e8c25a;font-size:1.05rem}
+.ja-install p{margin:8px 0 0;font-size:.92rem;line-height:1.4}
+.ja-btn{margin-top:10px;padding:12px 18px;border-radius:14px;border:0;background:#e8c25a;color:#1a1205;font-weight:bold;font-size:1rem}
+.ja-status{opacity:.8;font-size:.82rem!important}
+.ja-foot{margin-top:18px;text-align:center;color:#8fa2c8;font-size:.8rem}
+.ja-foot a{color:#a9bde4}
+@media (max-width:360px){.ja-tile{min-height:150px}.ja-tile b{font-size:1.05rem}}
+@media (display-mode:standalone){.ja-install{display:none}.app-bar .app-btn{display:none}}
