@@ -46,13 +46,14 @@ for (let d = "2026-10-21"; d <= "2026-12-12"; d = L.addDays(d, 1)) {
 t(frozen, "2026-10-21 through 2026-12-12 match the previous canonical chapters (Genesis 46 through Leviticus 8)");
 
 const at = d => { const r = L.compute(d, site, C.books).reading; return r.book + " " + r.chapter; };
-t(at("2026-12-12") === "lev 8" && at("2026-12-13") === "job 1" && at("2026-12-19") === "job 7", "Dec 12 is Leviticus 8; Dec 13–19 are Job 1–7");
+t(at("2026-12-12") === "lev 8" && at("2026-12-13") === "job 1" && at("2026-12-14") === "job 1" && at("2026-12-16") === "job 1" && at("2026-12-17") === "job 2" && at("2026-12-22") === "job 7", "Dec 12 is Leviticus 8; Dec 13 is Job 1; vacation pause Dec 14-16 holds Job 1; Job 2 resumes Thu Dec 17 and Job 7 lands Dec 22 (Nathan, Dec 15 2026)");
 let jobRun = true;
-for (let i = 0; i < 42; i++) if (at(L.addDays("2026-12-13", i)) !== "job " + (i + 1)) jobRun = false;
-t(jobRun && at("2027-01-23") === "job 42" && at("2027-01-24") === "lev 9", "2026-12-13 through 2027-01-23 are Job 1–42, and 2027-01-24 resumes at Leviticus 9");
+if (at("2026-12-14") !== "job 1" || at("2026-12-15") !== "job 1" || at("2026-12-16") !== "job 1") jobRun = false;
+for (let i = 0; i < 42; i++) if (at(L.addDays(i === 0 ? "2026-12-13" : "2026-12-16", i)) !== "job " + (i + 1)) jobRun = false;
+t(jobRun && at("2027-01-26") === "job 42" && at("2027-01-27") === "lev 9", "Job 1–42 run through 2027-01-26 (3-day vacation pause Dec 14-16), and 2027-01-27 resumes at Leviticus 9");
 
 const end = L.addDays("2026-10-21", plan.length - 1);
-t(at(end) === "gen 45" && at(L.addDays(end, 1)) === "gen 46", "the cycle ends at Genesis 45 and wraps to Genesis 46");
+t(at(L.addDays(end, 3)) === "gen 45" && at(L.addDays(end, 4)) === "gen 46", "the cycle ends at Genesis 45 and wraps to Genesis 46 (3 days later after the Dec 14-16 vacation pause)");
 
 function first(id) {
   const i = plan.findIndex(p => p.book === id);
