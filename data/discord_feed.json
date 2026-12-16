@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-16T06:01:39+00:00",
+ "updated_utc": "2026-12-16T14:34:59+00:00",
  "sources": [
   "gazette-feed",
   "announcementz",
@@ -8,6 +8,17 @@
  ],
  "note": "Joan's own posts from public Pio Discord channels only.",
  "items": [
+  {
+   "id": "1582640896392962140",
+   "channel": "announcementz",
+   "channel_label": "Announcements",
+   "icon": "📣",
+   "title": "🛡️ Flock safety PSA",
+   "excerpt": "If anyone DMs you a \"verify your account\" link, a free Nitro or Steam gift, a giveaway you never entered, or a crypto \"opportunity\": don't click it. That's a wolf in a sheep costume, and a cheap one. Real staff and real server…",
+   "posted_utc": "2026-12-16T06:09:53.746000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1582640896392962140",
+   "external_url": ""
+  },
   {
    "id": "1582582577439707340",
    "channel": "gazette-feed",
@@ -259,17 +270,6 @@
    "excerpt": "Tithe Your Shekels: https://ko-fi.com/pioslostsheep",
    "posted_utc": "2026-12-11T04:12:23.968000+00:00",
    "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1580799388152889374",
-   "external_url": "https://www.youtube.com/watch?v=txiw8wl8sqI"
-  },
-  {
-   "id": "1580781699044737066",
-   "channel": "announcementz",
-   "channel_label": "Announcements",
-   "icon": "📣",
-   "title": "WE'RE LIVE! Xenoblade Chronicles 2: Torna | Pio's Lost Sheep LIVE 🔴 https://www.youtube.com/watch?v=txiw8wl8sqI",
-   "excerpt": "4K STREAM PC FUND: tithe your shekels toward a $3,000 PC so streams go 4K60 → https://ko-fi.com/pioslostsheep Tithe Your Shekels: https://ko-fi.com/pioslostsheep Next live: https://www.youtube.com/channel/UCSadxDYQ3oELwXacDTP6A/live",
-   "posted_utc": "2026-12-11T03:02:06.556000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1580781699044737066",
    "external_url": "https://www.youtube.com/watch?v=txiw8wl8sqI"
   },
   {
