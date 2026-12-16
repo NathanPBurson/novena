@@ -1,0 +1,400 @@
+{
+  "id": "latin-mass",
+  "title": "Latin Mass Prayers & Responses",
+  "language": "Latin",
+  "description": "The prayers and responses of the Mass in Latin, with the Church's ecclesiastical pronunciation. Joan reads along; Wilson holds the book.",
+  "sources": [
+    "Missale Romanum, editio typica tertia (2002), Ordo Missae: https://liturgia.it/content/messale/latin_missal2002.pdf",
+    "Thesaurus Precum Latinarum (preces-latinae.org): Signum Crucis, Doxologia Minor, Ave Maria",
+    "Pronunciation rules: preces-latinae.org, How to Pronounce Latin (ecclesiastical pronunciation)"
+  ],
+  "cards": [
+    {
+      "id": "signum-crucis",
+      "group": "Beginning of Mass",
+      "front": "In nómine Patris, et Fílii, et Spíritus Sancti. Amen.",
+      "meaning": "In the name of the Father, and of the Son, and of the Holy Spirit. Amen.",
+      "pronunciation": "een NOH-mee-neh PAH-trees, eht FEE-lee-ee, eht SPEE-ree-toos SAHNK-tee. AH-mehn.",
+      "example": "Said while making the Sign of the Cross as Mass begins.",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "amen",
+      "group": "Beginning of Mass",
+      "front": "Amen.",
+      "meaning": "Amen. (So be it.)",
+      "pronunciation": "AH-mehn.",
+      "example": "The people's 'Amen' at the end of every prayer the priest says aloud.",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "gratia-domini",
+      "group": "Beginning of Mass",
+      "front": "Grátia Dómini nostri Iesu Christi, et cáritas Dei, et communicátio Sancti Spíritus sit cum ómnibus vobis.",
+      "meaning": "The grace of our Lord Jesus Christ, and the love of God, and the communion of the Holy Spirit be with you all.",
+      "pronunciation": "GRAHT-see-ah DOH-mee-nee NOH-stree YEH-zoo KREE-stee, eht KAH-ree-tahs DEH-ee, eht koh-moo-nee-KAHT-see-oh SAHNK-tee SPEE-ree-toos seet koom OHM-nee-boos VOH-bees.",
+      "example": "One of the priest's greetings at the start of Mass (from 2 Corinthians 13:13).",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "dominus-vobiscum",
+      "group": "Beginning of Mass",
+      "front": "Dóminus vobíscum.",
+      "meaning": "The Lord be with you.",
+      "pronunciation": "DOH-mee-noos voh-BEES-koom.",
+      "example": "The priest's greeting before the Gospel, the Preface and the final blessing.",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "et-cum-spiritu-tuo",
+      "group": "Beginning of Mass",
+      "front": "Et cum spíritu tuo.",
+      "meaning": "And with your spirit.",
+      "pronunciation": "eht koom SPEE-ree-too TOO-oh.",
+      "example": "The people's answer to 'Dóminus vobíscum.'",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "confiteor",
+      "group": "Penitential Act",
+      "front": "Confíteor Deo omnipoténti et vobis, fratres, quia peccávi nimis cogitatióne, verbo, ópere et omissióne:",
+      "meaning": "I confess to almighty God and to you, my brothers and sisters, that I have greatly sinned, in my thoughts and in my words, in what I have done and in what I have failed to do,",
+      "pronunciation": "kohn-FEE-teh-ohr DEH-oh ohm-nee-poh-TEHN-tee eht VOH-bees, FRAH-trehs, KWEE-ah pehk-KAH-vee NEE-mees koh-jee-taht-see-OH-neh, VEHR-boh, OH-peh-reh eht oh-mees-see-OH-neh.",
+      "example": "The opening of the Confiteor, the general confession in the Penitential Act.",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "mea-culpa",
+      "group": "Penitential Act",
+      "front": "mea culpa, mea culpa, mea máxima culpa.",
+      "meaning": "through my fault, through my fault, through my most grievous fault.",
+      "pronunciation": "MEH-ah KOOL-pah, MEH-ah KOOL-pah, MEH-ah MAHK-see-mah KOOL-pah.",
+      "example": "Said in the Confiteor while striking the breast.",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "ideo-precor",
+      "group": "Penitential Act",
+      "front": "Ideo precor beátam Maríam semper Vírginem, omnes Angelos et Sanctos, et vos, fratres, oráre pro me ad Dóminum Deum nostrum.",
+      "meaning": "And I ask blessed Mary ever-Virgin, all the Angels and Saints, and you, my brothers and sisters, to pray for me to the Lord our God.",
+      "pronunciation": "EE-deh-oh PREH-kohr beh-AH-tahm mah-REE-ahm SEHM-pehr VEER-jee-nehm, OHM-nehs AHN-jeh-lohs eht SAHNK-tohs, eht vohs, FRAH-trehs, oh-RAH-reh proh meh ahd DOH-mee-noom DEH-oom NOH-stroom.",
+      "example": "The closing of the Confiteor.",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "kyrie-eleison",
+      "group": "Penitential Act",
+      "front": "Kýrie, eléison.",
+      "meaning": "Lord, have mercy.",
+      "pronunciation": "KEE-ree-eh, eh-LEH-ee-sohn.",
+      "example": "The Kyrie is sung or said in Greek, even in a Latin Mass.",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "christe-eleison",
+      "group": "Penitential Act",
+      "front": "Christe, eléison.",
+      "meaning": "Christ, have mercy.",
+      "pronunciation": "KREE-steh, eh-LEH-ee-sohn.",
+      "example": "The middle invocation of the Kyrie.",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "gloria-in-excelsis",
+      "group": "Gloria",
+      "front": "Glória in excélsis Deo et in terra pax homínibus bonæ voluntátis.",
+      "meaning": "Glory to God in the highest, and on earth peace to people of good will.",
+      "pronunciation": "GLOH-ree-ah een ehk-SHEHL-sees DEH-oh eht een TEHR-rah pahks oh-MEE-nee-boos BOH-neh voh-loon-TAH-tees.",
+      "example": "The opening of the Gloria, the angels' song at Bethlehem (Luke 2:14).",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "oremus",
+      "group": "Gloria",
+      "front": "Orémus.",
+      "meaning": "Let us pray.",
+      "pronunciation": "oh-REH-moos.",
+      "example": "The priest's invitation before the Collect, the prayer over the offerings and the prayer after Communion.",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "verbum-domini",
+      "group": "Liturgy of the Word",
+      "front": "Verbum Dómini.",
+      "meaning": "The word of the Lord.",
+      "pronunciation": "VEHR-boom DOH-mee-nee.",
+      "example": "Announced by the lector at the end of the first and second readings.",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "deo-gratias",
+      "group": "Liturgy of the Word",
+      "front": "Deo grátias.",
+      "meaning": "Thanks be to God.",
+      "pronunciation": "DEH-oh GRAHT-see-ahs.",
+      "example": "The people's answer to 'Verbum Dómini,' and again after 'Ite, missa est.'",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "lectio-evangelii",
+      "group": "Liturgy of the Word",
+      "front": "Léctio sancti Evangélii secúndum N.",
+      "meaning": "A reading from the holy Gospel according to N.",
+      "pronunciation": "LEHK-tsee-oh SAHNK-tee eh-vahn-JEH-lee-ee seh-KOON-doom ...",
+      "example": "Announced before the Gospel; N. stands for the Evangelist's name, such as Matthǽum or Lucam.",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "gloria-tibi-domine",
+      "group": "Liturgy of the Word",
+      "front": "Glória tibi, Dómine.",
+      "meaning": "Glory to you, O Lord.",
+      "pronunciation": "GLOH-ree-ah TEE-bee, DOH-mee-neh.",
+      "example": "The people's response when the Gospel is announced.",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "laus-tibi-christe",
+      "group": "Liturgy of the Word",
+      "front": "Laus tibi, Christe.",
+      "meaning": "Praise to you, Lord Jesus Christ.",
+      "pronunciation": "LAH-oos TEE-bee, KREE-steh.",
+      "example": "The people's response at the end of the Gospel.",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "credo",
+      "group": "Liturgy of the Word",
+      "front": "Credo in unum Deum, Patrem omnipoténtem, factórem cæli et terræ, visibílium ómnium et invisibílium.",
+      "meaning": "I believe in one God, the Father almighty, maker of heaven and earth, of all things visible and invisible.",
+      "pronunciation": "KREH-doh een OO-noom DEH-oom, PAH-trehm ohm-nee-poh-TEHN-tehm, fahk-TOH-rehm CHEH-lee eht TEHR-reh, vee-see-BEE-lee-oom OHM-nee-oom eht een-vee-see-BEE-lee-oom.",
+      "example": "The opening of the Nicene Creed, professed on Sundays and solemnities.",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "oremus-offertory",
+      "group": "Liturgy of the Eucharist",
+      "front": "Oráte, fratres: ut meum ac vestrum sacrifícium acceptábile fiat apud Deum Patrem omnipoténtem.",
+      "meaning": "Pray, brethren, that my sacrifice and yours may be acceptable to God, the almighty Father.",
+      "pronunciation": "oh-RAH-teh, FRAH-trehs: oot MEH-oom ahk VEH-stroom sah-kree-FEE-chee-oom ahk-chehp-TAH-bee-leh FEE-aht AH-pood DEH-oom PAH-trehm ohm-nee-poh-TEHN-tehm.",
+      "example": "The priest's invitation at the end of the Offertory.",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "suscipiat",
+      "group": "Liturgy of the Eucharist",
+      "front": "Suscípiat Dóminus sacrifícium de mánibus tuis ad laudem et glóriam nóminis sui, ad utilitátem quoque nostram totiúsque Ecclésiæ suæ sanctæ.",
+      "meaning": "May the Lord accept the sacrifice at your hands for the praise and glory of his name, for our good and the good of all his holy Church.",
+      "pronunciation": "soo-SHEE-pee-aht DOH-mee-noos sah-kree-FEE-chee-oom deh MAH-nee-boos TOO-ees ahd LAH-oo-dehm eht GLOH-ree-ahm NOH-mee-nees SOO-ee, ahd oo-tee-lee-TAH-tehm KWOH-kweh NOH-strahm toh-tee-OOS-kweh ehk-KLEH-zee-eh SOO-eh SAHNK-teh.",
+      "example": "The people's reply to 'Oráte, fratres.'",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "sursum-corda",
+      "group": "Liturgy of the Eucharist",
+      "front": "Sursum corda.",
+      "meaning": "Lift up your hearts.",
+      "pronunciation": "SOOR-soom KOHR-dah.",
+      "example": "The opening dialogue of the Preface.",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "habemus",
+      "group": "Liturgy of the Eucharist",
+      "front": "Habémus ad Dóminum.",
+      "meaning": "We lift them up to the Lord.",
+      "pronunciation": "hah-BEH-moos ahd DOH-mee-noom.",
+      "example": "The people's answer to 'Sursum corda.'",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "gratias-agamus",
+      "group": "Liturgy of the Eucharist",
+      "front": "Grátias agámus Dómino Deo nostro.",
+      "meaning": "Let us give thanks to the Lord our God.",
+      "pronunciation": "GRAHT-see-ahs ah-GAH-moos DOH-mee-noh DEH-oh NOH-stroh.",
+      "example": "The priest's invitation just before the Preface.",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "dignum-et-iustum",
+      "group": "Liturgy of the Eucharist",
+      "front": "Dignum et iustum est.",
+      "meaning": "It is right and just.",
+      "pronunciation": "DEE-nyoom eht YOO-stoom ehst.",
+      "example": "The people's answer to 'Grátias agámus Dómino Deo nostro.'",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "sanctus",
+      "group": "Liturgy of the Eucharist",
+      "front": "Sanctus, Sanctus, Sanctus Dóminus Deus Sábaoth. Pleni sunt cæli et terra glória tua. Hosánna in excélsis.",
+      "meaning": "Holy, Holy, Holy Lord God of hosts. Heaven and earth are full of your glory. Hosanna in the highest.",
+      "pronunciation": "SAHNK-toos, SAHNK-toos, SAHNK-toos DOH-mee-noos DEH-oos SAH-bah-oht. PLEH-nee soont CHEH-lee eht TEHR-rah GLOH-ree-ah TOO-ah. hoh-ZAHN-nah een ehk-SHEHL-sees.",
+      "example": "Sung or said at the end of the Preface.",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "benedictus-qui-venit",
+      "group": "Liturgy of the Eucharist",
+      "front": "Benedíctus qui venit in nómine Dómini. Hosánna in excélsis.",
+      "meaning": "Blessed is he who comes in the name of the Lord. Hosanna in the highest.",
+      "pronunciation": "beh-neh-DEEK-toos kwee VEH-neet een NOH-mee-neh DOH-mee-nee. hoh-ZAHN-nah een ehk-SHEHL-sees.",
+      "example": "The close of the Sanctus (Psalm 118:26; Matthew 21:9).",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "mysterium-fidei",
+      "group": "Liturgy of the Eucharist",
+      "front": "Mystérium fídei.",
+      "meaning": "The mystery of faith.",
+      "pronunciation": "mee-STEH-ree-oom FEE-deh-ee.",
+      "example": "Announced by the priest after the consecration.",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "pater-noster-1",
+      "group": "Communion Rite",
+      "front": "Pater noster, qui es in cælis: sanctificétur nomen tuum; advéniat regnum tuum; fiat volúntas tua, sicut in cælo, et in terra.",
+      "meaning": "Our Father, who art in heaven, hallowed be thy name; thy kingdom come; thy will be done on earth as it is in heaven.",
+      "pronunciation": "PAH-tehr NOH-stehr, kwee ehs een CHEH-lees: sahnk-tee-fee-CHEH-toor NOH-mehn TOO-oom; ahd-VEH-nee-aht REH-nyoom TOO-oom; FEE-aht voh-LOON-tahs TOO-ah, SEE-koot een CHEH-loh, eht een TEHR-rah.",
+      "example": "The Lord's Prayer, first part, prayed by priest and people together.",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "pater-noster-2",
+      "group": "Communion Rite",
+      "front": "Panem nostrum cotidiánum da nobis hódie; et dimítte nobis débita nostra, sicut et nos dimíttimus debitóribus nostris;",
+      "meaning": "Give us this day our daily bread; and forgive us our trespasses as we forgive those who trespass against us;",
+      "pronunciation": "PAH-nehm NOH-stroom koh-tee-dee-AH-noom dah NOH-bees HOH-dee-eh; eht dee-MEET-teh NOH-bees DEH-bee-tah NOH-strah, SEE-koot eht nohs dee-MEET-tee-moos deh-bee-TOH-ree-boos NOH-strees.",
+      "example": "The Lord's Prayer, second part.",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "pater-noster-3",
+      "group": "Communion Rite",
+      "front": "et ne nos indúcas in tentatiónem; sed líbera nos a malo.",
+      "meaning": "and lead us not into temptation, but deliver us from evil.",
+      "pronunciation": "eht neh nohs een-DOO-kahs een tehn-taht-see-OH-nehm; sehd LEE-beh-rah nohs ah MAH-loh.",
+      "example": "The Lord's Prayer, closing petition.",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "quia-tuum",
+      "group": "Communion Rite",
+      "front": "Quia tuum est regnum, et potéstas, et glória in sǽcula.",
+      "meaning": "For the kingdom, the power and the glory are yours, now and for ever.",
+      "pronunciation": "KWEE-ah TOO-oom ehst REH-nyoom, eht poh-TEH-stahs, eht GLOH-ree-ah een SEH-koo-lah.",
+      "example": "The people's acclamation after the embolism that follows the Lord's Prayer.",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "pax-domini",
+      "group": "Communion Rite",
+      "front": "Pax Dómini sit semper vobíscum.",
+      "meaning": "The peace of the Lord be with you always.",
+      "pronunciation": "pahks DOH-mee-nee seet SEHM-pehr voh-BEES-koom.",
+      "example": "The priest's greeting before the sign of peace; the people answer 'Et cum spíritu tuo.'",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "agnus-dei",
+      "group": "Communion Rite",
+      "front": "Agnus Dei, qui tollis peccáta mundi: miserére nobis.",
+      "meaning": "Lamb of God, you take away the sins of the world, have mercy on us.",
+      "pronunciation": "AH-nyoos DEH-ee, kwee TOHL-lees pehk-KAH-tah MOON-dee: mee-seh-REH-reh NOH-bees.",
+      "example": "Sung or said during the breaking of the bread.",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "dona-nobis-pacem",
+      "group": "Communion Rite",
+      "front": "Agnus Dei, qui tollis peccáta mundi: dona nobis pacem.",
+      "meaning": "Lamb of God, you take away the sins of the world, grant us peace.",
+      "pronunciation": "AH-nyoos DEH-ee, kwee TOHL-lees pehk-KAH-tah MOON-dee: DOH-nah NOH-bees PAH-chehm.",
+      "example": "The last time the Agnus Dei is said, it always ends 'dona nobis pacem.'",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "ecce-agnus-dei",
+      "group": "Communion Rite",
+      "front": "Ecce Agnus Dei, ecce qui tollit peccáta mundi. Beáti qui ad cenam Agni vocáti sunt.",
+      "meaning": "Behold the Lamb of God, behold him who takes away the sins of the world. Blessed are those called to the supper of the Lamb.",
+      "pronunciation": "EHK-cheh AH-nyoos DEH-ee, EHK-cheh kwee TOHL-leet pehk-KAH-tah MOON-dee. beh-AH-tee kwee ahd CHEH-nahm AH-nyee voh-KAH-tee soont.",
+      "example": "Said by the priest as he shows the host to the people before Communion.",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "domine-non-sum-dignus",
+      "group": "Communion Rite",
+      "front": "Dómine, non sum dignus, ut intres sub téctum meum, sed tantum dic verbo, et sanábitur ánima mea.",
+      "meaning": "Lord, I am not worthy that you should enter under my roof, but only say the word and my soul shall be healed.",
+      "pronunciation": "DOH-mee-neh, nohn soom DEE-nyoos, oot EEN-trehs soob TEHK-toom MEH-oom, sehd TAHN-toom deek VEHR-boh, eht sah-NAH-bee-toor AH-nee-mah MEH-ah.",
+      "example": "The words of the centurion (Matthew 8:8), prayed by priest and people before Communion.",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "corpus-christi",
+      "group": "Communion Rite",
+      "front": "Corpus Christi.",
+      "meaning": "The Body of Christ.",
+      "pronunciation": "KOHR-poos KREE-stee.",
+      "example": "Said by the minister as Holy Communion is given; the communicant answers 'Amen.'",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "benedicat-vos",
+      "group": "Concluding Rites",
+      "front": "Benedícat vos omnípotens Deus, Pater, et Fílius, et Spíritus Sanctus.",
+      "meaning": "May almighty God bless you, the Father, and the Son, and the Holy Spirit.",
+      "pronunciation": "beh-neh-DEE-kaht vohs ohm-NEE-poh-tehns DEH-oos, PAH-tehr, eht FEE-lee-oos, eht SPEE-ree-toos SAHNK-toos.",
+      "example": "The final blessing at the end of Mass.",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "ite-missa-est",
+      "group": "Concluding Rites",
+      "front": "Ite, missa est.",
+      "meaning": "Go forth, the Mass is ended.",
+      "pronunciation": "EE-teh, MEES-sah ehst.",
+      "example": "The dismissal; the people answer 'Deo grátias.'",
+      "source": "Missale Romanum (editio typica tertia, 2002), Ordo Missae"
+    },
+    {
+      "id": "gloria-patri",
+      "group": "Everyday prayers",
+      "front": "Glória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in saecula saeculórum. Amen.",
+      "meaning": "Glory be to the Father, and to the Son, and to the Holy Spirit. As it was in the beginning, is now, and ever shall be, world without end. Amen.",
+      "pronunciation": "GLOH-ree-ah PAH-tree, eht FEE-lee-oh, eht spee-REE-too-ee SAHNK-toh. SEE-koot EH-raht een preen-CHEE-pee-oh, eht noonk, eht SEHM-pehr, eht een SEH-koo-lah seh-koo-LOH-room. AH-mehn.",
+      "example": "The Glory Be, prayed after each decade of the Rosary and at the end of each psalm.",
+      "source": "Thesaurus Precum Latinarum, preces-latinae.org (Doxologia Minor); also Missale Online, Missale Romanum 1962"
+    },
+    {
+      "id": "ave-maria-1",
+      "group": "Everyday prayers",
+      "front": "Ave María, grátia plena, Dóminus tecum.",
+      "meaning": "Hail Mary, full of grace, the Lord is with thee.",
+      "pronunciation": "AH-veh mah-REE-ah, GRAHT-see-ah PLEH-nah, DOH-mee-noos TEH-koom.",
+      "example": "The Hail Mary opens with the angel Gabriel's greeting (Luke 1:28).",
+      "source": "Thesaurus Precum Latinarum, preces-latinae.org (Ave Maria)"
+    },
+    {
+      "id": "ave-maria-2",
+      "group": "Everyday prayers",
+      "front": "Benedícta tu in muliéribus, et benedíctus fructus ventris tui, Iesus.",
+      "meaning": "Blessed art thou among women, and blessed is the fruit of thy womb, Jesus.",
+      "pronunciation": "beh-neh-DEEK-tah too een moo-lee-EH-ree-boos, eht beh-neh-DEEK-toos FROOK-toos VEHN-trees TOO-ee, YEH-zoos.",
+      "example": "Elizabeth's greeting to Mary at the Visitation (Luke 1:42).",
+      "source": "Thesaurus Precum Latinarum, preces-latinae.org (Ave Maria)"
+    },
+    {
+      "id": "ave-maria-3",
+      "group": "Everyday prayers",
+      "front": "Sancta María, Mater Dei, ora pro nobis peccatóribus, nunc, et in hora mortis nostrae. Amen.",
+      "meaning": "Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen.",
+      "pronunciation": "SAHNK-tah mah-REE-ah, MAH-tehr DEH-ee, OH-rah proh NOH-bees pehk-kah-TOH-ree-boos, noonk, eht een OH-rah MOHR-tees NOH-streh. AH-mehn.",
+      "example": "The second half of the Hail Mary.",
+      "source": "Thesaurus Precum Latinarum, preces-latinae.org (Ave Maria)"
+    }
+  ]
+}

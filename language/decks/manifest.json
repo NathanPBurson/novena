@@ -1,0 +1,16 @@
+{
+  "decks": [
+    {
+      "id": "latin-mass",
+      "file": "decks/latin-mass.json",
+      "title": "Latin Mass Prayers & Responses",
+      "icon": "✝"
+    },
+    {
+      "id": "word-of-the-day",
+      "file": "decks/word-of-the-day.json",
+      "title": "Gazette Word of the Day",
+      "icon": "📰"
+    }
+  ]
+}
