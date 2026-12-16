@@ -76,3 +76,14 @@
   .ls-card{min-height:210px;padding:18px 12px}
   .ls-hint{display:none}
 }
+
+/* Language tracks (Joan, Dec 16 2026) */
+.ls-tracks{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:10px}
+.ls-track{display:flex;flex-direction:column;gap:3px;padding:12px;border-radius:16px;text-decoration:none;color:var(--hs-text);background:linear-gradient(rgba(40,60,110,.85),rgba(18,24,48,.9));border:2px solid var(--hs-edge);box-shadow:0 3px 8px #0008}
+.ls-track:hover,.ls-track:focus-visible{border-color:var(--hs-gold);outline:none}
+.ls-track.on{border-color:var(--hs-gold);background:linear-gradient(rgba(90,70,30,.85),rgba(40,30,18,.9))}
+.ls-track b{font:19px "Lilita One",sans-serif;color:#fff}
+.ls-native{font-size:14px;color:var(--hs-gold)}
+.ls-track-blurb{font-size:13px;opacity:.9}
+.ls-track .ls-pill{align-self:flex-start;margin-top:4px;font-size:12px}
+.ls-front-romaji{font-size:clamp(15px,4vw,19px);color:#1d4e89;font-style:italic}

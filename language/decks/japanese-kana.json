@@ -1,0 +1,748 @@
+{
+ "id": "japanese-kana",
+ "title": "Japanese Kana · かな",
+ "language": "Japanese",
+ "description": "All 46 basic hiragana and 46 basic katakana, each with romaji help under the character. Start here.",
+ "cards": [
+  {
+   "id": "hira-00",
+   "group": "Hiragana · ひらがな",
+   "front": "あ",
+   "meaning": "Romaji: a",
+   "pronunciation": "a",
+   "romaji": "a"
+  },
+  {
+   "id": "hira-01",
+   "group": "Hiragana · ひらがな",
+   "front": "い",
+   "meaning": "Romaji: i",
+   "pronunciation": "i",
+   "romaji": "i"
+  },
+  {
+   "id": "hira-02",
+   "group": "Hiragana · ひらがな",
+   "front": "う",
+   "meaning": "Romaji: u",
+   "pronunciation": "u",
+   "romaji": "u"
+  },
+  {
+   "id": "hira-03",
+   "group": "Hiragana · ひらがな",
+   "front": "え",
+   "meaning": "Romaji: e",
+   "pronunciation": "e",
+   "romaji": "e"
+  },
+  {
+   "id": "hira-04",
+   "group": "Hiragana · ひらがな",
+   "front": "お",
+   "meaning": "Romaji: o",
+   "pronunciation": "o",
+   "romaji": "o"
+  },
+  {
+   "id": "hira-05",
+   "group": "Hiragana · ひらがな",
+   "front": "か",
+   "meaning": "Romaji: ka",
+   "pronunciation": "ka",
+   "romaji": "ka"
+  },
+  {
+   "id": "hira-06",
+   "group": "Hiragana · ひらがな",
+   "front": "き",
+   "meaning": "Romaji: ki",
+   "pronunciation": "ki",
+   "romaji": "ki"
+  },
+  {
+   "id": "hira-07",
+   "group": "Hiragana · ひらがな",
+   "front": "く",
+   "meaning": "Romaji: ku",
+   "pronunciation": "ku",
+   "romaji": "ku"
+  },
+  {
+   "id": "hira-08",
+   "group": "Hiragana · ひらがな",
+   "front": "け",
+   "meaning": "Romaji: ke",
+   "pronunciation": "ke",
+   "romaji": "ke"
+  },
+  {
+   "id": "hira-09",
+   "group": "Hiragana · ひらがな",
+   "front": "こ",
+   "meaning": "Romaji: ko",
+   "pronunciation": "ko",
+   "romaji": "ko"
+  },
+  {
+   "id": "hira-10",
+   "group": "Hiragana · ひらがな",
+   "front": "さ",
+   "meaning": "Romaji: sa",
+   "pronunciation": "sa",
+   "romaji": "sa"
+  },
+  {
+   "id": "hira-11",
+   "group": "Hiragana · ひらがな",
+   "front": "し",
+   "meaning": "Romaji: shi",
+   "pronunciation": "shi",
+   "romaji": "shi"
+  },
+  {
+   "id": "hira-12",
+   "group": "Hiragana · ひらがな",
+   "front": "す",
+   "meaning": "Romaji: su",
+   "pronunciation": "su",
+   "romaji": "su"
+  },
+  {
+   "id": "hira-13",
+   "group": "Hiragana · ひらがな",
+   "front": "せ",
+   "meaning": "Romaji: se",
+   "pronunciation": "se",
+   "romaji": "se"
+  },
+  {
+   "id": "hira-14",
+   "group": "Hiragana · ひらがな",
+   "front": "そ",
+   "meaning": "Romaji: so",
+   "pronunciation": "so",
+   "romaji": "so"
+  },
+  {
+   "id": "hira-15",
+   "group": "Hiragana · ひらがな",
+   "front": "た",
+   "meaning": "Romaji: ta",
+   "pronunciation": "ta",
+   "romaji": "ta"
+  },
+  {
+   "id": "hira-16",
+   "group": "Hiragana · ひらがな",
+   "front": "ち",
+   "meaning": "Romaji: chi",
+   "pronunciation": "chi",
+   "romaji": "chi"
+  },
+  {
+   "id": "hira-17",
+   "group": "Hiragana · ひらがな",
+   "front": "つ",
+   "meaning": "Romaji: tsu",
+   "pronunciation": "tsu",
+   "romaji": "tsu"
+  },
+  {
+   "id": "hira-18",
+   "group": "Hiragana · ひらがな",
+   "front": "て",
+   "meaning": "Romaji: te",
+   "pronunciation": "te",
+   "romaji": "te"
+  },
+  {
+   "id": "hira-19",
+   "group": "Hiragana · ひらがな",
+   "front": "と",
+   "meaning": "Romaji: to",
+   "pronunciation": "to",
+   "romaji": "to"
+  },
+  {
+   "id": "hira-20",
+   "group": "Hiragana · ひらがな",
+   "front": "な",
+   "meaning": "Romaji: na",
+   "pronunciation": "na",
+   "romaji": "na"
+  },
+  {
+   "id": "hira-21",
+   "group": "Hiragana · ひらがな",
+   "front": "に",
+   "meaning": "Romaji: ni",
+   "pronunciation": "ni",
+   "romaji": "ni"
+  },
+  {
+   "id": "hira-22",
+   "group": "Hiragana · ひらがな",
+   "front": "ぬ",
+   "meaning": "Romaji: nu",
+   "pronunciation": "nu",
+   "romaji": "nu"
+  },
+  {
+   "id": "hira-23",
+   "group": "Hiragana · ひらがな",
+   "front": "ね",
+   "meaning": "Romaji: ne",
+   "pronunciation": "ne",
+   "romaji": "ne"
+  },
+  {
+   "id": "hira-24",
+   "group": "Hiragana · ひらがな",
+   "front": "の",
+   "meaning": "Romaji: no",
+   "pronunciation": "no",
+   "romaji": "no"
+  },
+  {
+   "id": "hira-25",
+   "group": "Hiragana · ひらがな",
+   "front": "は",
+   "meaning": "Romaji: ha",
+   "pronunciation": "ha",
+   "example": "Said 'wa' when it is the topic particle.",
+   "romaji": "ha"
+  },
+  {
+   "id": "hira-26",
+   "group": "Hiragana · ひらがな",
+   "front": "ひ",
+   "meaning": "Romaji: hi",
+   "pronunciation": "hi",
+   "romaji": "hi"
+  },
+  {
+   "id": "hira-27",
+   "group": "Hiragana · ひらがな",
+   "front": "ふ",
+   "meaning": "Romaji: fu",
+   "pronunciation": "fu",
+   "romaji": "fu"
+  },
+  {
+   "id": "hira-28",
+   "group": "Hiragana · ひらがな",
+   "front": "へ",
+   "meaning": "Romaji: he",
+   "pronunciation": "he",
+   "example": "Said 'e' when it is the direction particle.",
+   "romaji": "he"
+  },
+  {
+   "id": "hira-29",
+   "group": "Hiragana · ひらがな",
+   "front": "ほ",
+   "meaning": "Romaji: ho",
+   "pronunciation": "ho",
+   "romaji": "ho"
+  },
+  {
+   "id": "hira-30",
+   "group": "Hiragana · ひらがな",
+   "front": "ま",
+   "meaning": "Romaji: ma",
+   "pronunciation": "ma",
+   "romaji": "ma"
+  },
+  {
+   "id": "hira-31",
+   "group": "Hiragana · ひらがな",
+   "front": "み",
+   "meaning": "Romaji: mi",
+   "pronunciation": "mi",
+   "romaji": "mi"
+  },
+  {
+   "id": "hira-32",
+   "group": "Hiragana · ひらがな",
+   "front": "む",
+   "meaning": "Romaji: mu",
+   "pronunciation": "mu",
+   "romaji": "mu"
+  },
+  {
+   "id": "hira-33",
+   "group": "Hiragana · ひらがな",
+   "front": "め",
+   "meaning": "Romaji: me",
+   "pronunciation": "me",
+   "romaji": "me"
+  },
+  {
+   "id": "hira-34",
+   "group": "Hiragana · ひらがな",
+   "front": "も",
+   "meaning": "Romaji: mo",
+   "pronunciation": "mo",
+   "romaji": "mo"
+  },
+  {
+   "id": "hira-35",
+   "group": "Hiragana · ひらがな",
+   "front": "や",
+   "meaning": "Romaji: ya",
+   "pronunciation": "ya",
+   "romaji": "ya"
+  },
+  {
+   "id": "hira-36",
+   "group": "Hiragana · ひらがな",
+   "front": "ゆ",
+   "meaning": "Romaji: yu",
+   "pronunciation": "yu",
+   "romaji": "yu"
+  },
+  {
+   "id": "hira-37",
+   "group": "Hiragana · ひらがな",
+   "front": "よ",
+   "meaning": "Romaji: yo",
+   "pronunciation": "yo",
+   "romaji": "yo"
+  },
+  {
+   "id": "hira-38",
+   "group": "Hiragana · ひらがな",
+   "front": "ら",
+   "meaning": "Romaji: ra",
+   "pronunciation": "ra",
+   "romaji": "ra"
+  },
+  {
+   "id": "hira-39",
+   "group": "Hiragana · ひらがな",
+   "front": "り",
+   "meaning": "Romaji: ri",
+   "pronunciation": "ri",
+   "romaji": "ri"
+  },
+  {
+   "id": "hira-40",
+   "group": "Hiragana · ひらがな",
+   "front": "る",
+   "meaning": "Romaji: ru",
+   "pronunciation": "ru",
+   "romaji": "ru"
+  },
+  {
+   "id": "hira-41",
+   "group": "Hiragana · ひらがな",
+   "front": "れ",
+   "meaning": "Romaji: re",
+   "pronunciation": "re",
+   "romaji": "re"
+  },
+  {
+   "id": "hira-42",
+   "group": "Hiragana · ひらがな",
+   "front": "ろ",
+   "meaning": "Romaji: ro",
+   "pronunciation": "ro",
+   "romaji": "ro"
+  },
+  {
+   "id": "hira-43",
+   "group": "Hiragana · ひらがな",
+   "front": "わ",
+   "meaning": "Romaji: wa",
+   "pronunciation": "wa",
+   "romaji": "wa"
+  },
+  {
+   "id": "hira-44",
+   "group": "Hiragana · ひらがな",
+   "front": "を",
+   "meaning": "Romaji: o (wo)",
+   "pronunciation": "o (wo)",
+   "example": "Mostly used as the object particle, said 'o'.",
+   "romaji": "o (wo)"
+  },
+  {
+   "id": "hira-45",
+   "group": "Hiragana · ひらがな",
+   "front": "ん",
+   "meaning": "Romaji: n",
+   "pronunciation": "n",
+   "romaji": "n"
+  },
+  {
+   "id": "kata-00",
+   "group": "Katakana · カタカナ",
+   "front": "ア",
+   "meaning": "Romaji: a",
+   "pronunciation": "a",
+   "romaji": "a"
+  },
+  {
+   "id": "kata-01",
+   "group": "Katakana · カタカナ",
+   "front": "イ",
+   "meaning": "Romaji: i",
+   "pronunciation": "i",
+   "romaji": "i"
+  },
+  {
+   "id": "kata-02",
+   "group": "Katakana · カタカナ",
+   "front": "ウ",
+   "meaning": "Romaji: u",
+   "pronunciation": "u",
+   "romaji": "u"
+  },
+  {
+   "id": "kata-03",
+   "group": "Katakana · カタカナ",
+   "front": "エ",
+   "meaning": "Romaji: e",
+   "pronunciation": "e",
+   "romaji": "e"
+  },
+  {
+   "id": "kata-04",
+   "group": "Katakana · カタカナ",
+   "front": "オ",
+   "meaning": "Romaji: o",
+   "pronunciation": "o",
+   "romaji": "o"
+  },
+  {
+   "id": "kata-05",
+   "group": "Katakana · カタカナ",
+   "front": "カ",
+   "meaning": "Romaji: ka",
+   "pronunciation": "ka",
+   "romaji": "ka"
+  },
+  {
+   "id": "kata-06",
+   "group": "Katakana · カタカナ",
+   "front": "キ",
+   "meaning": "Romaji: ki",
+   "pronunciation": "ki",
+   "romaji": "ki"
+  },
+  {
+   "id": "kata-07",
+   "group": "Katakana · カタカナ",
+   "front": "ク",
+   "meaning": "Romaji: ku",
+   "pronunciation": "ku",
+   "romaji": "ku"
+  },
+  {
+   "id": "kata-08",
+   "group": "Katakana · カタカナ",
+   "front": "ケ",
+   "meaning": "Romaji: ke",
+   "pronunciation": "ke",
+   "romaji": "ke"
+  },
+  {
+   "id": "kata-09",
+   "group": "Katakana · カタカナ",
+   "front": "コ",
+   "meaning": "Romaji: ko",
+   "pronunciation": "ko",
+   "romaji": "ko"
+  },
+  {
+   "id": "kata-10",
+   "group": "Katakana · カタカナ",
+   "front": "サ",
+   "meaning": "Romaji: sa",
+   "pronunciation": "sa",
+   "romaji": "sa"
+  },
+  {
+   "id": "kata-11",
+   "group": "Katakana · カタカナ",
+   "front": "シ",
+   "meaning": "Romaji: shi",
+   "pronunciation": "shi",
+   "romaji": "shi"
+  },
+  {
+   "id": "kata-12",
+   "group": "Katakana · カタカナ",
+   "front": "ス",
+   "meaning": "Romaji: su",
+   "pronunciation": "su",
+   "romaji": "su"
+  },
+  {
+   "id": "kata-13",
+   "group": "Katakana · カタカナ",
+   "front": "セ",
+   "meaning": "Romaji: se",
+   "pronunciation": "se",
+   "romaji": "se"
+  },
+  {
+   "id": "kata-14",
+   "group": "Katakana · カタカナ",
+   "front": "ソ",
+   "meaning": "Romaji: so",
+   "pronunciation": "so",
+   "romaji": "so"
+  },
+  {
+   "id": "kata-15",
+   "group": "Katakana · カタカナ",
+   "front": "タ",
+   "meaning": "Romaji: ta",
+   "pronunciation": "ta",
+   "romaji": "ta"
+  },
+  {
+   "id": "kata-16",
+   "group": "Katakana · カタカナ",
+   "front": "チ",
+   "meaning": "Romaji: chi",
+   "pronunciation": "chi",
+   "romaji": "chi"
+  },
+  {
+   "id": "kata-17",
+   "group": "Katakana · カタカナ",
+   "front": "ツ",
+   "meaning": "Romaji: tsu",
+   "pronunciation": "tsu",
+   "romaji": "tsu"
+  },
+  {
+   "id": "kata-18",
+   "group": "Katakana · カタカナ",
+   "front": "テ",
+   "meaning": "Romaji: te",
+   "pronunciation": "te",
+   "romaji": "te"
+  },
+  {
+   "id": "kata-19",
+   "group": "Katakana · カタカナ",
+   "front": "ト",
+   "meaning": "Romaji: to",
+   "pronunciation": "to",
+   "romaji": "to"
+  },
+  {
+   "id": "kata-20",
+   "group": "Katakana · カタカナ",
+   "front": "ナ",
+   "meaning": "Romaji: na",
+   "pronunciation": "na",
+   "romaji": "na"
+  },
+  {
+   "id": "kata-21",
+   "group": "Katakana · カタカナ",
+   "front": "ニ",
+   "meaning": "Romaji: ni",
+   "pronunciation": "ni",
+   "romaji": "ni"
+  },
+  {
+   "id": "kata-22",
+   "group": "Katakana · カタカナ",
+   "front": "ヌ",
+   "meaning": "Romaji: nu",
+   "pronunciation": "nu",
+   "romaji": "nu"
+  },
+  {
+   "id": "kata-23",
+   "group": "Katakana · カタカナ",
+   "front": "ネ",
+   "meaning": "Romaji: ne",
+   "pronunciation": "ne",
+   "romaji": "ne"
+  },
+  {
+   "id": "kata-24",
+   "group": "Katakana · カタカナ",
+   "front": "ノ",
+   "meaning": "Romaji: no",
+   "pronunciation": "no",
+   "romaji": "no"
+  },
+  {
+   "id": "kata-25",
+   "group": "Katakana · カタカナ",
+   "front": "ハ",
+   "meaning": "Romaji: ha",
+   "pronunciation": "ha",
+   "example": "Katakana is used for foreign words and names, like マリア (Maria).",
+   "romaji": "ha"
+  },
+  {
+   "id": "kata-26",
+   "group": "Katakana · カタカナ",
+   "front": "ヒ",
+   "meaning": "Romaji: hi",
+   "pronunciation": "hi",
+   "romaji": "hi"
+  },
+  {
+   "id": "kata-27",
+   "group": "Katakana · カタカナ",
+   "front": "フ",
+   "meaning": "Romaji: fu",
+   "pronunciation": "fu",
+   "romaji": "fu"
+  },
+  {
+   "id": "kata-28",
+   "group": "Katakana · カタカナ",
+   "front": "ヘ",
+   "meaning": "Romaji: he",
+   "pronunciation": "he",
+   "romaji": "he"
+  },
+  {
+   "id": "kata-29",
+   "group": "Katakana · カタカナ",
+   "front": "ホ",
+   "meaning": "Romaji: ho",
+   "pronunciation": "ho",
+   "romaji": "ho"
+  },
+  {
+   "id": "kata-30",
+   "group": "Katakana · カタカナ",
+   "front": "マ",
+   "meaning": "Romaji: ma",
+   "pronunciation": "ma",
+   "romaji": "ma"
+  },
+  {
+   "id": "kata-31",
+   "group": "Katakana · カタカナ",
+   "front": "ミ",
+   "meaning": "Romaji: mi",
+   "pronunciation": "mi",
+   "romaji": "mi"
+  },
+  {
+   "id": "kata-32",
+   "group": "Katakana · カタカナ",
+   "front": "ム",
+   "meaning": "Romaji: mu",
+   "pronunciation": "mu",
+   "romaji": "mu"
+  },
+  {
+   "id": "kata-33",
+   "group": "Katakana · カタカナ",
+   "front": "メ",
+   "meaning": "Romaji: me",
+   "pronunciation": "me",
+   "romaji": "me"
+  },
+  {
+   "id": "kata-34",
+   "group": "Katakana · カタカナ",
+   "front": "モ",
+   "meaning": "Romaji: mo",
+   "pronunciation": "mo",
+   "romaji": "mo"
+  },
+  {
+   "id": "kata-35",
+   "group": "Katakana · カタカナ",
+   "front": "ヤ",
+   "meaning": "Romaji: ya",
+   "pronunciation": "ya",
+   "romaji": "ya"
+  },
+  {
+   "id": "kata-36",
+   "group": "Katakana · カタカナ",
+   "front": "ユ",
+   "meaning": "Romaji: yu",
+   "pronunciation": "yu",
+   "romaji": "yu"
+  },
+  {
+   "id": "kata-37",
+   "group": "Katakana · カタカナ",
+   "front": "ヨ",
+   "meaning": "Romaji: yo",
+   "pronunciation": "yo",
+   "romaji": "yo"
+  },
+  {
+   "id": "kata-38",
+   "group": "Katakana · カタカナ",
+   "front": "ラ",
+   "meaning": "Romaji: ra",
+   "pronunciation": "ra",
+   "romaji": "ra"
+  },
+  {
+   "id": "kata-39",
+   "group": "Katakana · カタカナ",
+   "front": "リ",
+   "meaning": "Romaji: ri",
+   "pronunciation": "ri",
+   "romaji": "ri"
+  },
+  {
+   "id": "kata-40",
+   "group": "Katakana · カタカナ",
+   "front": "ル",
+   "meaning": "Romaji: ru",
+   "pronunciation": "ru",
+   "romaji": "ru"
+  },
+  {
+   "id": "kata-41",
+   "group": "Katakana · カタカナ",
+   "front": "レ",
+   "meaning": "Romaji: re",
+   "pronunciation": "re",
+   "romaji": "re"
+  },
+  {
+   "id": "kata-42",
+   "group": "Katakana · カタカナ",
+   "front": "ロ",
+   "meaning": "Romaji: ro",
+   "pronunciation": "ro",
+   "romaji": "ro"
+  },
+  {
+   "id": "kata-43",
+   "group": "Katakana · カタカナ",
+   "front": "ワ",
+   "meaning": "Romaji: wa",
+   "pronunciation": "wa",
+   "romaji": "wa"
+  },
+  {
+   "id": "kata-44",
+   "group": "Katakana · カタカナ",
+   "front": "ヲ",
+   "meaning": "Romaji: o (wo)",
+   "pronunciation": "o (wo)",
+   "romaji": "o (wo)"
+  },
+  {
+   "id": "kata-45",
+   "group": "Katakana · カタカナ",
+   "front": "ン",
+   "meaning": "Romaji: n",
+   "pronunciation": "n",
+   "romaji": "n"
+  }
+ ]
+}

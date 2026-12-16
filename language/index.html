@@ -1,6 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><link rel="manifest" href="../manifest.webmanifest"><meta name="theme-color" content="#0a1030"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Lost Sheep">
-<title>Lost Sheep Language School · Pio's Lost Sheep</title><meta name="description" content="Free flashcards for Latin Mass prayers and responses, plus Joan's Gazette Word of the Day. Spaced repetition, streaks, no account."><link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png"><link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png"><link rel="stylesheet" href="../css/lu.css?v=46b40e0"><link rel="stylesheet" href="language.css?v=1"></head>
+<title>Lost Sheep Language School · Pio's Lost Sheep</title><meta name="description" content="Free flashcards for Latin, French, Spanish and Japanese: basics and Catholic prayers. Spaced repetition, streaks, no account."><link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png"><link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png"><link rel="stylesheet" href="../css/lu.css?v=46b40e0"><link rel="canonical" href="https://nathanpburson.github.io/novena/language/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Pio's Lost Sheep"><meta property="og:title" content="Lost Sheep Language School · Latin, French, Spanish, Japanese"><meta property="og:description" content="Free flashcards: Latin Mass prayers, French, Spanish and Japanese basics and Catholic prayers, kana with romaji. Spaced repetition, streaks, no account."><meta property="og:url" content="https://nathanpburson.github.io/novena/language/"><meta property="og:image" content="https://nathanpburson.github.io/novena/images/header.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="stylesheet" href="language.css?v=2"><link rel="stylesheet" href="../css/share.css?v=8556c4d"></head>
 <body class="lu"><div class="lu-hud-top app-bar"><a class="app-btn" id="app-back" href="../" aria-label="Back">&#8249; Back</a><a class="app-btn" href="../" aria-label="Home">&#8962; Home</a><a class="lu-brand" href="../"><img class="lu-avatar" src="../images/channel_avatar_96.png" alt="" width="32" height="32" style="width:32px;height:32px;border-radius:50%;object-fit:cover;vertical-align:middle;margin-right:8px">Pio's Lost Sheep</a>
 <span class="lu-clock" id="lu-clock" aria-hidden="true"></span><nav class="lu-nav"><a href="../">Home</a><a href="../novena/">Novena</a><a href="../day/">Daily Pages</a><a href="../readings/">Mass Readings</a><a href="../hours/">Liturgy of the Hours</a><a href="./" aria-current="page">Language School</a><a href="../episodes/">Episodes</a><a href="https://www.youtube.com/channel/UCSadxDY_Q3o_ELwXacDTP6A/live" rel="noopener">Live</a><a class="nav-myspace" href="../p-3614753af323c33dbbf24ebd/" rel="nofollow">&#128274; Account</a></nav></div><script>(function(){var c=document.getElementById("lu-clock");function t(){c.textContent=new Date().toLocaleString("en-US",{timeZone:"America/New_York",weekday:"short",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})}t();setInterval(t,30000)})()</script>
 <script src="../js/appbar.js?v=46b40e0"></script>
@@ -10,7 +11,7 @@
   <img class="ls-joan" src="img/joan_reading.webp" alt="Joan reading a book with Wilson the sheep on the bench beside her" width="440" height="587">
   <div class="ls-hero-text">
     <div class="lu-tabhead">The Lost Sheep Language School</div>
-    <p>Bonjour, flock! Free flashcards, no account, no green owl sending threatening letters. Learn the Latin of the Mass, then the daily Word of the Day from the Gazette.</p>
+    <p>Bonjour, flock! Free flashcards, no account, no green owl sending threatening letters. Pick a language: Latin, French, Spanish or Japanese. Basics, the Catholic prayers in each language, and the daily Word of the Day from the Gazette.</p>
     <div class="ls-stats" aria-live="polite">
       <div class="ls-stat"><b id="ls-streak">0</b><span>&#128293; day streak</span></div>
       <div class="ls-stat"><b id="ls-today">0</b><span>reviewed today</span></div>
@@ -19,8 +20,13 @@
   </div>
 </section>
 
+<section class="lu-panel" id="ls-tracks-panel">
+  <div class="lu-tabhead">Pick a language</div>
+  <div class="ls-tracks" id="ls-tracks"></div>
+</section>
+
 <section class="lu-panel" id="ls-decks-panel">
-  <div class="lu-tabhead">Pick a deck</div>
+  <div class="lu-tabhead">All decks</div>
   <div class="ls-decks" id="ls-decks"><p class="lu-muted">Loading decks&hellip;</p></div>
 </section>
 
@@ -36,6 +42,7 @@
   <div class="ls-card" id="ls-card" tabindex="0" role="button" aria-label="Flashcard. Tap to reveal the answer.">
     <div class="ls-card-group" id="ls-card-group"></div>
     <div class="ls-front" id="ls-front" lang="la"></div>
+    <div class="ls-front-romaji" id="ls-front-romaji" hidden></div>
     <div class="ls-tap" id="ls-tap">Tap the card to reveal</div>
     <div class="ls-answer" id="ls-answer" hidden>
       <p class="ls-meaning" id="ls-meaning"></p>
@@ -69,7 +76,8 @@
   <ul>
     <li><b>Spaced repetition:</b> cards you find easy come back days or weeks later; cards you miss come back in minutes. Your progress is saved in this browser only (no account, nothing sent anywhere).</li>
     <li><b>Streak:</b> review at least one card a day to keep the flame going. Miss a day and Wilson eats the streak. Not really. He would never.</li>
-    <li><b>Pronunciation</b> is ecclesiastical (Church) Latin in plain English letters; CAPITALS mark the stressed syllable.</li>
+    <li><b>Pronunciation</b> is written in plain English letters. For Latin it is ecclesiastical (Church) Latin, and CAPITALS mark the stressed syllable. Japanese cards show romaji right under the kana, so you can start reading on day one.</li>
+    <li><b>Share:</b> every language has its own link, like <a href="french/">language/french/</a>. The button below copies the link to paste in Discord.</li>
   </ul>
   <p class="lu-muted" id="ls-sources"></p>
   <p class="lu-muted"><button type="button" class="ls-reset" id="ls-reset">Reset my progress on this device</button></p>
@@ -78,5 +86,6 @@
 </main>
 <noscript><p style="text-align:center;color:#fff">The Language School needs JavaScript to run the flashcards.</p></noscript>
 <footer class="lu-foot">Scripture: Catholic Public Domain Version &middot; NABRE links to USCCB.org &middot; Art: public-domain paintings via Wikimedia Commons &middot; Fonts: Nunito, Varela Round, Lilita One (SIL OFL, <a href="../fonts/">licenses</a>)<br>Fan-made devotional site; not affiliated with any game or toy company. Ad Jesum per Mariam.</footer>
-<script src="language.js?v=1"></script>
+<script src="language.js?v=2"></script>
+<script src="../js/share.js?v=8556c4d" defer></script>
 </body></html>

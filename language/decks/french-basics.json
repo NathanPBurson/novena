@@ -1,0 +1,252 @@
+{
+ "id": "french-basics",
+ "title": "French Basics · Français",
+ "language": "French",
+ "description": "Greetings, thank-yous, church words and numbers 1–10. Bonjour, flock! Joan's home turf.",
+ "cards": [
+  {
+   "id": "fr-bonjour",
+   "group": "Basics",
+   "front": "Bonjour",
+   "meaning": "Hello / Good morning",
+   "pronunciation": "bohn-ZHOOR",
+   "example": "Bonjour, tout le monde ! (Hello, everyone!)"
+  },
+  {
+   "id": "fr-bonsoir",
+   "group": "Basics",
+   "front": "Bonsoir",
+   "meaning": "Good evening",
+   "pronunciation": "bohn-SWAHR"
+  },
+  {
+   "id": "fr-salut",
+   "group": "Basics",
+   "front": "Salut",
+   "meaning": "Hi / Bye (informal)",
+   "pronunciation": "sah-LUU"
+  },
+  {
+   "id": "fr-au-revoir",
+   "group": "Basics",
+   "front": "Au revoir",
+   "meaning": "Goodbye",
+   "pronunciation": "oh ruh-VWAHR",
+   "joke": "Wilson says it with a tiny wave. Nobody knows why."
+  },
+  {
+   "id": "fr-merci",
+   "group": "Basics",
+   "front": "Merci",
+   "meaning": "Thank you",
+   "pronunciation": "mehr-SEE",
+   "example": "Merci beaucoup ! (Thank you very much!)"
+  },
+  {
+   "id": "fr-sil-vous-plait",
+   "group": "Basics",
+   "front": "S'il vous plaît",
+   "meaning": "Please",
+   "pronunciation": "seel voo PLEH"
+  },
+  {
+   "id": "fr-oui",
+   "group": "Basics",
+   "front": "Oui",
+   "meaning": "Yes",
+   "pronunciation": "wee"
+  },
+  {
+   "id": "fr-non",
+   "group": "Basics",
+   "front": "Non",
+   "meaning": "No",
+   "pronunciation": "nohn",
+   "joke": "Non is also Joan's answer to 'just one more episode'."
+  },
+  {
+   "id": "fr-pardon",
+   "group": "Basics",
+   "front": "Pardon",
+   "meaning": "Sorry / Excuse me",
+   "pronunciation": "par-DOHN"
+  },
+  {
+   "id": "fr-comment-allez-vous",
+   "group": "Basics",
+   "front": "Comment allez-vous ?",
+   "meaning": "How are you? (polite)",
+   "pronunciation": "koh-mahn tah-lay VOO"
+  },
+  {
+   "id": "fr-tres-bien",
+   "group": "Basics",
+   "front": "Très bien, merci",
+   "meaning": "Very well, thank you",
+   "pronunciation": "treh byan, mehr-SEE"
+  },
+  {
+   "id": "fr-je-mappelle",
+   "group": "Basics",
+   "front": "Je m'appelle...",
+   "meaning": "My name is...",
+   "pronunciation": "zhuh mah-PEL",
+   "example": "Je m'appelle Joan. (My name is Joan.)"
+  },
+  {
+   "id": "fr-bonne-nuit",
+   "group": "Basics",
+   "front": "Bonne nuit",
+   "meaning": "Good night",
+   "pronunciation": "bun NWEE"
+  },
+  {
+   "id": "fr-dieu",
+   "group": "Basics",
+   "front": "Dieu",
+   "meaning": "God",
+   "pronunciation": "dyuh"
+  },
+  {
+   "id": "fr-jesus",
+   "group": "Basics",
+   "front": "Jésus",
+   "meaning": "Jesus",
+   "pronunciation": "zhay-ZUU"
+  },
+  {
+   "id": "fr-marie",
+   "group": "Basics",
+   "front": "Marie",
+   "meaning": "Mary",
+   "pronunciation": "mah-REE"
+  },
+  {
+   "id": "fr-eglise",
+   "group": "Basics",
+   "front": "l'église",
+   "meaning": "the church",
+   "pronunciation": "lay-GLEEZ"
+  },
+  {
+   "id": "fr-priere",
+   "group": "Basics",
+   "front": "la prière",
+   "meaning": "the prayer",
+   "pronunciation": "lah pree-YEHR"
+  },
+  {
+   "id": "fr-messe",
+   "group": "Basics",
+   "front": "la messe",
+   "meaning": "the Mass",
+   "pronunciation": "lah mess"
+  },
+  {
+   "id": "fr-croix",
+   "group": "Basics",
+   "front": "la croix",
+   "meaning": "the cross",
+   "pronunciation": "lah krwah"
+  },
+  {
+   "id": "fr-paix",
+   "group": "Basics",
+   "front": "la paix",
+   "meaning": "peace",
+   "pronunciation": "lah peh"
+  },
+  {
+   "id": "fr-amour",
+   "group": "Basics",
+   "front": "l'amour",
+   "meaning": "love",
+   "pronunciation": "lah-MOOR"
+  },
+  {
+   "id": "fr-mouton",
+   "group": "Basics",
+   "front": "le mouton",
+   "meaning": "the sheep",
+   "pronunciation": "luh moo-TOHN",
+   "joke": "Lost sheep in French: la brebis perdue. Still lost, just fancier."
+  },
+  {
+   "id": "fr-ami",
+   "group": "Basics",
+   "front": "un ami / une amie",
+   "meaning": "a friend",
+   "pronunciation": "uhn ah-MEE"
+  },
+  {
+   "id": "fr-un",
+   "group": "Numbers",
+   "front": "un",
+   "meaning": "one",
+   "pronunciation": "uhn"
+  },
+  {
+   "id": "fr-deux",
+   "group": "Numbers",
+   "front": "deux",
+   "meaning": "two",
+   "pronunciation": "duh"
+  },
+  {
+   "id": "fr-trois",
+   "group": "Numbers",
+   "front": "trois",
+   "meaning": "three",
+   "pronunciation": "trwah"
+  },
+  {
+   "id": "fr-quatre",
+   "group": "Numbers",
+   "front": "quatre",
+   "meaning": "four",
+   "pronunciation": "katr"
+  },
+  {
+   "id": "fr-cinq",
+   "group": "Numbers",
+   "front": "cinq",
+   "meaning": "five",
+   "pronunciation": "sank"
+  },
+  {
+   "id": "fr-six",
+   "group": "Numbers",
+   "front": "six",
+   "meaning": "six",
+   "pronunciation": "seess"
+  },
+  {
+   "id": "fr-sept",
+   "group": "Numbers",
+   "front": "sept",
+   "meaning": "seven",
+   "pronunciation": "set"
+  },
+  {
+   "id": "fr-huit",
+   "group": "Numbers",
+   "front": "huit",
+   "meaning": "eight",
+   "pronunciation": "weet"
+  },
+  {
+   "id": "fr-neuf",
+   "group": "Numbers",
+   "front": "neuf",
+   "meaning": "nine",
+   "pronunciation": "nuhf"
+  },
+  {
+   "id": "fr-dix",
+   "group": "Numbers",
+   "front": "dix",
+   "meaning": "ten",
+   "pronunciation": "deess"
+  }
+ ]
+}

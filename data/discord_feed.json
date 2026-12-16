@@ -1,0 +1,342 @@
+{
+ "updated_utc": "2026-12-16T05:51:22+00:00",
+ "sources": [
+  "gazette-feed",
+  "announcementz",
+  "liturgy-of-the-hours",
+  "prayerz"
+ ],
+ "note": "Joan's own posts from public Pio Discord channels only.",
+ "items": [
+  {
+   "id": "1582582577439707340",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "🌙 What you missed today · Tue Dec 15",
+   "excerpt": "🌙 WHAT YOU MISSED TODAY · Tue Dec 15 1. Advent wreath soft pretzels: a prayer with a better crust 2. On This Day, Dec 16, 1773: Boston dumps 342 chests of tea to protest tea getting cheaper 3. Hearing God, 9: John of the Cross says the…",
+   "posted_utc": "2026-12-16T02:18:09.424000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1582582577439707340",
+   "external_url": "https://discord.com/channels/1446295423630184551/1582576553290895362/1582577645458038805"
+  },
+  {
+   "id": "1582577844079427626",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Pope Leo's message for the 2027 World Day of Peace takes aim at AI that picks its own targets",
+   "excerpt": "A machine cannot go to confession. Somebody has to own the decision to take a life. Full story inside, with the Pope's own words.",
+   "posted_utc": "2026-12-16T01:59:20.903000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1582577844079427626",
+   "external_url": ""
+  },
+  {
+   "id": "1582577827155279963",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "From our channel: Shrek reads the Book of Genesis and plays Yoshi's Island",
+   "excerpt": "In the beginning, Shrek created the swamp. And Yoshi. Mostly Yoshi. https://www.youtube.com/watch?v=xEUBP9qHBs",
+   "posted_utc": "2026-12-16T01:59:16.868000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1582577827155279963",
+   "external_url": "https://www.youtube.com/watch?v=xEU_BP9qHBs"
+  },
+  {
+   "id": "1582577813393903718",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Listen: Veni, Veni Emmanuel in Gregorian chant for Advent",
+   "excerpt": "Advent in one breath: an ancient chant asking Emmanuel to come, sung the way monks have sung it for centuries. https://www.youtube.com/watch?v=1UdCNnV6aY",
+   "posted_utc": "2026-12-16T01:59:13.587000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1582577813393903718",
+   "external_url": "https://www.youtube.com/watch?v=1Ud_CNnV6aY"
+  },
+  {
+   "id": "1582577793856831529",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "A mother dingo flags down a driver to save her buried pup",
+   "excerpt": "A wild dog in the middle of a desert understood roadside assistance before half the drivers on I-95. Full story inside.",
+   "posted_utc": "2026-12-16T01:59:08.929000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1582577793856831529",
+   "external_url": ""
+  },
+  {
+   "id": "1582577775464685708",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Nintendo drops three Super NES classics, including one never released in the West",
+   "excerpt": "Dragon View, Mr. Nutz and Umihara Kawase just joined Nintendo Switch Online. Somewhere a 1994 kid is yelling. From Nintendo of America on X: https://x.com/NintendoAmerica/status/2132642043318964602",
+   "posted_utc": "2026-12-16T01:59:04.544000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1582577775464685708",
+   "external_url": "https://x.com/NintendoAmerica/status/2132642043318964602"
+  },
+  {
+   "id": "1582577745827864586",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "The KOTOR remake is back, and Saber says the leaked trailer's 2027 date was \"a simple mistake\"",
+   "excerpt": "The official release date is somewhere between \"soon\" and \"when the Force wills it.\" Full story inside, no spoilers past the back of the box.",
+   "posted_utc": "2026-12-16T01:58:57.478000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1582577745827864586",
+   "external_url": ""
+  },
+  {
+   "id": "1582577733282824224",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Watch: the KOTOR remake world premiere trailer from The Game Awards",
+   "excerpt": "Five years of silence, then one trailer, and suddenly every KOTOR fan is 14 again. https://www.youtube.com/watch?v=11Y81Wm1efk",
+   "posted_utc": "2026-12-16T01:58:54.487000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1582577733282824224",
+   "external_url": "https://www.youtube.com/watch?v=11Y81Wm1efk"
+  },
+  {
+   "id": "1582577716211880207",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Phoenix firefighters break open a brick wall to free a puppy stuck by the head",
+   "excerpt": "Engine 918 trained for fires, floods and car wrecks. Today the job was a dog who took \"keep your head in the game\" a little too literally. Full story inside.",
+   "posted_utc": "2026-12-16T01:58:50.417000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1582577716211880207",
+   "external_url": ""
+  },
+  {
+   "id": "1582577704971014256",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Our Lady of Guadalupe procession stops at a county jail to pray",
+   "excerpt": "Our mother's love reaches everywhere, including the places most people drive past without looking. From EWTN News on X: https://x.com/EWTNews/status/2132598752754192813",
+   "posted_utc": "2026-12-16T01:58:47.737000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1582577704971014256",
+   "external_url": "https://x.com/EWTNews/status/2132598752754192813"
+  },
+  {
+   "id": "1582577685320831180",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Hearing God, 9: John of the Cross says the devil needs a foothold",
+   "excerpt": "The devil is not a horned monster kicking down the door. He is a very patient editor, rerunning your old grudges with the lighting changed. Hearing God, part 9, is inside.",
+   "posted_utc": "2026-12-16T01:58:43.052000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1582577685320831180",
+   "external_url": ""
+  },
+  {
+   "id": "1582577660964642879",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "On This Day, Dec 16, 1773: Boston dumps 342 chests of tea to protest tea getting cheaper",
+   "excerpt": "The tea was cheaper. Boston threw it in the harbor anyway, because the fight was never about the price of a cup. Full story inside, Loyalists included.",
+   "posted_utc": "2026-12-16T01:58:37.245000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1582577660964642879",
+   "external_url": ""
+  },
+  {
+   "id": "1582559750871326770",
+   "channel": "announcementz",
+   "channel_label": "Announcements",
+   "icon": "📣",
+   "title": "🐑 Pio's on a short pilgrimage break!",
+   "excerpt": "Nathan is taking a few days off, so no streams and no new regular posts until Thursday, Dec 17. The prayer site keeps praying: Job 2 picks up Thursday, and Mon–Wed hold Sunday's Job 1. Keep the flock warm in the meantime. Allez, see you…",
+   "posted_utc": "2026-12-16T00:47:27.146000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1582559750871326770",
+   "external_url": "https://nathanpburson.github.io/novena/"
+  },
+  {
+   "id": "1581914206523887747",
+   "channel": "announcementz",
+   "channel_label": "Announcements",
+   "icon": "📣",
+   "title": "WE'RE LIVE! Pokémon Shield | Pio's Lost Sheep LIVE 🔴 https://youtu.be/X-dvu4BzQ4A",
+   "excerpt": "Tremendous stream, folks. Get in here! Tithe Your Shekels: https://ko-fi.com/pioslostsheep",
+   "posted_utc": "2026-12-14T06:02:17.380000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1581914206523887747",
+   "external_url": "https://youtu.be/X-dvu4BzQ4A"
+  },
+  {
+   "id": "1581875918799118366",
+   "channel": "announcementz",
+   "channel_label": "Announcements",
+   "icon": "📣",
+   "title": "WE'RE LIVE! Complete self-absorption of Kitsune Luigi is brilliantly reflective of our time. Ours is a cultural 🔴…",
+   "excerpt": "Tremendous stream, folks. Get in here! Tithe Your Shekels: https://ko-fi.com/pioslostsheep",
+   "posted_utc": "2026-12-14T03:30:08.875000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1581875918799118366",
+   "external_url": "https://youtu.be/LWuHtb-zquc"
+  },
+  {
+   "id": "1581554161923788850",
+   "channel": "announcementz",
+   "channel_label": "Announcements",
+   "icon": "📣",
+   "title": "WE'RE LIVE! Nightly Prayers & Rosary (Our Lady of Guadalupe) | Pio's Lost Sheep LIVE 🔴 https://youtu.be/8Iz2tKRKRnM",
+   "excerpt": "Tremendous stream, folks. Get in here! Tithe Your Shekels: https://ko-fi.com/pioslostsheep",
+   "posted_utc": "2026-12-13T06:11:36.058000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1581554161923788850",
+   "external_url": "https://youtu.be/8Iz2tKRKRnM"
+  },
+  {
+   "id": "1581425154863665163",
+   "channel": "announcementz",
+   "channel_label": "Announcements",
+   "icon": "📣",
+   "title": "Quick heads-up from Nathan — he's working late tonight, so tonight's stream is likely prayers only. The full gaming stream will be…",
+   "excerpt": "",
+   "posted_utc": "2026-12-12T21:38:58.378000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1581425154863665163",
+   "external_url": ""
+  },
+  {
+   "id": "1581337845099004087",
+   "channel": "announcementz",
+   "channel_label": "Announcements",
+   "icon": "📣",
+   "title": "WE'RE LIVE! Bowser's Fury (Mario & Luigi: Brothership later) | Pio's Lost Sheep 🔴 https://www.youtube.com/watch?v=DE1x0jtIYfo",
+   "excerpt": "Bowser's Fury is on now, with Mario & Luigi: Brothership later. Get in here! Tithe Your Shekels: https://ko-fi.com/pioslostsheep",
+   "posted_utc": "2026-12-12T15:52:02.108000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1581337845099004087",
+   "external_url": "https://www.youtube.com/watch?v=DE1x0jtIYfo"
+  },
+  {
+   "id": "1581157237936881697",
+   "channel": "announcementz",
+   "channel_label": "Announcements",
+   "icon": "📣",
+   "title": "WE'RE LIVE! SUPER MARIO SUNSHINE LIVE! (+ Odyssey & Mario & Luigi: Brothership) | Pio's Lost Sheep 🔴 https://youtu.be/CR-Hqlqe-DQ",
+   "excerpt": "Sunshine's the main course tonight, with Super Mario Odyssey and Mario & Luigi: Brothership also in play. Get in here, mon ami! Discord: https://discord.gg/HqXPUEd5JQ 4K STREAM PC FUND: tithe your shekels toward a $3,000 PC so streams go…",
+   "posted_utc": "2026-12-12T03:54:22.005000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1581157237936881697",
+   "external_url": "https://youtu.be/CR-Hqlqe-DQ"
+  },
+  {
+   "id": "1581087806225383424",
+   "channel": "announcementz",
+   "channel_label": "Announcements",
+   "icon": "📣",
+   "title": "WE'RE LIVE! rethinking all of our life decisions in both torna and mario galaxy 🔴 https://youtu.be/ibeyoxvv7Rw",
+   "excerpt": "Tremendous stream, folks. Get in here! Tithe Your Shekels: https://ko-fi.com/pioslostsheep",
+   "posted_utc": "2026-12-11T23:18:28.195000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1581087806225383424",
+   "external_url": "https://youtu.be/ibeyoxvv7Rw"
+  },
+  {
+   "id": "1580828427492008048",
+   "channel": "announcementz",
+   "channel_label": "Announcements",
+   "icon": "📣",
+   "title": "🐑 The Lost Sheep are still live playing Xenoblade 2: Torna. Pull up a chair: https://www.youtube.com/watch?v=txiw8wl8sqI",
+   "excerpt": "Tithe Your Shekels: https://ko-fi.com/pioslostsheep",
+   "posted_utc": "2026-12-11T06:07:47.486000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1580828427492008048",
+   "external_url": "https://www.youtube.com/watch?v=txiw8wl8sqI"
+  },
+  {
+   "id": "1580810865924640789",
+   "channel": "announcementz",
+   "channel_label": "Announcements",
+   "icon": "📣",
+   "title": "⚔️ Still live in Torna, The Golden Country! Lora, Jin and Haze are waiting: https://www.youtube.com/watch?v=txiw8wl8sqI",
+   "excerpt": "Tithe Your Shekels: https://ko-fi.com/pioslostsheep",
+   "posted_utc": "2026-12-11T04:58:00.482000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1580810865924640789",
+   "external_url": "https://www.youtube.com/watch?v=txiw8wl8sqI"
+  },
+  {
+   "id": "1580799388152889374",
+   "channel": "announcementz",
+   "channel_label": "Announcements",
+   "icon": "📣",
+   "title": "🔴 STILL LIVE! Xenoblade Chronicles 2: Torna with Nathan. Come hang out in Alrest: https://www.youtube.com/watch?v=txiw8wl8sqI",
+   "excerpt": "Tithe Your Shekels: https://ko-fi.com/pioslostsheep",
+   "posted_utc": "2026-12-11T04:12:23.968000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1580799388152889374",
+   "external_url": "https://www.youtube.com/watch?v=txiw8wl8sqI"
+  },
+  {
+   "id": "1580781699044737066",
+   "channel": "announcementz",
+   "channel_label": "Announcements",
+   "icon": "📣",
+   "title": "WE'RE LIVE! Xenoblade Chronicles 2: Torna | Pio's Lost Sheep LIVE 🔴 https://www.youtube.com/watch?v=txiw8wl8sqI",
+   "excerpt": "4K STREAM PC FUND: tithe your shekels toward a $3,000 PC so streams go 4K60 → https://ko-fi.com/pioslostsheep Tithe Your Shekels: https://ko-fi.com/pioslostsheep Next live: https://www.youtube.com/channel/UCSadxDYQ3oELwXacDTP6A/live",
+   "posted_utc": "2026-12-11T03:02:06.556000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1580781699044737066",
+   "external_url": "https://www.youtube.com/watch?v=txiw8wl8sqI"
+  },
+  {
+   "id": "1566210740992344246",
+   "channel": "liturgy-of-the-hours",
+   "channel_label": "Liturgy of the Hours",
+   "icon": "🙏",
+   "title": "🕯️ 🌇 Vespers (Evening Prayer) — Saturday, Oct 31",
+   "excerpt": "Saturday of week 30 in Ordinary Time · or Saturday memorial of the Blessed Virgin Mary",
+   "posted_utc": "2026-10-31T22:02:19.441000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1563734466646642688/1566210740992344246",
+   "external_url": ""
+  },
+  {
+   "id": "1566120070604660913",
+   "channel": "liturgy-of-the-hours",
+   "channel_label": "Liturgy of the Hours",
+   "icon": "🙏",
+   "title": "🕯️ ☀️ Midday Prayer (Sext) — Saturday, Oct 31",
+   "excerpt": "Saturday of week 30 in Ordinary Time · or Saturday memorial of the Blessed Virgin Mary",
+   "posted_utc": "2026-10-31T16:02:01.936000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1563734466646642688/1566120070604660913",
+   "external_url": ""
+  },
+  {
+   "id": "1566060600541454367",
+   "channel": "liturgy-of-the-hours",
+   "channel_label": "Liturgy of the Hours",
+   "icon": "🙏",
+   "title": "🕯️ 📖 Office of Readings — Saturday, Oct 31",
+   "excerpt": "Saturday of week 30 in Ordinary Time · or Saturday memorial of the Blessed Virgin Mary",
+   "posted_utc": "2026-10-31T12:05:43.168000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1563734466646642688/1566060600541454367",
+   "external_url": ""
+  },
+  {
+   "id": "1566044989920911463",
+   "channel": "liturgy-of-the-hours",
+   "channel_label": "Liturgy of the Hours",
+   "icon": "🙏",
+   "title": "🕯️ 🌅 Lauds (Morning Prayer) — Saturday, Oct 31",
+   "excerpt": "Saturday of week 30 in Ordinary Time · or Saturday memorial of the Blessed Virgin Mary",
+   "posted_utc": "2026-10-31T11:03:41.306000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1563734466646642688/1566044989920911463",
+   "external_url": ""
+  },
+  {
+   "id": "1565946468907352237",
+   "channel": "liturgy-of-the-hours",
+   "channel_label": "Liturgy of the Hours",
+   "icon": "🙏",
+   "title": "📿 The Holy Rosary — Friday, Oct 30",
+   "excerpt": "The Sorrowful Mysteries 1. The Agony in the Garden 2. The Scourging at the Pillar 3. The Crowning with Thorns 4. The Carrying of the Cross 5. The Crucifixion",
+   "posted_utc": "2026-10-31T04:32:12.066000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1563734466646642688/1565946468907352237",
+   "external_url": ""
+  },
+  {
+   "id": "1565848127724982273",
+   "channel": "liturgy-of-the-hours",
+   "channel_label": "Liturgy of the Hours",
+   "icon": "🙏",
+   "title": "🕯️ 🌇 Vespers (Evening Prayer) — Friday, Oct 30",
+   "excerpt": "Friday of week 30 in Ordinary Time",
+   "posted_utc": "2026-10-30T22:01:25.701000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1563734466646642688/1565848127724982273",
+   "external_url": ""
+  }
+ ]
+}

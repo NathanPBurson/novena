@@ -10,6 +10,9 @@
 
   var $ = function (id) { return document.getElementById(id); };
   var decks = [];        // [{meta, data}]
+  var tracks = [];       // language tracks from the manifest
+  var BASE = document.body.getAttribute("data-base") || "";   // "" on /language/, "../" on /language/<track>/
+  var TRACK = document.body.getAttribute("data-track") || ""; // "" = hub
   var session = null;    // active study session
 
   // ---------- storage ----------
@@ -80,6 +83,34 @@
     return { due: due, fresh: fresh, newAllowed: newAllowed, learned: learned, total: total };
   }
 
+  // ---------- language tracks ----------
+  function trackHref(id) { return TRACK ? (id === TRACK ? "./" : "../" + id + "/") : id + "/"; }
+  function renderTracks() {
+    var box = $("ls-tracks"); if (!box) return;
+    box.innerHTML = "";
+    tracks.forEach(function (tr) {
+      var a = document.createElement("a");
+      a.className = "ls-track" + (tr.id === TRACK ? " on" : ""); a.href = trackHref(tr.id); a.id = "track-" + tr.id;
+      if (tr.id === TRACK) a.setAttribute("aria-current", "page");
+      var n = 0; decks.forEach(function (d) { if ((d.meta.track || "latin") === tr.id) n += d.data.cards.length; });
+      a.innerHTML = "<b>" + esc(tr.icon || "") + " " + esc(tr.name) + "</b><span class='ls-native'>" + esc(tr.native || "") + "</span>" +
+        "<span class='ls-track-blurb'>" + esc(tr.blurb || "") + "</span>" + (TRACK ? "<span class='ls-pill'>" + n + " cards</span>" : "");
+      box.appendChild(a);
+    });
+    if (TRACK) {
+      var all = document.createElement("a"); all.className = "ls-track ls-track-all"; all.href = "../";
+      all.innerHTML = "<b>&#127979; All languages</b><span class='ls-track-blurb'>Back to the Language School hub.</span>";
+      box.appendChild(all);
+    }
+  }
+  function openFromHash() {
+    var h = decodeURIComponent(location.hash || "").replace(/^#/, "");
+    if (!h) return;
+    var id = h.replace(/^deck-/, "");
+    var d = decks.filter(function (x) { return x.meta.id === id; })[0];
+    if (d && d.data.cards.length) startDeck(d, false);
+  }
+
   // ---------- rendering ----------
   function renderStats() {
     var today = ymd(), learned = 0;
@@ -94,7 +125,7 @@
     var box = $("ls-decks"); box.innerHTML = "";
     decks.forEach(function (d) {
       var st = deckStats(d), b = document.createElement("button");
-      b.type = "button"; b.className = "ls-deck"; b.dataset.deck = d.meta.id;
+      b.type = "button"; b.className = "ls-deck"; b.dataset.deck = d.meta.id; b.id = "deck-" + d.meta.id;
       var empty = st.total === 0;
       if (empty) b.disabled = true;
       var studied = st.total - st.fresh;
@@ -111,8 +142,10 @@
       if (!empty) b.addEventListener("click", function () { startDeck(d, false); });
       box.appendChild(b);
     });
-    var src = decks.filter(function (d) { return d.meta.id === "latin-mass"; })[0];
-    if (src && src.data.sources) $("ls-sources").innerHTML = "Latin texts and pronunciation checked against: " + src.data.sources.map(esc).join(" &middot; ");
+    var srcs = [];
+    decks.forEach(function (d) { (d.data.sources || []).forEach(function (s) { if (srcs.indexOf(s) < 0) srcs.push(s); }); });
+    if (srcs.length) $("ls-sources").innerHTML = "Prayer texts checked against: " + srcs.map(esc).join(" &middot; ");
+    renderTracks();
   }
   function show(which) {
     ["ls-hero", "ls-decks-panel", "ls-study", "ls-done"].forEach(function (id) { $(id).hidden = id !== which && !(id === "ls-hero" && which === "ls-decks-panel"); });
@@ -157,6 +190,8 @@
     var c = session.current, s = store.cards[ckey(session.deck.meta.id, c.id)];
     $("ls-card-group").textContent = (c.group || "") + (s ? "" : "  ·  new");
     $("ls-front").textContent = c.front;
+    var rj = $("ls-front-romaji");
+    if (rj) { rj.textContent = c.romaji ? c.romaji : ""; rj.hidden = !c.romaji; }
     $("ls-front").setAttribute("lang", langCode(c.language || session.deck.data.language));
     $("ls-answer").hidden = true; $("ls-tap").hidden = false;
     $("ls-actions").hidden = false; $("ls-grades").hidden = true;
@@ -223,8 +258,8 @@
   $("ls-card").addEventListener("click", reveal);
   $("ls-reveal").addEventListener("click", reveal);
   Array.prototype.forEach.call(document.querySelectorAll(".ls-grade"), function (b) { b.addEventListener("click", function () { grade(b.dataset.grade); }); });
-  $("ls-back-decks").addEventListener("click", function () { session = null; renderDecks(); show("ls-decks-panel"); });
-  $("ls-done-decks").addEventListener("click", function () { session = null; renderDecks(); show("ls-decks-panel"); });
+  $("ls-back-decks").addEventListener("click", function () { session = null; renderDecks(); show("ls-decks-panel"); if (/^#deck-/.test(location.hash)) history.replaceState(null, "", location.pathname + location.search); });
+  $("ls-done-decks").addEventListener("click", function () { session = null; renderDecks(); show("ls-decks-panel"); if (/^#deck-/.test(location.hash)) history.replaceState(null, "", location.pathname + location.search); });
   $("ls-practice").addEventListener("click", function () { if (session) startDeck(session.deck, true); });
   $("ls-reset").addEventListener("click", function () {
     if (confirm("Reset all Language School progress and your streak on this device?")) { store = blank(); save(store); renderDecks(); renderStats(); }
@@ -238,12 +273,14 @@
 
   // ---------- load decks ----------
   function getJSON(url) { return fetch(url, { cache: "no-cache" }).then(function (r) { if (!r.ok) throw new Error(url + " " + r.status); return r.json(); }); }
-  getJSON("decks/manifest.json").then(function (m) {
-    return Promise.all(m.decks.map(function (meta) {
-      return getJSON(meta.file).then(function (data) { data.cards = Array.isArray(data.cards) ? data.cards : []; return { meta: meta, data: data }; })
+  getJSON(BASE + "decks/manifest.json").then(function (m) {
+    tracks = Array.isArray(m.tracks) ? m.tracks : [];
+    var list = m.decks.filter(function (meta) { return !TRACK || (meta.track || "latin") === TRACK; });
+    return Promise.all(list.map(function (meta) {
+      return getJSON(BASE + meta.file).then(function (data) { data.cards = Array.isArray(data.cards) ? data.cards : []; return { meta: meta, data: data }; })
         .catch(function () { return { meta: meta, data: { title: meta.title, cards: [], note: "This deck could not be loaded." } }; });
     }));
-  }).then(function (list) { decks = list; renderDecks(); renderStats(); })
+  }).then(function (list) { decks = list; renderDecks(); renderStats(); openFromHash(); })
     .catch(function (e) { $("ls-decks").innerHTML = "<p class='lu-muted'>Could not load the decks. Try reloading the page.</p>"; });
 
   // exposed for tests
