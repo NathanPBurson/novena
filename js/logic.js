@@ -15,9 +15,23 @@
   var WEEK = ["glorious", "joyful", "sorrowful", "glorious", "luminous", "sorrowful", "joyful"];
   // Source site's rotation (luminous cycle by prayer day)
   var CYCLE = ["joyful", "sorrowful", "glorious", "luminous"];
+  // Vacation pause for novena day numbers (Nathan, Dec 16 2026 ~1:11 AM ET: "move our novenas numbers so they continue as if monday-wed never happened"):
+  // Mon Dec 14 - Wed Dec 16 2026 hold Sunday Dec 13's novena day for every novena (54 Day Rosary Novena, Surrender, Undoer of Knots, saints, St. Dwynwen).
+  // Thu Dec 17 = Sunday + 1, and every later novena day shifts forward by the same 3 days. Same window as the reading pause above.
+  // Rosary mysteries stay tied to each date's real weekday. novenaDate(d) = the date whose original novena day d shows.
+  var NOVENA_PAUSE_FROM = "2026-12-14", NOVENA_PAUSE_DAYS = 3, NOVENA_PAUSE_UNTIL = addDays(NOVENA_PAUSE_FROM, NOVENA_PAUSE_DAYS);
+  function novenaDate(date) {
+    if (date >= NOVENA_PAUSE_UNTIL) return addDays(date, -NOVENA_PAUSE_DAYS);
+    if (date >= NOVENA_PAUSE_FROM) return addDays(NOVENA_PAUSE_FROM, -1);
+    return date;
+  }
+  // Inverse: the calendar date on which an original (unpaused) novena date's day number is shown; original dates from Dec 14 on land 3 days later.
+  function novenaShownOn(orig) { return orig >= NOVENA_PAUSE_FROM ? addDays(orig, NOVENA_PAUSE_DAYS) : orig; }
+  // Calendar date of day number d in the 54-day round that begins on startDate (the Dec 14-16 pause repeats Sunday's day, so later days sit 3 dates further on).
+  function roundDayDate(startDate, d) { var raw = addDays(startDate, d - 1); return (startDate < NOVENA_PAUSE_FROM && raw >= NOVENA_PAUSE_FROM) ? addDays(raw, NOVENA_PAUSE_DAYS) : raw; }
   function compute(date, site, books) {
     var n = site.novena, r = site.reading, tot = n.totalDays;
-    var diff = diffDays(n.anchorDate, date), day, cycle, status;
+    var diff = diffDays(n.anchorDate, novenaDate(date)), day, cycle, status;
     if (n.loop) {                                                    // loops forever: Day 54 is followed by Day 1 (computed, no daily build)
       var k = n.anchorDay - 1 + diff;
       day = ((k % tot) + tot) % tot + 1; cycle = Math.floor(k / tot) + 1; status = "active";
@@ -39,16 +53,19 @@
     var pos = idx; if (r.loop && total) pos = ((pos % total) + total) % total;
     var slot = plan[pos] || null;
     var reading = slot ? { book: slot.book, name: slot.name, chapter: slot.chapter, usccb: slot.usccb } : null;
-    var start = addDays(date, -(day - 1));
+    var start = novenaShownOn(addDays(novenaDate(date), -(day - 1)));
     return { date: date, day: day, cycle: cycle, prayerDay: pd, status: status, phase: phase, mystery: mystery,
-      surrenderDay: (pd - 1) % 9 + 1, knotsDay: knotsDay(date), saintsNovenaDay: saintsNovenaDay(date), readingIndex: idx, reading: reading, startDate: start, endDate: addDays(start, tot - 1) };
+      surrenderDay: (pd - 1) % 9 + 1, knotsDay: knotsDay(date), saintsNovenaDay: saintsNovenaDay(date), dwynwenDay: dwynwenDay(date), readingIndex: idx, reading: reading, startDate: start, endDate: novenaShownOn(addDays(novenaDate(date), tot - day)) };
   }
   // Mary, Undoer of Knots: continual 9-day novena. Day 1 = 2026-11-29, loops forever; null before the start date.
   var KNOTS_START = "2026-11-29";
-  function knotsDay(date) { var k = diffDays(KNOTS_START, date); return k < 0 ? null : k % 9 + 1; }
+  function knotsDay(date) { var k = diffDays(KNOTS_START, novenaDate(date)); return k < 0 ? null : k % 9 + 1; }
   // St. Jude, St. Pio, St. Joan of Arc, and St. Thomas: continual 9-day novena. Day 1 = 2026-12-06, loops forever; null before the start date.
   var SAINTS_NOVENA_START = "2026-12-06";
-  function saintsNovenaDay(date) { var k = diffDays(SAINTS_NOVENA_START, date); return k < 0 ? null : k % 9 + 1; }
+  function saintsNovenaDay(date) { var k = diffDays(SAINTS_NOVENA_START, novenaDate(date)); return k < 0 ? null : k % 9 + 1; }
+  // St. Dwynwen: continual 9-day novena. Day 1 = 2026-12-08 (data/dwynwen_novena.json startDate), loops forever; null before the start date. Same vacation pause.
+  var DWYNWEN_START = "2026-12-08";
+  function dwynwenDay(date) { var k = diffDays(DWYNWEN_START, novenaDate(date)); return k < 0 ? null : k % 9 + 1; }
   function psalmNabre(e) { return e <= 8 ? e : e === 9 ? 9 : e >= 10 && e <= 112 ? e + 1 : e === 113 ? 114 : e === 114 || e === 115 ? 116 : e >= 116 && e <= 145 ? e + 1 : e === 146 || e === 147 ? 147 : e; }
   function nabreLink(bk, ch) {
     var intro = "https://bible.usccb.org/bible/" + bk.usccb + "/0";
@@ -231,6 +248,6 @@
     if (n > 0 && n < 10) a.push(Math.ceil(n / 2));
     return a;
   }
-  var api = { nextStream: nextStream, streamForToday: streamForToday, countdown: countdown, ROLLOVER_HOURS: ROLLOVER_HOURS, todayNY: todayNY, compute: compute, addDays: addDays, diffDays: diffDays, nabreLink: nabreLink, knotsDay: knotsDay, KNOTS_START: KNOTS_START, saintsNovenaDay: saintsNovenaDay, SAINTS_NOVENA_START: SAINTS_NOVENA_START, readingPlan: readingPlan, sceneAnchors: sceneAnchors, chronology: chronology };
+  var api = { nextStream: nextStream, streamForToday: streamForToday, countdown: countdown, ROLLOVER_HOURS: ROLLOVER_HOURS, todayNY: todayNY, compute: compute, addDays: addDays, diffDays: diffDays, nabreLink: nabreLink, knotsDay: knotsDay, KNOTS_START: KNOTS_START, saintsNovenaDay: saintsNovenaDay, SAINTS_NOVENA_START: SAINTS_NOVENA_START, dwynwenDay: dwynwenDay, DWYNWEN_START: DWYNWEN_START, novenaDate: novenaDate, novenaShownOn: novenaShownOn, roundDayDate: roundDayDate, readingPlan: readingPlan, sceneAnchors: sceneAnchors, chronology: chronology };
   if (typeof module !== "undefined") module.exports = api; else root.NovenaLogic = api;
 })(this);
