@@ -30,6 +30,12 @@
     // Scripture: one chapter a day through the Catholic chronological cycle (readingPlan).
     // Independent of the 54-day loop. With reading.loop the day after the last chapter returns to the first (Genesis 46).
     var plan = readingPlan(books), idx = Math.max(0, diffDays(r.startDate, date)), total = plan.length;
+    // Vacation pause (Nathan, Dec 15 2026: "push site stuff back from last night a few days forward to thursday" / "so we skip mon-wed"):
+    // Mon Dec 14 - Wed Dec 16 2026 get no new reading (those pages hold Sunday Dec 13's chapter, Job 1).
+    // Monday's chapter (Job 2) moves to Thu Dec 17, and every later chapter shifts forward by the same 3 days.
+    var PAUSE_FROM = "2026-12-14", PAUSE_DAYS = 3, PAUSE_UNTIL = addDays(PAUSE_FROM, PAUSE_DAYS);
+    if (date >= PAUSE_UNTIL) idx = Math.max(0, idx - PAUSE_DAYS);
+    else if (date >= PAUSE_FROM) idx = Math.max(0, diffDays(r.startDate, PAUSE_FROM) - 1);
     var pos = idx; if (r.loop && total) pos = ((pos % total) + total) % total;
     var slot = plan[pos] || null;
     var reading = slot ? { book: slot.book, name: slot.name, chapter: slot.chapter, usccb: slot.usccb } : null;
