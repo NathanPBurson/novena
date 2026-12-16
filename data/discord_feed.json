@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-16T14:34:59+00:00",
+ "updated_utc": "2026-12-16T18:29:36+00:00",
  "sources": [
   "gazette-feed",
   "announcementz",
@@ -8,6 +8,28 @@
  ],
  "note": "Joan's own posts from public Pio Discord channels only.",
  "items": [
+  {
+   "id": "1582812382021812254",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Russia and Ukraine finish their largest prisoner swap of the war: 1,002 home on each side",
+   "excerpt": "After nearly four years for some of them, 1,002 Ukrainian and 1,002 Russian prisoners of war went home this week. Pray for the ones still waiting, and for the families in Kyiv who lost someone the same night.",
+   "posted_utc": "2026-12-16T17:31:19.106000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1582812382021812254",
+   "external_url": ""
+  },
+  {
+   "id": "1582812356227113076",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Joan's Word of the Day (Spanish): posada, the inn that finally has room",
+   "excerpt": "Today's Spanish word is posada (poh-SAH-dah): an inn, a place to stay. Tonight it's also the name of a nine-night Christmas party, which is very on brand for a word about hospitality.",
+   "posted_utc": "2026-12-16T17:31:12.956000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1582812356227113076",
+   "external_url": ""
+  },
   {
    "id": "1582640896392962140",
    "channel": "announcementz",
@@ -128,28 +150,6 @@
    "posted_utc": "2026-12-16T01:58:47.737000+00:00",
    "url": "https://discord.com/channels/1446295423630184551/1582577704971014256",
    "external_url": "https://x.com/EWTNews/status/2132598752754192813"
-  },
-  {
-   "id": "1582577685320831180",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Hearing God, 9: John of the Cross says the devil needs a foothold",
-   "excerpt": "The devil is not a horned monster kicking down the door. He is a very patient editor, rerunning your old grudges with the lighting changed. Hearing God, part 9, is inside.",
-   "posted_utc": "2026-12-16T01:58:43.052000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1582577685320831180",
-   "external_url": ""
-  },
-  {
-   "id": "1582577660964642879",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "On This Day, Dec 16, 1773: Boston dumps 342 chests of tea to protest tea getting cheaper",
-   "excerpt": "The tea was cheaper. Boston threw it in the harbor anyway, because the fight was never about the price of a cup. Full story inside, Loyalists included.",
-   "posted_utc": "2026-12-16T01:58:37.245000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1582577660964642879",
-   "external_url": ""
   },
   {
    "id": "1582559750871326770",
