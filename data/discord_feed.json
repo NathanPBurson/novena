@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-16T05:51:22+00:00",
+ "updated_utc": "2026-12-16T06:01:23+00:00",
  "sources": [
   "gazette-feed",
   "announcementz",
@@ -8,6 +8,28 @@
  ],
  "note": "Joan's own posts from public Pio Discord channels only.",
  "items": [
+  {
+   "id": "1582638593334186034",
+   "channel": "liturgy-of-the-hours",
+   "channel_label": "Liturgy of the Hours",
+   "icon": "🙏",
+   "title": "🔗 Site links: Pio's Lost Sheep",
+   "excerpt": "Jump straight to today's prayers and readings: - Today's readings: https://nathanpburson.github.io/novena/today/ - Novena of the day: https://nathanpburson.github.io/novena/novena-today/ - Rosary:…",
+   "posted_utc": "2026-12-16T06:00:44.654000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1563734466646642688/1582638593334186034",
+   "external_url": "https://nathanpburson.github.io/novena/today/"
+  },
+  {
+   "id": "1582638583637090315",
+   "channel": "prayerz",
+   "channel_label": "Prayer",
+   "icon": "🕯️",
+   "title": "🔗 Site links: Pio's Lost Sheep",
+   "excerpt": "Jump straight to today's prayers and readings: - Today's readings: https://nathanpburson.github.io/novena/today/ - Novena of the day: https://nathanpburson.github.io/novena/novena-today/ - Rosary:…",
+   "posted_utc": "2026-12-16T06:00:42.342000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1544387403458814032/1582638583637090315",
+   "external_url": "https://nathanpburson.github.io/novena/today/"
+  },
   {
    "id": "1582582577439707340",
    "channel": "gazette-feed",
@@ -314,28 +336,6 @@
    "excerpt": "Saturday of week 30 in Ordinary Time · or Saturday memorial of the Blessed Virgin Mary",
    "posted_utc": "2026-10-31T11:03:41.306000+00:00",
    "url": "https://discord.com/channels/1446295423630184551/1563734466646642688/1566044989920911463",
-   "external_url": ""
-  },
-  {
-   "id": "1565946468907352237",
-   "channel": "liturgy-of-the-hours",
-   "channel_label": "Liturgy of the Hours",
-   "icon": "🙏",
-   "title": "📿 The Holy Rosary — Friday, Oct 30",
-   "excerpt": "The Sorrowful Mysteries 1. The Agony in the Garden 2. The Scourging at the Pillar 3. The Crowning with Thorns 4. The Carrying of the Cross 5. The Crucifixion",
-   "posted_utc": "2026-10-31T04:32:12.066000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1563734466646642688/1565946468907352237",
-   "external_url": ""
-  },
-  {
-   "id": "1565848127724982273",
-   "channel": "liturgy-of-the-hours",
-   "channel_label": "Liturgy of the Hours",
-   "icon": "🙏",
-   "title": "🕯️ 🌇 Vespers (Evening Prayer) — Friday, Oct 30",
-   "excerpt": "Friday of week 30 in Ordinary Time",
-   "posted_utc": "2026-10-30T22:01:25.701000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1563734466646642688/1565848127724982273",
    "external_url": ""
   }
  ]
