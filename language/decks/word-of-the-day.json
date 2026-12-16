@@ -3,8 +3,20 @@
   "title": "Gazette Word of the Day",
   "language": "French · Latin · Spanish · Japanese",
   "description": "Every word from Joan's daily Word of the Day cards in the Gazette, gathered into one deck.",
-  "generated": "2026-12-16T02:49:23.796Z",
+  "generated": "2026-12-16T14:34:46.907Z",
   "source": "/workspace/feed_merge/language_lessons.json",
-  "note": "No Gazette Word of the Day lessons yet.",
-  "cards": []
+  "note": "",
+  "cards": [
+    {
+      "id": "wotd-spanish-posada",
+      "group": "Spanish",
+      "front": "posada",
+      "meaning": "inn; lodging (las posadas: the nine-night Christmas celebration, Dec 16-24)",
+      "pronunciation": "poh-SAH-dah",
+      "example": "María y José piden posada en Belén. (Mary and Joseph ask for lodging in Bethlehem.)",
+      "joke": "Las Posadas is basically a JRPG inn that's fully booked at every door until the plot says otherwise.",
+      "date": "2026-12-16",
+      "language": "Spanish"
+    }
+  ]
 }
