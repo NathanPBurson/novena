@@ -116,7 +116,7 @@ function vChapter(b,ch,main){
 function vDays(){
   var h='<div class="box"><h2>The 54 Days</h2><p class="muted">This round: Day 1 is '+fmt(T.startDate)+' and Day 54 is '+fmt(T.endDate)+'; the next day it starts again at Day 1. Days 1&ndash;27 are in petition; days 28&ndash;54 in thanksgiving.</p>';
   [["Prayer in petition",1,27],["Prayer in thanksgiving",28,54]].forEach(function(s){h+='<div class="sec">'+s[0]+'</div><div class="daygrid">';
-    for(var d=s[1];d<=s[2];d++){var dt=L.addDays(T.startDate,d-1);h+='<div class="'+(d===T.day?"now":d<T.day?"past":"")+'" title="'+fmt(dt)+'">'+d+'<br><span style="font-size:9px">'+dt.slice(5).replace("-","/")+'</span></div>'}h+='</div>'});
+    for(var d=s[1];d<=s[2];d++){var dt=L.roundDayDate?L.roundDayDate(T.startDate,d):L.addDays(T.startDate,d-1);h+='<div class="'+(d===T.day?"now":d<T.day?"past":"")+'" title="'+fmt(dt)+'">'+d+'<br><span style="font-size:9px">'+dt.slice(5).replace("-","/")+'</span></div>'}h+='</div>'});
   return h+'<p class="muted">If a day was truly missed, the old custom is to begin again.</p></div>';
 }
 function vFeasts(){
