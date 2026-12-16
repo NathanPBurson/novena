@@ -15,14 +15,14 @@ only messages authored by Joan's bot user are kept; user/role mentions are strip
 e-mail address, phone number, or private-lane words are dropped.
 
 ## Routine command
-Run from a checkout of NathanPBurson/novena that is on `main` (for example a dedicated worktree, so the
-stale /workspace/novena_site dirt is not touched):
+Run from the dedicated checkout `/workspace/novena_feed_sync` (a git worktree of NathanPBurson/novena on local branch
+`feed-sync-main`, which tracks origin/main; `main` itself is checked out in `/workspace/novena_site`, which has unrelated local dirt and is not touched):
 
 ```
-cd /workspace/site_discord_links/repo && git checkout -q main && python3 tools/discord_feed_sync.py --commit
+cd /workspace/novena_feed_sync && python3 tools/discord_feed_sync.py --commit
 ```
 
-- `--commit` pulls origin/main (ff-only), refreshes, and commits ONLY `data/discord_feed.json` and
+- `--commit` fetches origin/main and fast-forwards this checkout to it (stops with exit 1 if it cannot), refreshes, and commits ONLY `data/discord_feed.json` and
   `discord/index.html`, then rebases and pushes to `main`. If nothing changed it commits nothing.
 - `--dry-run` fetches and prints what would be kept, writing nothing.
 - Needs `$DISCORD_BOT_TOKEN` in the environment (never printed) and the `gh` git credential already set up.

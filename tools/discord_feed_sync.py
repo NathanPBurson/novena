@@ -15,7 +15,7 @@ Safety rules (hard):
 Usage (from the repo root):
   python3 tools/discord_feed_sync.py              # refresh the JSON + page in the working tree
   python3 tools/discord_feed_sync.py --dry-run    # fetch and report only, write nothing
-  python3 tools/discord_feed_sync.py --commit     # refresh, then commit ONLY those two files and push to origin main
+  python3 tools/discord_feed_sync.py --commit     # refresh, then commit ONLY those two files and push HEAD to origin main
 Exit code 0 = ok (changed or not), 1 = error.
 """
 import os, sys, json, re, html, time, subprocess, urllib.request, urllib.error
@@ -40,7 +40,7 @@ SOURCES = [
     {"id": "1544387403458814032", "name": "prayerz", "label": "Prayer", "kind": "text", "icon": "🕯️"},
 ]
 
-BLOCK_WORDS = ["genevieve", "genny", "heart lock", "heart-lock", "password", "nya"]
+BLOCK_WORDS = ["site links: pio", "genevieve", "genny", "heart lock", "heart-lock", "password", "nya"]
 RE_EMAIL = re.compile(r"[\w.+-]+@[\w-]+\.[\w.]+")
 RE_PHONE = re.compile(r"(?<!\d)(?:\+?1[\s.-]?)?\(?\d{3}\)?[\s.-]?\d{3}[\s.-]?\d{4}(?!\d)")
 
@@ -263,10 +263,10 @@ def main():
     if not TOKEN:
         print("discord_feed_sync: DISCORD_BOT_TOKEN is not set", file=sys.stderr); return 1
     if commit:
-        br = git("rev-parse", "--abbrev-ref", "HEAD").stdout.strip()
-        if br != "main":
-            print("discord_feed_sync: --commit only runs on main (now on %s)" % br, file=sys.stderr); return 1
-        git("pull", "-q", "--ff-only", "origin", "main")
+        # Dedicated checkout (may be a local branch such as feed-sync-main, since main is checked out in /workspace/novena_site).
+        git("fetch", "-q", "origin", "main")
+        if git("merge", "-q", "--ff-only", "origin/main", check=False).returncode != 0:
+            print("discord_feed_sync: this checkout cannot fast-forward to origin/main; not committing", file=sys.stderr); return 1
     chans = {c["id"]: c for c in api("/guilds/%s/channels" % GUILD)}
     items, report = [], []
     for src in SOURCES:
@@ -311,7 +311,7 @@ def main():
         if git("diff", "--cached", "--quiet", check=False).returncode != 0:
             git("commit", "-q", "-m", "From the Discord: refresh Joan's latest public posts")
             git("pull", "-q", "--rebase", "--autostash", "origin", "main")
-            git("push", "-q", "origin", "main")
+            git("push", "-q", "origin", "HEAD:main")
             print("discord_feed_sync: committed and pushed")
         else:
             print("discord_feed_sync: nothing to commit")
