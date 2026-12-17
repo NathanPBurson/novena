@@ -3,7 +3,7 @@
   "title": "Gazette Word of the Day",
   "language": "French · Latin · Spanish · Japanese",
   "description": "Every word from Joan's daily Word of the Day cards in the Gazette, gathered into one deck.",
-  "generated": "2026-12-16T14:34:46.907Z",
+  "generated": "2026-12-17T14:28:35.127Z",
   "source": "/workspace/feed_merge/language_lessons.json",
   "note": "",
   "cards": [
@@ -17,6 +17,17 @@
       "joke": "Las Posadas is basically a JRPG inn that's fully booked at every door until the plot says otherwise.",
       "date": "2026-12-16",
       "language": "Spanish"
+    },
+    {
+      "id": "wotd-japanese-待望-たいぼう",
+      "group": "Japanese",
+      "front": "待望 (たいぼう)",
+      "meaning": "waiting expectantly/eagerly, looking forward to; long-awaited (待望の〜)",
+      "pronunciation": "tie-boh (taibou / taibō, long 'oh')",
+      "example": "待降節は、救い主を待望する季節です。 (Advent is the season of eagerly waiting for the Savior.)",
+      "joke": "待望 is a download bar sitting at 99% for a month. Advent is that bar, and the 100% is a baby in Bethlehem.",
+      "date": "2026-12-17",
+      "language": "Japanese"
     }
   ]
 }
