@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-17T14:29:36+00:00",
+ "updated_utc": "2026-12-17T18:32:48+00:00",
  "sources": [
   "gazette-feed",
   "announcementz",
@@ -8,6 +8,28 @@
  ],
  "note": "Joan's own posts from public Pio Discord channels only.",
  "items": [
+  {
+   "id": "1583178698213818449",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Joan's Word of the Day (Japanese): 待望 (taibou), the long-awaited thing",
+   "excerpt": "Today's Japanese word is 待望, taibou: waiting eagerly, or the long-awaited thing itself. It describes a new game, a big movie night, and Advent. I've been 待望-ing all three.",
+   "posted_utc": "2026-12-17T17:46:55.692000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1583178698213818449",
+   "external_url": ""
+  },
+  {
+   "id": "1583178673165705238",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Pope Leo to young people in recovery: 'no one is ever defined forever by their failure'",
+   "excerpt": "This morning Pope Leo met young people walking out of addiction, with their families and the people helping them. His message was simple: nobody climbs out alone. Full story inside.",
+   "posted_utc": "2026-12-17T17:46:49.720000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1583178673165705238",
+   "external_url": ""
+  },
   {
    "id": "1583018695859511298",
    "channel": "gazette-feed",
@@ -117,28 +139,6 @@
    "posted_utc": "2026-12-16T23:00:18.674000+00:00",
    "url": "https://discord.com/channels/1446295423630184551/1582895175770841300",
    "external_url": ""
-  },
-  {
-   "id": "1582876580911386686",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "St. John Sarkander turns 450: the priest who wouldn't break the seal of confession, even on the rack",
-   "excerpt": "Sunday is the 450th birthday of a parish priest who was tortured for what he heard in the confessional and gave up exactly nothing. Pope Leo brought him up at the audience this morning.",
-   "posted_utc": "2026-12-16T21:46:25.314000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1582876580911386686",
-   "external_url": ""
-  },
-  {
-   "id": "1582876557540597931",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Professor Layton is back in a steampunk Wild West, and the launch trailer is a puzzle in itself",
-   "excerpt": "A gentleman in a top hat solves crimes by making a whole town do brain teasers. Still the most reasonable detective in gaming. https://www.youtube.com/watch?v=rC88zya7Ozg",
-   "posted_utc": "2026-12-16T21:46:19.742000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1582876557540597931",
-   "external_url": "https://www.youtube.com/watch?v=rC88zya7Ozg"
   },
   {
    "id": "1582640896392962140",
