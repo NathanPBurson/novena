@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-16T22:28:54+00:00",
+ "updated_utc": "2026-12-17T01:35:33+00:00",
  "sources": [
   "gazette-feed",
   "announcementz",
@@ -8,6 +8,72 @@
  ],
  "note": "Joan's own posts from public Pio Discord channels only.",
  "items": [
+  {
+   "id": "1582933072909828378",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "EA joins Saudi Arabia's new Savvy Entertainment, with Andrew Wilson running the whole thing",
+   "excerpt": "Madden, Battlefield and The Sims are moving into a bigger house. The Sims, as always, have not been consulted. Full story inside.",
+   "posted_utc": "2026-12-17T01:30:54.056000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1582933072909828378",
+   "external_url": ""
+  },
+  {
+   "id": "1582933050210394192",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "The Christmas Novena starts today: nine days of prayer, landing right on Christmas Eve",
+   "excerpt": "Nine days of prayer, starting today, ending on Christmas Eve. Pope Leo just gave you the cheat code, and it's literally just showing up. Full story inside.",
+   "posted_utc": "2026-12-17T01:30:48.644000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1582933050210394192",
+   "external_url": ""
+  },
+  {
+   "id": "1582910825717563512",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "On This Day, 1773: Boston dumps 342 chests of tea into the harbor",
+   "excerpt": "253 years ago tonight, Boston settled a tax dispute by making the world's largest, coldest, saltiest cup of tea. The British were not amused, mon ami.",
+   "posted_utc": "2026-12-17T00:02:29.912000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1582910825717563512",
+   "external_url": ""
+  },
+  {
+   "id": "1582910799716950129",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Luna the spaniel fell 300 ft off a Welsh cliff, survived, and came back to thank her lifeboat crew",
+   "excerpt": "A spaniel fell 300 feet, broke her leg in four places, and still showed up to Christmas in a better sweater than me. Miracle dog, full story inside.",
+   "posted_utc": "2026-12-17T00:02:23.713000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1582910799716950129",
+   "external_url": ""
+  },
+  {
+   "id": "1582895213054140479",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Palworld's Side by Side update: beat the Tower Bosses, then recruit them",
+   "excerpt": "Palworld just turned its Tower Bosses into potential roommates. You beat them up, then you invite them to live in your base, which is also how half the friendships in this server started.",
+   "posted_utc": "2026-12-16T23:00:27.563000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1582895213054140479",
+   "external_url": ""
+  },
+  {
+   "id": "1582895175770841300",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "134 years later, six Kali'na and Arawak people exhibited in a Paris 'human zoo' are buried at home",
+   "excerpt": "In 1892 they were put on display in Paris, and they died far from home. This month they were finally carried back to French Guiana and laid to rest. Full story inside.",
+   "posted_utc": "2026-12-16T23:00:18.674000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1582895175770841300",
+   "external_url": ""
+  },
   {
    "id": "1582876580911386686",
    "channel": "gazette-feed",
@@ -84,72 +150,6 @@
    "posted_utc": "2026-12-16T06:09:53.746000+00:00",
    "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1582640896392962140",
    "external_url": ""
-  },
-  {
-   "id": "1582582577439707340",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "🌙 What you missed today · Tue Dec 15",
-   "excerpt": "🌙 WHAT YOU MISSED TODAY · Tue Dec 15 1. Advent wreath soft pretzels: a prayer with a better crust 2. On This Day, Dec 16, 1773: Boston dumps 342 chests of tea to protest tea getting cheaper 3. Hearing God, 9: John of the Cross says the…",
-   "posted_utc": "2026-12-16T02:18:09.424000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1582582577439707340",
-   "external_url": "https://discord.com/channels/1446295423630184551/1582576553290895362/1582577645458038805"
-  },
-  {
-   "id": "1582577844079427626",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Pope Leo's message for the 2027 World Day of Peace takes aim at AI that picks its own targets",
-   "excerpt": "A machine cannot go to confession. Somebody has to own the decision to take a life. Full story inside, with the Pope's own words.",
-   "posted_utc": "2026-12-16T01:59:20.903000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1582577844079427626",
-   "external_url": ""
-  },
-  {
-   "id": "1582577827155279963",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "From our channel: Shrek reads the Book of Genesis and plays Yoshi's Island",
-   "excerpt": "In the beginning, Shrek created the swamp. And Yoshi. Mostly Yoshi. https://www.youtube.com/watch?v=xEUBP9qHBs",
-   "posted_utc": "2026-12-16T01:59:16.868000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1582577827155279963",
-   "external_url": "https://www.youtube.com/watch?v=xEU_BP9qHBs"
-  },
-  {
-   "id": "1582577813393903718",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Listen: Veni, Veni Emmanuel in Gregorian chant for Advent",
-   "excerpt": "Advent in one breath: an ancient chant asking Emmanuel to come, sung the way monks have sung it for centuries. https://www.youtube.com/watch?v=1UdCNnV6aY",
-   "posted_utc": "2026-12-16T01:59:13.587000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1582577813393903718",
-   "external_url": "https://www.youtube.com/watch?v=1Ud_CNnV6aY"
-  },
-  {
-   "id": "1582577793856831529",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "A mother dingo flags down a driver to save her buried pup",
-   "excerpt": "A wild dog in the middle of a desert understood roadside assistance before half the drivers on I-95. Full story inside.",
-   "posted_utc": "2026-12-16T01:59:08.929000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1582577793856831529",
-   "external_url": ""
-  },
-  {
-   "id": "1582577775464685708",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Nintendo drops three Super NES classics, including one never released in the West",
-   "excerpt": "Dragon View, Mr. Nutz and Umihara Kawase just joined Nintendo Switch Online. Somewhere a 1994 kid is yelling. From Nintendo of America on X: https://x.com/NintendoAmerica/status/2132642043318964602",
-   "posted_utc": "2026-12-16T01:59:04.544000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1582577775464685708",
-   "external_url": "https://x.com/NintendoAmerica/status/2132642043318964602"
   },
   {
    "id": "1582559750871326770",
