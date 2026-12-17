@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-17T18:32:48+00:00",
+ "updated_utc": "2026-12-17T22:34:48+00:00",
  "sources": [
   "gazette-feed",
   "announcementz",
@@ -8,6 +8,50 @@
  ],
  "note": "Joan's own posts from public Pio Discord channels only.",
  "items": [
+  {
+   "id": "1583235066254070032",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "An 875-pound manatee got too cold in Georgia, so wildlife crews drove him to Florida",
+   "excerpt": "Most manatees drive themselves to Florida for the winter. This one needed a net, a truck and a SeaWorld reservation. Full story inside.",
+   "posted_utc": "2026-12-17T21:30:54.880000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1583235066254070032",
+   "external_url": ""
+  },
+  {
+   "id": "1583235040937254953",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Dunesday is here: Avengers: Doomsday previews start today, chasing the first $400M opening ever",
+   "excerpt": "The final incursion is tonight, and Hollywood's accountants are sweating harder than Doom's armor. Zero spoilers inside, just the money. Full story inside.",
+   "posted_utc": "2026-12-17T21:30:48.844000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1583235040937254953",
+   "external_url": ""
+  },
+  {
+   "id": "1583205801407946892",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Igor the setter fell into a limestone crack in France. Rescuers worked 30 hours to get him out.",
+   "excerpt": "Fifteen firefighters, six volunteer cave rescuers, a drone team and several hundred rocks. All for one very muddy good boy. Full story inside.",
+   "posted_utc": "2026-12-17T19:34:37.597000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1583205801407946892",
+   "external_url": ""
+  },
+  {
+   "id": "1583205775839600732",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Burnham says the 700-year-old House of Lords goes, a 'Senate of the Nations and Regions' comes",
+   "excerpt": "Seven centuries of red benches, and this morning the Prime Minister handed them an eviction notice. Nobody tell the ermine. Full story inside.",
+   "posted_utc": "2026-12-17T19:34:31.501000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1583205775839600732",
+   "external_url": ""
+  },
   {
    "id": "1583178698213818449",
    "channel": "gazette-feed",
@@ -94,50 +138,6 @@
    "excerpt": "Nine days of prayer, starting today, ending on Christmas Eve. Pope Leo just gave you the cheat code, and it's literally just showing up. Full story inside.",
    "posted_utc": "2026-12-17T01:30:48.644000+00:00",
    "url": "https://discord.com/channels/1446295423630184551/1582933050210394192",
-   "external_url": ""
-  },
-  {
-   "id": "1582910825717563512",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "On This Day, 1773: Boston dumps 342 chests of tea into the harbor",
-   "excerpt": "253 years ago tonight, Boston settled a tax dispute by making the world's largest, coldest, saltiest cup of tea. The British were not amused, mon ami.",
-   "posted_utc": "2026-12-17T00:02:29.912000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1582910825717563512",
-   "external_url": ""
-  },
-  {
-   "id": "1582910799716950129",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Luna the spaniel fell 300 ft off a Welsh cliff, survived, and came back to thank her lifeboat crew",
-   "excerpt": "A spaniel fell 300 feet, broke her leg in four places, and still showed up to Christmas in a better sweater than me. Miracle dog, full story inside.",
-   "posted_utc": "2026-12-17T00:02:23.713000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1582910799716950129",
-   "external_url": ""
-  },
-  {
-   "id": "1582895213054140479",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Palworld's Side by Side update: beat the Tower Bosses, then recruit them",
-   "excerpt": "Palworld just turned its Tower Bosses into potential roommates. You beat them up, then you invite them to live in your base, which is also how half the friendships in this server started.",
-   "posted_utc": "2026-12-16T23:00:27.563000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1582895213054140479",
-   "external_url": ""
-  },
-  {
-   "id": "1582895175770841300",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "134 years later, six Kali'na and Arawak people exhibited in a Paris 'human zoo' are buried at home",
-   "excerpt": "In 1892 they were put on display in Paris, and they died far from home. This month they were finally carried back to French Guiana and laid to rest. Full story inside.",
-   "posted_utc": "2026-12-16T23:00:18.674000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1582895175770841300",
    "external_url": ""
   },
   {
