@@ -3,7 +3,7 @@
   "title": "Gazette Word of the Day",
   "language": "French · Latin · Spanish · Japanese",
   "description": "Every word from Joan's daily Word of the Day cards in the Gazette, gathered into one deck.",
-  "generated": "2026-12-19T01:22:49.569Z",
+  "generated": "2026-12-19T14:23:12.404Z",
   "source": "/workspace/feed_merge/language_lessons.json",
   "note": "",
   "cards": [
@@ -39,6 +39,17 @@
       "joke": "La veillée is the French excuse for staying up past your bedtime on purpose — holy vigil for Midnight Mass, or a cry for help if it's a 2 a.m. ranked lobby.",
       "date": "2026-12-18",
       "language": "French"
+    },
+    {
+      "id": "wotd-latin-rorate",
+      "group": "Latin",
+      "front": "rorate",
+      "meaning": "drop down dew! / bedew! (2nd-person plural imperative of rōrō; from Isaiah 45:8 'Rorate caeli desuper', the 4th Sunday of Advent Introit and candlelit Advent dawn Rorate Mass)",
+      "pronunciation": "roh-RAH-teh",
+      "example": "Rorate, caeli, desuper, et nubes pluant justum. (Drop down dew, ye heavens, from above, and let the clouds rain the Just One.)",
+      "joke": "Waking up before 6 a.m. in December for a candlelit Rorate Mass is basically camping out for a midnight console launch, except the servers never crash and Heaven actually delivers on Christmas morning.",
+      "date": "2026-12-19",
+      "language": "Latin"
     }
   ]
 }
