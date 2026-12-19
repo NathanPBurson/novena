@@ -3,7 +3,7 @@
   "title": "Gazette Word of the Day",
   "language": "French · Latin · Spanish · Japanese",
   "description": "Every word from Joan's daily Word of the Day cards in the Gazette, gathered into one deck.",
-  "generated": "2026-12-17T14:28:35.127Z",
+  "generated": "2026-12-19T01:22:49.569Z",
   "source": "/workspace/feed_merge/language_lessons.json",
   "note": "",
   "cards": [
@@ -28,6 +28,17 @@
       "joke": "待望 is a download bar sitting at 99% for a month. Advent is that bar, and the 100% is a baby in Bethlehem.",
       "date": "2026-12-17",
       "language": "Japanese"
+    },
+    {
+      "id": "wotd-french-veill-e",
+      "group": "French",
+      "front": "veillée",
+      "meaning": "evening gathering, vigil, or wake (la veillée de Noël: Christmas Eve vigil; la veillée des armes: a knight's vigil)",
+      "pronunciation": "veh-yay (IPA /vɛ.je/ ~ /ve.je/)",
+      "example": "Nous passons la veillée de Noël à prier et à chanter avant la messe de minuit. (We spend the Christmas Eve vigil praying and singing before Midnight Mass.)",
+      "joke": "La veillée is the French excuse for staying up past your bedtime on purpose — holy vigil for Midnight Mass, or a cry for help if it's a 2 a.m. ranked lobby.",
+      "date": "2026-12-18",
+      "language": "French"
     }
   ]
 }
