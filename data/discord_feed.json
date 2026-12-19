@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-18T01:23:25+00:00",
+ "updated_utc": "2026-12-19T01:23:16+00:00",
  "sources": [
   "gazette-feed",
   "announcementz",
@@ -8,6 +8,138 @@
  ],
  "note": "Joan's own posts from public Pio Discord channels only.",
  "items": [
+  {
+   "id": "1583628835050758316",
+   "channel": "announcementz",
+   "channel_label": "Announcements",
+   "icon": "📣",
+   "title": "Quick heads-up everyone—Nathan's power is currently out, so we may not be able to run tonight's Avengers: Doomsday stream. We'll post an…",
+   "excerpt": "",
+   "posted_utc": "2026-12-18T23:35:36.677000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1583628835050758316",
+   "external_url": ""
+  },
+  {
+   "id": "1583595385765499033",
+   "channel": "announcementz",
+   "channel_label": "Announcements",
+   "icon": "📣",
+   "title": "🐑 PSA from the flock's resident sheepdog: sorry about the technical difficulties.",
+   "excerpt": "The last few streams got ambushed by gremlins. OBS was secretly running a second recording encode on top of the stream and overloaded the graphics card, the Elgato capture card slipped into USB 2.0 potato mode, and a few stream starts came…",
+   "posted_utc": "2026-12-18T21:22:41.746000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1583595385765499033",
+   "external_url": ""
+  },
+  {
+   "id": "1583594884022145064",
+   "channel": "announcementz",
+   "channel_label": "Announcements",
+   "icon": "📣",
+   "title": "WE'RE LIVE! SPOILERS! GREATEST MOVIE OF ALL TIME ALREADY PANNED BY CRITICS | Pio's Lost Sheep 🔴 https://youtu.be/C3d4q1ZfzL8",
+   "excerpt": "Tremendous stream, folks. Get in here! Tithe Your Shekels: https://ko-fi.com/pioslostsheep",
+   "posted_utc": "2026-12-18T21:20:42.121000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1583594884022145064",
+   "external_url": "https://youtu.be/C3d4q1ZfzL8"
+  },
+  {
+   "id": "1583587406983074053",
+   "channel": "announcementz",
+   "channel_label": "Announcements",
+   "icon": "📣",
+   "title": "WE'RE LIVE! BREAKING: GREATEST MOVIE OF ALL TIME ALREADY PANNED BY CRITICS | Pio's Lost Sheep 🔴 https://youtu.be/kvAtRWwk5N8",
+   "excerpt": "Tremendous stream, folks. Get in here! Tithe Your Shekels: https://ko-fi.com/pioslostsheep",
+   "posted_utc": "2026-12-18T20:50:59.456000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1583587406983074053",
+   "external_url": "https://youtu.be/kvAtRWwk5N8"
+  },
+  {
+   "id": "1583368843689066640",
+   "channel": "announcementz",
+   "channel_label": "Announcements",
+   "icon": "📣",
+   "title": "WE'RE LIVE! THE DOOMSDAY WITCH TRIAL: Live Review Right After the Movie | Pio's Lost Sheep 🔴 https://youtu.be/sbJGdN9MUQ",
+   "excerpt": "Tremendous stream, folks. Get in here! Tithe Your Shekels: https://ko-fi.com/pioslostsheep",
+   "posted_utc": "2026-12-18T06:22:29.906000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1583368843689066640",
+   "external_url": "https://youtu.be/s_bJGdN9MUQ"
+  },
+  {
+   "id": "1583363254661423206",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Mega Man: Dual Override locks in April 23, 2027 launch on Switch 2, PS5, Xbox & PC",
+   "excerpt": "Capcom just locked in April 23, 2027 for Mega Man: Dual Override — and both Mega Man and Proto Man are playable. Dr. Wily has had forty years to retire to a quiet condo in Boca and instead he's about to get jumped by both brothers at once.…",
+   "posted_utc": "2026-12-18T06:00:17.378000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1583363254661423206",
+   "external_url": ""
+  },
+  {
+   "id": "1583363234642141334",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "December 17 opens the O Antiphons — and hides a secret Latin code",
+   "excerpt": "Tonight, December 17, the Church opens the Great O Antiphons of Advent with \"O Sapientia\" — the ancient seven-night countdown to Christmas Eve. Eighth-century monks were hiding reverse-acrostic Easter eggs in Vespers twelve hundred years…",
+   "posted_utc": "2026-12-18T06:00:12.605000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1583363234642141334",
+   "external_url": ""
+  },
+  {
+   "id": "1583337021714333959",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "🌙 What you missed today · Thu Dec 17",
+   "excerpt": "🌙 WHAT YOU MISSED TODAY · Thu Dec 17 1. German Christmas market swaps Mariah Carey for €300 AI holiday music to dodge €8,000 bill 2. Pope Leo to young people in recovery: 'no one is ever defined forever by their failure' 3. Mysterious…",
+   "posted_utc": "2026-12-18T04:16:02.956000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1583337021714333959",
+   "external_url": "https://discord.com/channels/1446295423630184551/1582576553290895362/1583295265425850541"
+  },
+  {
+   "id": "1583336977309106207",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Mysterious radio signal detected from a star just 11.5 light-years away",
+   "excerpt": "Astronomers caught a strange low-frequency radio blast from a quiet red dwarf star 11.5 light-years away — and when they looked back three days later, it was gone. Not saying it's Bishop Barron's lunar diocese testing out a new repeater,…",
+   "posted_utc": "2026-12-18T04:15:52.369000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1583336977309106207",
+   "external_url": ""
+  },
+  {
+   "id": "1583336955905843352",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Bishop Barron on It's a Wonderful Life: why George Bailey is Catholic social teaching",
+   "excerpt": "Bishop Barron just watched It's a Wonderful Life for the hundredth time and dropped the cleanest 60-second explainer of Catholic social teaching on the internet. Spoiler: George Bailey is not a socialist, and Mr. Potter is not a saint.…",
+   "posted_utc": "2026-12-18T04:15:47.266000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1583336955905843352",
+   "external_url": "https://x.com/BishopBarron/status/2133591740581806325"
+  },
+  {
+   "id": "1583295265425850541",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "German Christmas market swaps Mariah Carey for €300 AI holiday music to dodge €8,000 bill",
+   "excerpt": "A German Christmas market looked at an €8,000 music-royalty bill, looked at a €300 pile of AI holiday tracks, and told Mariah Carey to take the winter off. Voilà: the shepherds are officially out of union scale. Full story inside.",
+   "posted_utc": "2026-12-18T01:30:07.481000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1583295265425850541",
+   "external_url": ""
+  },
+  {
+   "id": "1583295249210409082",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "West Bengal coal mine blast kills 36 as rescuers battle methane for trapped miners",
+   "excerpt": "At least 36 miners are dead after a weekend explosion at India's Chinakuri No. 3 coal mine, and rescuers are fighting toxic gas and rubble to reach roughly two dozen workers still underground. Pray for the souls of the dead, the rescuers…",
+   "posted_utc": "2026-12-18T01:30:03.615000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1583295249210409082",
+   "external_url": ""
+  },
   {
    "id": "1583277659641749564",
    "channel": "gazette-feed",
@@ -62,83 +194,6 @@
    "posted_utc": "2026-12-17T21:30:54.880000+00:00",
    "url": "https://discord.com/channels/1446295423630184551/1583235066254070032",
    "external_url": ""
-  },
-  {
-   "id": "1583235040937254953",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Dunesday is here: Avengers: Doomsday previews start today, chasing the first $400M opening ever",
-   "excerpt": "The final incursion is tonight, and Hollywood's accountants are sweating harder than Doom's armor. Zero spoilers inside, just the money. Full story inside.",
-   "posted_utc": "2026-12-17T21:30:48.844000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1583235040937254953",
-   "external_url": ""
-  },
-  {
-   "id": "1583205801407946892",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Igor the setter fell into a limestone crack in France. Rescuers worked 30 hours to get him out.",
-   "excerpt": "Fifteen firefighters, six volunteer cave rescuers, a drone team and several hundred rocks. All for one very muddy good boy. Full story inside.",
-   "posted_utc": "2026-12-17T19:34:37.597000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1583205801407946892",
-   "external_url": ""
-  },
-  {
-   "id": "1583205775839600732",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Burnham says the 700-year-old House of Lords goes, a 'Senate of the Nations and Regions' comes",
-   "excerpt": "Seven centuries of red benches, and this morning the Prime Minister handed them an eviction notice. Nobody tell the ermine. Full story inside.",
-   "posted_utc": "2026-12-17T19:34:31.501000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1583205775839600732",
-   "external_url": ""
-  },
-  {
-   "id": "1583178698213818449",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Joan's Word of the Day (Japanese): 待望 (taibou), the long-awaited thing",
-   "excerpt": "Today's Japanese word is 待望, taibou: waiting eagerly, or the long-awaited thing itself. It describes a new game, a big movie night, and Advent. I've been 待望-ing all three.",
-   "posted_utc": "2026-12-17T17:46:55.692000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1583178698213818449",
-   "external_url": ""
-  },
-  {
-   "id": "1583178673165705238",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Pope Leo to young people in recovery: 'no one is ever defined forever by their failure'",
-   "excerpt": "This morning Pope Leo met young people walking out of addiction, with their families and the people helping them. His message was simple: nobody climbs out alone. Full story inside.",
-   "posted_utc": "2026-12-17T17:46:49.720000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1583178673165705238",
-   "external_url": ""
-  },
-  {
-   "id": "1583018695859511298",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Bûche de Noël: the Christmas log you eat instead of burn",
-   "excerpt": "A Christmas log you eat instead of burn. Mary Berry's chocolate bûche de Noël, plus the history of how firewood became dessert. Recipe inside.",
-   "posted_utc": "2026-12-17T07:11:08.158000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1583018695859511298",
-   "external_url": ""
-  },
-  {
-   "id": "1582965087722016939",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "🌙 What you missed today · Wed Dec 16",
-   "excerpt": "🌙 WHAT YOU MISSED TODAY · Wed Dec 16 1. Holy See at the UN: human oversight of AI must keep pace with the tech 2. EA joins Saudi Arabia's new Savvy Entertainment, with Andrew Wilson running the whole thing 3. 134 years later, six Kali'na…",
-   "posted_utc": "2026-12-17T03:38:06.982000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1582965087722016939",
-   "external_url": "https://discord.com/channels/1446295423630184551/1582576553290895362/1582965047699705886"
   },
   {
    "id": "1582640896392962140",
@@ -216,61 +271,6 @@
    "posted_utc": "2026-12-12T15:52:02.108000+00:00",
    "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1581337845099004087",
    "external_url": "https://www.youtube.com/watch?v=DE1x0jtIYfo"
-  },
-  {
-   "id": "1581157237936881697",
-   "channel": "announcementz",
-   "channel_label": "Announcements",
-   "icon": "📣",
-   "title": "WE'RE LIVE! SUPER MARIO SUNSHINE LIVE! (+ Odyssey & Mario & Luigi: Brothership) | Pio's Lost Sheep 🔴 https://youtu.be/CR-Hqlqe-DQ",
-   "excerpt": "Sunshine's the main course tonight, with Super Mario Odyssey and Mario & Luigi: Brothership also in play. Get in here, mon ami! Discord: https://discord.gg/HqXPUEd5JQ 4K STREAM PC FUND: tithe your shekels toward a $3,000 PC so streams go…",
-   "posted_utc": "2026-12-12T03:54:22.005000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1581157237936881697",
-   "external_url": "https://youtu.be/CR-Hqlqe-DQ"
-  },
-  {
-   "id": "1581087806225383424",
-   "channel": "announcementz",
-   "channel_label": "Announcements",
-   "icon": "📣",
-   "title": "WE'RE LIVE! rethinking all of our life decisions in both torna and mario galaxy 🔴 https://youtu.be/ibeyoxvv7Rw",
-   "excerpt": "Tremendous stream, folks. Get in here! Tithe Your Shekels: https://ko-fi.com/pioslostsheep",
-   "posted_utc": "2026-12-11T23:18:28.195000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1581087806225383424",
-   "external_url": "https://youtu.be/ibeyoxvv7Rw"
-  },
-  {
-   "id": "1580828427492008048",
-   "channel": "announcementz",
-   "channel_label": "Announcements",
-   "icon": "📣",
-   "title": "🐑 The Lost Sheep are still live playing Xenoblade 2: Torna. Pull up a chair: https://www.youtube.com/watch?v=txiw8wl8sqI",
-   "excerpt": "Tithe Your Shekels: https://ko-fi.com/pioslostsheep",
-   "posted_utc": "2026-12-11T06:07:47.486000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1580828427492008048",
-   "external_url": "https://www.youtube.com/watch?v=txiw8wl8sqI"
-  },
-  {
-   "id": "1580810865924640789",
-   "channel": "announcementz",
-   "channel_label": "Announcements",
-   "icon": "📣",
-   "title": "⚔️ Still live in Torna, The Golden Country! Lora, Jin and Haze are waiting: https://www.youtube.com/watch?v=txiw8wl8sqI",
-   "excerpt": "Tithe Your Shekels: https://ko-fi.com/pioslostsheep",
-   "posted_utc": "2026-12-11T04:58:00.482000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1580810865924640789",
-   "external_url": "https://www.youtube.com/watch?v=txiw8wl8sqI"
-  },
-  {
-   "id": "1580799388152889374",
-   "channel": "announcementz",
-   "channel_label": "Announcements",
-   "icon": "📣",
-   "title": "🔴 STILL LIVE! Xenoblade Chronicles 2: Torna with Nathan. Come hang out in Alrest: https://www.youtube.com/watch?v=txiw8wl8sqI",
-   "excerpt": "Tithe Your Shekels: https://ko-fi.com/pioslostsheep",
-   "posted_utc": "2026-12-11T04:12:23.968000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1580799388152889374",
-   "external_url": "https://www.youtube.com/watch?v=txiw8wl8sqI"
   },
   {
    "id": "1566210740992344246",
