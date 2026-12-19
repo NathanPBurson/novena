@@ -364,6 +364,16 @@ t(/href="https:\/\/nathanpburson.github.io\/novena\/rewind\/\?obs=1"/.test(fs.re
    const okR=!/swiftly/.test(aside)&&h.includes(esc(MERGED))&&h.includes(esc(HAPPY))&&h.includes(esc(M4))&&!/for an end to (suffering|pain|the feeling of loneliness)/.test(aside)&&!/not just content but happy/.test(aside)&&!/never to fail to recognize/.test(aside)&&h.includes(esc(THANKS))&&fm===12&&(d!=="2026-12-10"||h.includes("<b>Today:</b> "+esc(FOCUS)));
    t(okR,`${d} begging rewrites applied (no "swiftly"; merged suffering/pain/loneliness, joy/vocation, marriage item 4${d==="2026-12-10"?"; Dwynwen Today focus":""}) and First Major Intention present`);}
   else if(d>="2026-12-08")t(/swiftly/.test(h)&&!h.includes(esc(MERGED)),`${d} past page keeps earlier wording (untouched)`);}}
+// Channel and careers intentions (Nathan, Dec 19 2026): two permanent general Prayer of Intentions lines. Existing items, including the combined work/channel/career line, the marriage/spouse intentions, and the spiritual-trauma/discernment intentions, stay unchanged. Day pages from today on; past pages untouched.
+{const I=require("./data/intentions.json");
+ const CHANNEL="For the success and growth of this channel, that God would bless, grow, and sustain Pio's Lost Sheep, make it fruitful, and use it to reach and serve every viewer faithfully.";
+ const CAREERS="For all of our guests' and viewers' careers, for good work, open doors, discernment, stability, and God's blessing over the livelihoods and careers of every guest and viewer.";
+ const KEEP=["For all of us lost sheep, that our work and creative callings, including this channel, may bear fruit, and that each of us may find a fulfilling, steady career.","For all of us, for discernment and freedom from all spiritual deception, that God in grace and mercy make the truth abundantly clear.","For discernment for all who have had bizarre or spiritual experiences, that they may know with truth and clarity whether it truly was Jesus who spoke to them, a demon, or a trick of their own mind — and if it truly was Him, what it meant."];
+ t(I.items.includes(CHANNEL)&&I.items.includes(CAREERS)&&KEEP.every(x=>I.items.includes(x))&&I.items.indexOf(CHANNEL)===I.items.indexOf(KEEP[0])+1&&I.items.indexOf(CAREERS)===I.items.indexOf(CHANNEL)+1&&!/Genevieve|Genny|Jenny|Nathan/i.test(CHANNEL+CAREERS),"channel and careers intentions: two general, nameless Prayer of Intentions lines; existing channel/career and discernment lines unchanged");
+ const FROM="2026-12-18";
+ for(const d of fs.readdirSync(path.join(__dirname,"day")).filter(x=>/^\d{4}-\d\d-\d\d$/.test(x))){const h=fs.readFileSync(path.join(__dirname,"day",d,"index.html"),"utf8");
+  if(d>=FROM)t(h.includes(esc(CHANNEL))&&h.includes(esc(CAREERS))&&KEEP.every(x=>h.includes(esc(x))),`${d} Prayer of Intentions includes the channel and careers lines, and keeps the existing channel/career and discernment lines`);
+  else t(!h.includes(esc(CHANNEL))&&!h.includes(esc(CAREERS)),`${d} past page keeps earlier Prayer of Intentions (untouched)`);}}
 console.log("NY today:",L.todayNY());process.exit(ok?0:1);
 
 
