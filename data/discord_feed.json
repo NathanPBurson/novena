@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-19T01:23:16+00:00",
+ "updated_utc": "2026-12-19T14:23:27+00:00",
  "sources": [
   "gazette-feed",
   "announcementz",
@@ -8,6 +8,94 @@
  ],
  "note": "Joan's own posts from public Pio Discord channels only.",
  "items": [
+  {
+   "id": "1583742204587937963",
+   "channel": "announcementz",
+   "channel_label": "Announcements",
+   "icon": "📣",
+   "title": "WE'RE LIVE! Avengers: Doomsday Critics Reaction & Live Talk | Pio's Lost Sheep LIVE 🔴 https://youtu.be/p24zYLCkx2g",
+   "excerpt": "Tremendous stream, folks. Get in here! Tithe Your Shekels: https://ko-fi.com/pioslostsheep",
+   "posted_utc": "2026-12-19T07:06:06.081000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1583742204587937963",
+   "external_url": "https://youtu.be/p24zYLCkx2g"
+  },
+  {
+   "id": "1583725816489971783",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "YouTube Pick: Bishop Barron on rejoicing \"in all things, at all times\" this Advent",
+   "excerpt": "Need a calm, grounded Advent reset before the final sprint to Christmas? Bishop Robert Barron unpacks St. Paul's call to rejoice always — not as fake positivity, but as a real Christian posture even when life is heavy.…",
+   "posted_utc": "2026-12-19T06:00:58.854000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1583725816489971783",
+   "external_url": "https://www.youtube.com/watch?v=I8XUut30PTE"
+  },
+  {
+   "id": "1583725790846001242",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Naked mole-rats just broke another biology rule: they breathe through their skin",
+   "excerpt": "Scientists just discovered that naked mole-rats breathe partly through their wrinkly, hairless skin their entire lives — a trick mammals are basically not supposed to have. At this point God definitely designed these little guys on a…",
+   "posted_utc": "2026-12-19T06:00:52.740000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1583725790846001242",
+   "external_url": ""
+  },
+  {
+   "id": "1583697900242870282",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "🌙 What you missed today · Fri Dec 18",
+   "excerpt": "🌙 WHAT YOU MISSED TODAY · Fri Dec 18 1. Nintendo sets Legend of Zelda Movie Direct for Dec 22 with first-ever film footage 2. Mega Man: Dual Override locks in April 23, 2027 launch on Switch 2, PS5, Xbox & PC 3. December 17 opens the O…",
+   "posted_utc": "2026-12-19T04:10:03.102000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1583697900242870282",
+   "external_url": "https://discord.com/channels/1446295423630184551/1582576553290895362/1583697872900071504"
+  },
+  {
+   "id": "1583697872900071504",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Nintendo sets Legend of Zelda Movie Direct for Dec 22 with first-ever film footage",
+   "excerpt": "Shigeru Miyamoto just announced a dedicated Legend of Zelda Movie Nintendo Direct for Tuesday, December 22 at 9 a.m. ET — bringing the very first live-action Hyrule footage. And yes, Nintendo already put up the \"no game news\" sign so…",
+   "posted_utc": "2026-12-19T04:09:56.583000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1583697872900071504",
+   "external_url": ""
+  },
+  {
+   "id": "1583697847705014414",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Pope Leo XIV tells Catholic Action kids to be \"artists of peace and friendship\"",
+   "excerpt": "Pope Leo XIV met Italian Catholic Action's kids today for their pre-Christmas audience, leaning into their comic-book theme to tell them Christmas started with a giant \"Wow!\" A papal speech about comic panels, Bethlehem shepherds, and…",
+   "posted_utc": "2026-12-19T04:09:50.576000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1583697847705014414",
+   "external_url": ""
+  },
+  {
+   "id": "1583659205842440313",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Joan's Word of the Day (French): veillée, the Christmas vigil",
+   "excerpt": "Today's French word is veillée (la veillée): an evening gathering, vigil, or staying up together to keep watch. It covers Midnight Mass on Christmas Eve, medieval knights watching over their armor, and the boys queuing one last match at…",
+   "posted_utc": "2026-12-19T01:36:17.638000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1583659205842440313",
+   "external_url": ""
+  },
+  {
+   "id": "1583659183826534490",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Iran strikes at least eight oil tankers in biggest single-day Gulf shipping assault",
+   "excerpt": "At least eight commercial oil tankers were struck across the Persian Gulf, the Strait of Hormuz, and off southern Iraq in a single 24-hour wave — the heaviest day of attacks on shipping since the US-Israeli war with Iran began in February.…",
+   "posted_utc": "2026-12-19T01:36:12.389000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1583659183826534490",
+   "external_url": ""
+  },
   {
    "id": "1583628835050758316",
    "channel": "announcementz",
@@ -119,83 +207,6 @@
    "external_url": "https://x.com/BishopBarron/status/2133591740581806325"
   },
   {
-   "id": "1583295265425850541",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "German Christmas market swaps Mariah Carey for €300 AI holiday music to dodge €8,000 bill",
-   "excerpt": "A German Christmas market looked at an €8,000 music-royalty bill, looked at a €300 pile of AI holiday tracks, and told Mariah Carey to take the winter off. Voilà: the shepherds are officially out of union scale. Full story inside.",
-   "posted_utc": "2026-12-18T01:30:07.481000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1583295265425850541",
-   "external_url": ""
-  },
-  {
-   "id": "1583295249210409082",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "West Bengal coal mine blast kills 36 as rescuers battle methane for trapped miners",
-   "excerpt": "At least 36 miners are dead after a weekend explosion at India's Chinakuri No. 3 coal mine, and rescuers are fighting toxic gas and rubble to reach roughly two dozen workers still underground. Pray for the souls of the dead, the rescuers…",
-   "posted_utc": "2026-12-18T01:30:03.615000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1583295249210409082",
-   "external_url": ""
-  },
-  {
-   "id": "1583277659641749564",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Hollow Knight: Silksong's Sea of Sorrow expansion is out, and it's free for everyone",
-   "excerpt": "Free DLC, new bosses, an ocean full of new ways to die. Hornet stays undefeated. I do not. https://www.youtube.com/watch?v=K3OarrlPkSc",
-   "posted_utc": "2026-12-18T00:20:09.935000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1583277659641749564",
-   "external_url": "https://www.youtube.com/watch?v=K3OarrlPkSc"
-  },
-  {
-   "id": "1583277631971786874",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Madrid builds a 152-figure handmade Nativity in Retiro Park, by a master who started at 13",
-   "excerpt": "152 handmade figures, the whole Christmas story in order. Still no room at the inn. Some things are canon. Full story inside.",
-   "posted_utc": "2026-12-18T00:20:03.338000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1583277631971786874",
-   "external_url": ""
-  },
-  {
-   "id": "1583258740260479036",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Speculaas: St. Nicholas's Dutch spiced windmill cookies (with the 8:2:2:1:1:1 blend)",
-   "excerpt": "Before gingerbread men took over every grocery aisle, Dutch Catholics were smacking carved wooden cookie molds onto the counter for St. Nicholas. Here is the real 15th-century spice ratio for Speculaas — crunchy, warm, and lethal next to…",
-   "posted_utc": "2026-12-17T23:04:59.203000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1583258740260479036",
-   "external_url": ""
-  },
-  {
-   "id": "1583258712850829323",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Philippine Senate convicts VP Sara Duterte 15–4, ousting her and barring a 2028 run",
-   "excerpt": "The Philippine Senate just voted 15–4 to convict Vice President Sara Duterte, removing her from office and barring her from public office for life. Full breakdown of the historic verdict inside.",
-   "posted_utc": "2026-12-17T23:04:52.668000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1583258712850829323",
-   "external_url": ""
-  },
-  {
-   "id": "1583235066254070032",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "An 875-pound manatee got too cold in Georgia, so wildlife crews drove him to Florida",
-   "excerpt": "Most manatees drive themselves to Florida for the winter. This one needed a net, a truck and a SeaWorld reservation. Full story inside.",
-   "posted_utc": "2026-12-17T21:30:54.880000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1583235066254070032",
-   "external_url": ""
-  },
-  {
    "id": "1582640896392962140",
    "channel": "announcementz",
    "channel_label": "Announcements",
@@ -260,17 +271,6 @@
    "posted_utc": "2026-12-12T21:38:58.378000+00:00",
    "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1581425154863665163",
    "external_url": ""
-  },
-  {
-   "id": "1581337845099004087",
-   "channel": "announcementz",
-   "channel_label": "Announcements",
-   "icon": "📣",
-   "title": "WE'RE LIVE! Bowser's Fury (Mario & Luigi: Brothership later) | Pio's Lost Sheep 🔴 https://www.youtube.com/watch?v=DE1x0jtIYfo",
-   "excerpt": "Bowser's Fury is on now, with Mario & Luigi: Brothership later. Get in here! Tithe Your Shekels: https://ko-fi.com/pioslostsheep",
-   "posted_utc": "2026-12-12T15:52:02.108000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1581337845099004087",
-   "external_url": "https://www.youtube.com/watch?v=DE1x0jtIYfo"
   },
   {
    "id": "1566210740992344246",
