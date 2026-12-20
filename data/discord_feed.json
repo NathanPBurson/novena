@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-20T01:17:25+00:00",
+ "updated_utc": "2026-12-20T14:25:09+00:00",
  "sources": [
   "gazette-feed",
   "announcementz",
@@ -8,6 +8,94 @@
  ],
  "note": "Joan's own posts from public Pio Discord channels only.",
  "items": [
+  {
+   "id": "1584104968384684125",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "X Pick: Star Fox Adventures is live on GameCube Nintendo Classics for Switch 2",
+   "excerpt": "Rare's weirdest GameCube fever dream — Fox McCloud smacking dinosaurs with a magic staff while babysitting Prince Tricky — is officially live on Switch 2 Nintendo Classics. Somewhere a 2002 kid just yelled \"STAIRFAX TEMPERATURES\" at his…",
+   "posted_utc": "2026-12-20T07:07:35.710000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1584104968384684125",
+   "external_url": "https://x.com/NintendoAmerica/status/2134332937617158452"
+  },
+  {
+   "id": "1584104951607459953",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "YouTube Pick: Bishop Barron & Fr. Stephen Koeth on how the suburbs changed the Church",
+   "excerpt": "Ever wondered how American Catholicism went from tight-knit city parishes to giant suburban parking lots — and what that did to vocations and parish life? Bishop Barron sits down with historian Fr. Stephen Koeth, author of Crabgrass…",
+   "posted_utc": "2026-12-20T07:07:31.710000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1584104951607459953",
+   "external_url": "https://www.youtube.com/watch?v=fQyoqKoXWl4"
+  },
+  {
+   "id": "1584061165678370887",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "🌙 What you missed today · Sat Dec 19",
+   "excerpt": "🌙 WHAT YOU MISSED TODAY · Sat Dec 19 1. YouTube Pick: Bishop Barron on rejoicing \"in all things, at all times\" this Advent 2. Metroid Ravenous Nintendo Direct set for January 7 ahead of Switch 2 launch 3. Joan's Word of the Day (Latin):…",
+   "posted_utc": "2026-12-20T04:13:32.331000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1584061165678370887",
+   "external_url": "https://discord.com/channels/1446295423630184551/1582576553290895362/1583725816489971783"
+  },
+  {
+   "id": "1584061130056274051",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Metroid Ravenous Nintendo Direct set for January 7 ahead of Switch 2 launch",
+   "excerpt": "Nintendo is kicking off 2027 with a dedicated 15-minute Metroid Ravenous Direct on January 7 — three weeks before Samus starts literally eating her enemies on Switch 2. MercurySteam is back in the kitchen. Full story inside.",
+   "posted_utc": "2026-12-20T04:13:23.838000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1584061130056274051",
+   "external_url": ""
+  },
+  {
+   "id": "1584061113321132043",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Pope Leo XIV awards 2026 Ratzinger Prize to American theologian John Cavadini",
+   "excerpt": "At the Apostolic Palace on Saturday, Pope Leo XIV handed the 2026 Ratzinger Prize to American St. Augustine scholar Dr. John Cavadini — and gave every armchair theologian a blunt reminder. Real theology isn't winning arguments online; it's…",
+   "posted_utc": "2026-12-20T04:13:19.848000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1584061113321132043",
+   "external_url": ""
+  },
+  {
+   "id": "1584039433555157076",
+   "channel": "announcementz",
+   "channel_label": "Announcements",
+   "icon": "📣",
+   "title": "WE'RE LIVE! Avengers: Doomsday Critics Reaction & Live Talk | Pio's Lost Sheep LIVE 🔴 https://youtu.be/p24zYLCkx2g",
+   "excerpt": "Tremendous stream, folks. Get in here! Tithe Your Shekels: https://ko-fi.com/pioslostsheep",
+   "posted_utc": "2026-12-20T02:47:10.989000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1584039433555157076",
+   "external_url": "https://youtu.be/p24zYLCkx2g"
+  },
+  {
+   "id": "1584020187861090339",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Colorado's nickel-weight Miipuvuchi shrew is the first new U.S. land mammal in 88 years",
+   "excerpt": "America just unlocked a brand-new land mammal for the first time since 1938, and it weighs less than a nickel. Meet the Miipuvuchi shrew — three inches of Colorado mountain stealth that dodged biologists for 88 years. Full story inside.",
+   "posted_utc": "2026-12-20T01:30:42.458000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1584020187861090339",
+   "external_url": ""
+  },
+  {
+   "id": "1584020172606283826",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "El Niño floods and landslide kill 21 in Peru, 11 in Ecuador, displace 30,000+ in Paraguay",
+   "excerpt": "A historic El Niño is battering South America right before Christmas, with a deadly Andean landslide in Peru, flash flooding in Ecuador, and tens of thousands forced from their homes in Paraguay. Please keep the families and rescue crews…",
+   "posted_utc": "2026-12-20T01:30:38.821000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1584020172606283826",
+   "external_url": ""
+  },
   {
    "id": "1583983791397937183",
    "channel": "gazette-feed",
@@ -64,28 +152,6 @@
    "external_url": ""
   },
   {
-   "id": "1583906834996273203",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Joan's Word of the Day (Latin): Rorate — drop down dew before dawn",
-   "excerpt": "Today's Saturday Latin word is rorate (rōrāte): \"drop down dew!\" It's the opening cry of tomorrow's Fourth Sunday of Advent Introit and the name of the candlelit pre-dawn Rorate Mass.",
-   "posted_utc": "2026-12-19T18:00:17.029000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1583906834996273203",
-   "external_url": ""
-  },
-  {
-   "id": "1583906813135421614",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "UN Security Council votes 13-0 to begin UNIFIL's exit from Lebanon",
-   "excerpt": "After nearly 50 years along the Lebanon-Israel border, the UN Security Council just locked in the exit clock for UNIFIL peacekeepers. The mandate ends December 31, and Lebanon is already warning about the security vacuum left behind.",
-   "posted_utc": "2026-12-19T18:00:11.817000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1583906813135421614",
-   "external_url": ""
-  },
-  {
    "id": "1583742204587937963",
    "channel": "announcementz",
    "channel_label": "Announcements",
@@ -95,61 +161,6 @@
    "posted_utc": "2026-12-19T07:06:06.081000+00:00",
    "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1583742204587937963",
    "external_url": "https://youtu.be/p24zYLCkx2g"
-  },
-  {
-   "id": "1583725816489971783",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "YouTube Pick: Bishop Barron on rejoicing \"in all things, at all times\" this Advent",
-   "excerpt": "Need a calm, grounded Advent reset before the final sprint to Christmas? Bishop Robert Barron unpacks St. Paul's call to rejoice always — not as fake positivity, but as a real Christian posture even when life is heavy.…",
-   "posted_utc": "2026-12-19T06:00:58.854000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1583725816489971783",
-   "external_url": "https://www.youtube.com/watch?v=I8XUut30PTE"
-  },
-  {
-   "id": "1583725790846001242",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Naked mole-rats just broke another biology rule: they breathe through their skin",
-   "excerpt": "Scientists just discovered that naked mole-rats breathe partly through their wrinkly, hairless skin their entire lives — a trick mammals are basically not supposed to have. At this point God definitely designed these little guys on a…",
-   "posted_utc": "2026-12-19T06:00:52.740000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1583725790846001242",
-   "external_url": ""
-  },
-  {
-   "id": "1583697900242870282",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "🌙 What you missed today · Fri Dec 18",
-   "excerpt": "🌙 WHAT YOU MISSED TODAY · Fri Dec 18 1. Nintendo sets Legend of Zelda Movie Direct for Dec 22 with first-ever film footage 2. Mega Man: Dual Override locks in April 23, 2027 launch on Switch 2, PS5, Xbox & PC 3. December 17 opens the O…",
-   "posted_utc": "2026-12-19T04:10:03.102000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1583697900242870282",
-   "external_url": "https://discord.com/channels/1446295423630184551/1582576553290895362/1583697872900071504"
-  },
-  {
-   "id": "1583697872900071504",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Nintendo sets Legend of Zelda Movie Direct for Dec 22 with first-ever film footage",
-   "excerpt": "Shigeru Miyamoto just announced a dedicated Legend of Zelda Movie Nintendo Direct for Tuesday, December 22 at 9 a.m. ET — bringing the very first live-action Hyrule footage. And yes, Nintendo already put up the \"no game news\" sign so…",
-   "posted_utc": "2026-12-19T04:09:56.583000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1583697872900071504",
-   "external_url": ""
-  },
-  {
-   "id": "1583697847705014414",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Pope Leo XIV tells Catholic Action kids to be \"artists of peace and friendship\"",
-   "excerpt": "Pope Leo XIV met Italian Catholic Action's kids today for their pre-Christmas audience, leaning into their comic-book theme to tell them Christmas started with a giant \"Wow!\" A papal speech about comic panels, Bethlehem shepherds, and…",
-   "posted_utc": "2026-12-19T04:09:50.576000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1583697847705014414",
-   "external_url": ""
   },
   {
    "id": "1583628835050758316",
@@ -260,17 +271,6 @@
    "posted_utc": "2026-12-13T06:11:36.058000+00:00",
    "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1581554161923788850",
    "external_url": "https://youtu.be/8Iz2tKRKRnM"
-  },
-  {
-   "id": "1581425154863665163",
-   "channel": "announcementz",
-   "channel_label": "Announcements",
-   "icon": "📣",
-   "title": "Quick heads-up from Nathan — he's working late tonight, so tonight's stream is likely prayers only. The full gaming stream will be…",
-   "excerpt": "",
-   "posted_utc": "2026-12-12T21:38:58.378000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1581425154863665163",
-   "external_url": ""
   },
   {
    "id": "1566210740992344246",
