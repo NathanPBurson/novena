@@ -6,7 +6,7 @@ var CORE=["./","index.html","app/","app/index.html","app/app.css","app/app.js","
  "novena/","day/","readings/","hours/","language/","episodes/",
  "css/lu.css","css/style.css","css/hours.css","language/language.css","language/language.js","language/decks/manifest.json","language/decks/latin-mass.json","language/decks/word-of-the-day.json","language/img/joan_reading.webp","language/img/joan_praying.webp",
  "js/logic.js","js/app.js","js/appbar.js","js/compline.js","js/readings.js","js/hours.js","js/slides.js",
- "data/site.json","data/content.json","data/compline.json","data/saints.json","data/saints_novena.json","data/undoer_knots.json","data/intentions.json","data/novena_traditional.json","data/first_major_intention.json","data/dwynwen_novena.json",
+ "data/site.json","data/content.json","data/compline.json","data/saints.json","data/saints_novena.json","data/undoer_knots.json","data/intentions.json","data/novena_traditional.json","data/first_major_intention.json","data/purity_major_intention.json","data/dwynwen_novena.json",
  "fonts/LilitaOne-Regular.ttf","fonts/Nunito-Variable.ttf","fonts/VarelaRound-Regular.ttf","images/channel_avatar_96.png","images/header.jpg","favicon-32.png","apple-touch-icon.png","manifest.webmanifest","404.html"];
 function nyToday(){var d=new Date(Date.now()-6*3600e3);return d.toLocaleDateString("en-CA",{timeZone:"America/New_York"})}
 function addDays(s,n){var d=new Date(s+"T12:00:00Z");d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)}
