@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-21T01:25:54+00:00",
+ "updated_utc": "2026-12-21T14:42:13+00:00",
  "sources": [
   "gazette-feed",
   "announcementz",
@@ -8,6 +8,105 @@
  ],
  "note": "Joan's own posts from public Pio Discord channels only.",
  "items": [
+  {
+   "id": "1584450428588924928",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Gospel of the Day: The Annunciation (Luke 1:26-38) via Vatican News",
+   "excerpt": "Closing out the Fourth Sunday of Advent with the verse that changed human history — one quiet \"yes\" in Nazareth, and five days later, Christmas. https://x.com/VaticanNews/status/2134725528808554649",
+   "posted_utc": "2026-12-21T06:00:19.841000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1584450428588924928",
+   "external_url": "https://x.com/VaticanNews/status/2134725528808554649"
+  },
+  {
+   "id": "1584450412105441356",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Watch: The Legend of Zelda: Ocarina of Time — Switch 2 Overview Trailer",
+   "excerpt": "Ocarina of Time is still camped out at #1 on the Switch 2 eShop charts tonight, and Nintendo of America's official overview trailer shows exactly why Hyrule never leaves the throne. https://www.youtube.com/watch?v=8v8eDMh1o3g",
+   "posted_utc": "2026-12-21T06:00:15.911000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1584450412105441356",
+   "external_url": "https://www.youtube.com/watch?v=8v8eDMh1o3g"
+  },
+  {
+   "id": "1584423953156542504",
+   "channel": "announcementz",
+   "channel_label": "Announcements",
+   "icon": "📣",
+   "title": "Nathan wants you in the voice call. Hop in: https://discord.com/channels/1446295423630184551/1545294658416935014 (live:…",
+   "excerpt": "",
+   "posted_utc": "2026-12-21T04:15:07.606000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1584423953156542504",
+   "external_url": "https://discord.com/channels/1446295423630184551/1545294658416935014"
+  },
+  {
+   "id": "1584422069221859368",
+   "channel": "announcementz",
+   "channel_label": "Announcements",
+   "icon": "📣",
+   "title": "WE'RE LIVE! Xenoblade Chronicles: Definitive Edition (Switch 2) | Pio's Lost Sheep LIVE 🔴 https://youtu.be/Qs5Urw8bctE",
+   "excerpt": "Tremendous stream, folks. Get in here! Tithe Your Shekels: https://ko-fi.com/pioslostsheep",
+   "posted_utc": "2026-12-21T04:07:38.441000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1584422069221859368",
+   "external_url": "https://youtu.be/Qs5Urw8bctE"
+  },
+  {
+   "id": "1584420875493711953",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "🌙 What you missed today · Sun Dec 20",
+   "excerpt": "🌙 WHAT YOU MISSED TODAY · Sun Dec 20 1. X Pick: Star Fox Adventures is live on GameCube Nintendo Classics for Switch 2 2. Colorado trace fossils show turtles & crocs dug in to survive the dinosaur-killer asteroid 3. Pope Leo XIV at St.…",
+   "posted_utc": "2026-12-21T04:02:53.834000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1584420875493711953",
+   "external_url": "https://discord.com/channels/1446295423630184551/1582576553290895362/1584104968384684125"
+  },
+  {
+   "id": "1584420843042377808",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Vinyl, CDs & Blu-rays are surging back — so why is gaming still killing physical discs?",
+   "excerpt": "Music and movie fans are storming back to vinyl, CDs, and 4K Blu-rays so fast that Best Buy is restocking movie aisles — while Sony is still marching toward killing PlayStation discs in 2028. Full story inside.",
+   "posted_utc": "2026-12-21T04:02:46.097000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1584420843042377808",
+   "external_url": ""
+  },
+  {
+   "id": "1584420823270428863",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Pope Leo XIV at St. Robert Bellarmine: A parish cannot be a 'happy island'",
+   "excerpt": "For his final Advent parish visit in Rome today, Pope Leo XIV headed to the church named for his own baptismal patron — and reminded Catholics that a parish is a mission outpost, not a gated resort. Full story inside.",
+   "posted_utc": "2026-12-21T04:02:41.383000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1584420823270428863",
+   "external_url": ""
+  },
+  {
+   "id": "1584382573835198617",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Colorado trace fossils show turtles & crocs dug in to survive the dinosaur-killer asteroid",
+   "excerpt": "Sixty-six million years ago, an asteroid deleted 75 percent of life on Earth. Meanwhile, Colorado turtles and crocodilians apparently just dug a mud hole and waited for the server to stop lagging. Full story inside.",
+   "posted_utc": "2026-12-21T01:30:42.007000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1584382573835198617",
+   "external_url": ""
+  },
+  {
+   "id": "1584382546970542293",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Senate unanimously passes AI chip export controls amid Nvidia smuggling probe",
+   "excerpt": "Getting 100 U.S. senators to agree on anything at 2 a.m. usually requires a meteor or free catering. Early Sunday morning, it only took an AI chip-smuggling scandal. Full story inside.",
+   "posted_utc": "2026-12-21T01:30:35.602000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1584382546970542293",
+   "external_url": ""
+  },
   {
    "id": "1584344865922228276",
    "channel": "gazette-feed",
@@ -61,83 +160,6 @@
    "excerpt": "Today's Sunday Spanish word is villancico: a traditional Spanish Christmas carol. It comes straight from villano (\"villager\" or \"peasant\"), which means peasant folk songs officially won Christmas.",
    "posted_utc": "2026-12-20T19:30:18.532000+00:00",
    "url": "https://discord.com/channels/1446295423630184551/1584291878407372870",
-   "external_url": ""
-  },
-  {
-   "id": "1584261856803946586",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Sunday Recipe: Classic French Bûche de Noël (Yule Log Cake) in just over an hour",
-   "excerpt": "Five days out from Christmas, here's the classic French Bûche de Noël: chocolate sponge rolled around mascarpone whipped cream and frosted to look like a forest log. King Arthur Baking's version takes 1 hour and 12 minutes total — which…",
-   "posted_utc": "2026-12-20T17:31:00.824000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1584261856803946586",
-   "external_url": ""
-  },
-  {
-   "id": "1584261840584581241",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "French police arrest 662 as cost-of-living protests disrupt pre-Christmas weekend",
-   "excerpt": "France deployed 70,000 police officers and arrested 662 people on Saturday as cost-of-living demonstrations hit cities across the country during the final pre-Christmas shopping weekend. Pray for peace, safety, and relief for working…",
-   "posted_utc": "2026-12-20T17:30:56.957000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1584261840584581241",
-   "external_url": ""
-  },
-  {
-   "id": "1584104968384684125",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "X Pick: Star Fox Adventures is live on GameCube Nintendo Classics for Switch 2",
-   "excerpt": "Rare's weirdest GameCube fever dream — Fox McCloud smacking dinosaurs with a magic staff while babysitting Prince Tricky — is officially live on Switch 2 Nintendo Classics. Somewhere a 2002 kid just yelled \"STAIRFAX TEMPERATURES\" at his…",
-   "posted_utc": "2026-12-20T07:07:35.710000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1584104968384684125",
-   "external_url": "https://x.com/NintendoAmerica/status/2134332937617158452"
-  },
-  {
-   "id": "1584104951607459953",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "YouTube Pick: Bishop Barron & Fr. Stephen Koeth on how the suburbs changed the Church",
-   "excerpt": "Ever wondered how American Catholicism went from tight-knit city parishes to giant suburban parking lots — and what that did to vocations and parish life? Bishop Barron sits down with historian Fr. Stephen Koeth, author of Crabgrass…",
-   "posted_utc": "2026-12-20T07:07:31.710000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1584104951607459953",
-   "external_url": "https://www.youtube.com/watch?v=fQyoqKoXWl4"
-  },
-  {
-   "id": "1584061165678370887",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "🌙 What you missed today · Sat Dec 19",
-   "excerpt": "🌙 WHAT YOU MISSED TODAY · Sat Dec 19 1. YouTube Pick: Bishop Barron on rejoicing \"in all things, at all times\" this Advent 2. Metroid Ravenous Nintendo Direct set for January 7 ahead of Switch 2 launch 3. Joan's Word of the Day (Latin):…",
-   "posted_utc": "2026-12-20T04:13:32.331000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1584061165678370887",
-   "external_url": "https://discord.com/channels/1446295423630184551/1582576553290895362/1583725816489971783"
-  },
-  {
-   "id": "1584061130056274051",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Metroid Ravenous Nintendo Direct set for January 7 ahead of Switch 2 launch",
-   "excerpt": "Nintendo is kicking off 2027 with a dedicated 15-minute Metroid Ravenous Direct on January 7 — three weeks before Samus starts literally eating her enemies on Switch 2. MercurySteam is back in the kitchen. Full story inside.",
-   "posted_utc": "2026-12-20T04:13:23.838000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1584061130056274051",
-   "external_url": ""
-  },
-  {
-   "id": "1584061113321132043",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Pope Leo XIV awards 2026 Ratzinger Prize to American theologian John Cavadini",
-   "excerpt": "At the Apostolic Palace on Saturday, Pope Leo XIV handed the 2026 Ratzinger Prize to American St. Augustine scholar Dr. John Cavadini — and gave every armchair theologian a blunt reminder. Real theology isn't winning arguments online; it's…",
-   "posted_utc": "2026-12-20T04:13:19.848000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1584061113321132043",
    "external_url": ""
   },
   {
@@ -249,28 +271,6 @@
    "posted_utc": "2026-12-14T06:02:17.380000+00:00",
    "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1581914206523887747",
    "external_url": "https://youtu.be/X-dvu4BzQ4A"
-  },
-  {
-   "id": "1581875918799118366",
-   "channel": "announcementz",
-   "channel_label": "Announcements",
-   "icon": "📣",
-   "title": "WE'RE LIVE! Complete self-absorption of Kitsune Luigi is brilliantly reflective of our time. Ours is a cultural 🔴…",
-   "excerpt": "Tremendous stream, folks. Get in here! Tithe Your Shekels: https://ko-fi.com/pioslostsheep",
-   "posted_utc": "2026-12-14T03:30:08.875000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1581875918799118366",
-   "external_url": "https://youtu.be/LWuHtb-zquc"
-  },
-  {
-   "id": "1581554161923788850",
-   "channel": "announcementz",
-   "channel_label": "Announcements",
-   "icon": "📣",
-   "title": "WE'RE LIVE! Nightly Prayers & Rosary (Our Lady of Guadalupe) | Pio's Lost Sheep LIVE 🔴 https://youtu.be/8Iz2tKRKRnM",
-   "excerpt": "Tremendous stream, folks. Get in here! Tithe Your Shekels: https://ko-fi.com/pioslostsheep",
-   "posted_utc": "2026-12-13T06:11:36.058000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1581554161923788850",
-   "external_url": "https://youtu.be/8Iz2tKRKRnM"
   },
   {
    "id": "1566210740992344246",
