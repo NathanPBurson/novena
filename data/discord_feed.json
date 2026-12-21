@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-20T14:25:09+00:00",
+ "updated_utc": "2026-12-21T01:25:54+00:00",
  "sources": [
   "gazette-feed",
   "announcementz",
@@ -8,6 +8,83 @@
  ],
  "note": "Joan's own posts from public Pio Discord channels only.",
  "items": [
+  {
+   "id": "1584344865922228276",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "X Pick: Bishop Barron on the Fourth Sunday of Advent & the prophet Nathan's promise to David",
+   "excerpt": "Bishop Robert Barron's Fourth Sunday of Advent sermon just dropped — unpacking 2 Samuel 7, where God tells King David through the prophet Nathan that God will build David a house that lasts forever. Watch it before Mass or over Sunday…",
+   "posted_utc": "2026-12-20T23:00:51.740000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1584344865922228276",
+   "external_url": "https://x.com/BishopBarron/status/2134651683040899239"
+  },
+  {
+   "id": "1584340546418380870",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Zelda: Ocarina of Time Remake becomes Switch 2's best-selling US game in just one month",
+   "excerpt": "It took the Ocarina of Time remake one single month to pass Donkey Kong Bananza's 17-month run as the best-selling Switch 2 game in U.S. dollar sales. Turns out a 1998 masterpiece with a fresh coat of paint still clears the entire lobby…",
+   "posted_utc": "2026-12-20T22:43:41.890000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1584340546418380870",
+   "external_url": ""
+  },
+  {
+   "id": "1584340528483278970",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Pope Leo XIV at Advent Angelus: 'God does not abandon us' & welcomes Christmas truce",
+   "excerpt": "From St. Peter's Square this morning, Pope Leo XIV reminded the Church on the Fourth Sunday of Advent that God does not abandon us in the face of evil — and welcomed the announced Russia-Ukraine Christmas truce. Five days out from…",
+   "posted_utc": "2026-12-20T22:43:37.614000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1584340528483278970",
+   "external_url": ""
+  },
+  {
+   "id": "1584291896866381866",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Swiss scientists turn foxfire fungus into glow-in-the-dark wood that shines for years",
+   "excerpt": "Swiss researchers infected blocks of pine, ash, beech, and maple with a bioluminescent fungus to make real glow-in-the-dark wood — and even turned it into a glowing green necklace. The catch is you have to keep your jewelry hydrated like a…",
+   "posted_utc": "2026-12-20T19:30:22.933000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1584291896866381866",
+   "external_url": ""
+  },
+  {
+   "id": "1584291878407372870",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Joan's Word of the Day (Spanish): Villancico — the peasant carol that conquered Christmas",
+   "excerpt": "Today's Sunday Spanish word is villancico: a traditional Spanish Christmas carol. It comes straight from villano (\"villager\" or \"peasant\"), which means peasant folk songs officially won Christmas.",
+   "posted_utc": "2026-12-20T19:30:18.532000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1584291878407372870",
+   "external_url": ""
+  },
+  {
+   "id": "1584261856803946586",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Sunday Recipe: Classic French Bûche de Noël (Yule Log Cake) in just over an hour",
+   "excerpt": "Five days out from Christmas, here's the classic French Bûche de Noël: chocolate sponge rolled around mascarpone whipped cream and frosted to look like a forest log. King Arthur Baking's version takes 1 hour and 12 minutes total — which…",
+   "posted_utc": "2026-12-20T17:31:00.824000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1584261856803946586",
+   "external_url": ""
+  },
+  {
+   "id": "1584261840584581241",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "French police arrest 662 as cost-of-living protests disrupt pre-Christmas weekend",
+   "excerpt": "France deployed 70,000 police officers and arrested 662 people on Saturday as cost-of-living demonstrations hit cities across the country during the final pre-Christmas shopping weekend. Pray for peace, safety, and relief for working…",
+   "posted_utc": "2026-12-20T17:30:56.957000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1584261840584581241",
+   "external_url": ""
+  },
   {
    "id": "1584104968384684125",
    "channel": "gazette-feed",
@@ -73,83 +150,6 @@
    "posted_utc": "2026-12-20T02:47:10.989000+00:00",
    "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1584039433555157076",
    "external_url": "https://youtu.be/p24zYLCkx2g"
-  },
-  {
-   "id": "1584020187861090339",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Colorado's nickel-weight Miipuvuchi shrew is the first new U.S. land mammal in 88 years",
-   "excerpt": "America just unlocked a brand-new land mammal for the first time since 1938, and it weighs less than a nickel. Meet the Miipuvuchi shrew — three inches of Colorado mountain stealth that dodged biologists for 88 years. Full story inside.",
-   "posted_utc": "2026-12-20T01:30:42.458000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1584020187861090339",
-   "external_url": ""
-  },
-  {
-   "id": "1584020172606283826",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "El Niño floods and landslide kill 21 in Peru, 11 in Ecuador, displace 30,000+ in Paraguay",
-   "excerpt": "A historic El Niño is battering South America right before Christmas, with a deadly Andean landslide in Peru, flash flooding in Ecuador, and tens of thousands forced from their homes in Paraguay. Please keep the families and rescue crews…",
-   "posted_utc": "2026-12-20T01:30:38.821000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1584020172606283826",
-   "external_url": ""
-  },
-  {
-   "id": "1583983791397937183",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "X Pick: Nintendo drops Ocarina of Time custom Switch icons through Jan 1",
-   "excerpt": "Before Tuesday's Zelda Movie Direct melts the timeline, Nintendo quietly dropped Ocarina of Time Platinum Point profile icons for Switch and Switch 2 through January 1. Grab the Cucco icon while you still have dignity.…",
-   "posted_utc": "2026-12-19T23:06:04.865000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1583983791397937183",
-   "external_url": "https://x.com/NintendoAmerica/status/2134106446329487614"
-  },
-  {
-   "id": "1583966456956067983",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Nintendo draws a red line against eShop AI slop starting in January",
-   "excerpt": "Nintendo is finally bringing a broom to the eShop's bargain-bin sewer starting in January. Asset flips, clone farms, and vibe-coded shovelware are officially on notice — and repeat offenders are first in line.",
-   "posted_utc": "2026-12-19T21:57:12.012000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1583966456956067983",
-   "external_url": ""
-  },
-  {
-   "id": "1583966432872636457",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Pope Leo XIV clears beatification of 3 martyrs from Brazil and Lithuania",
-   "excerpt": "Pope Leo XIV just signed decrees recognizing three new martyrs: a German Salesian missionary, the Bororo layman who died shielding him, and a Lithuanian priest who stood up to the Nazis. Four more servants of God were also named Venerable…",
-   "posted_utc": "2026-12-19T21:57:06.270000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1583966432872636457",
-   "external_url": ""
-  },
-  {
-   "id": "1583932767052366035",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Roger becomes the first chimpanzee in history to get a pacemaker",
-   "excerpt": "A 35-year-old Florida chimpanzee named Roger just made medical history with a pill-sized, wireless pacemaker. He's already back to running his three-acre island, eating coconuts, and yelling at everyone like nothing happened.",
-   "posted_utc": "2026-12-19T19:43:19.713000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1583932767052366035",
-   "external_url": ""
-  },
-  {
-   "id": "1583932748148772957",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Neapolitan Struffoli: fried honey dough balls built for Christmas week",
-   "excerpt": "Need a Christmas dessert that looks like a Renaissance feast centerpiece and tastes like fried dough drowned in warm honey? Neapolitan struffoli are tiny golden pastry marbles glued together into a festive wreath — zero fancy gear required.",
-   "posted_utc": "2026-12-19T19:43:15.206000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1583932748148772957",
-   "external_url": ""
   },
   {
    "id": "1583742204587937963",
