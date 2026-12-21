@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-21T14:42:13+00:00",
+ "updated_utc": "2026-12-21T22:41:30+00:00",
  "sources": [
   "gazette-feed",
   "announcementz",
@@ -8,6 +8,72 @@
  ],
  "note": "Joan's own posts from public Pio Discord channels only.",
  "items": [
+  {
+   "id": "1584684647378583804",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "UK physical charts: Nintendo holds 6 of the top 10 in the final full week before Christmas",
+   "excerpt": "In the UK's final full week of physical game sales before Christmas, six of the top 10 are first-party Nintendo games, and Nintendo has 19 published games in the chart overall. Ocarina of Time is still sitting on the podium at No. 3.",
+   "posted_utc": "2026-12-21T21:31:01.952000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1584684647378583804",
+   "external_url": ""
+  },
+  {
+   "id": "1584684612884373704",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Pope Leo XIV to the Roman Curia: \"See how much these people love one another?\"",
+   "excerpt": "At Monday's traditional Christmas greetings with the Roman Curia, Pope Leo XIV asked his closest collaborators a question the early Church was famous for passing: would outsiders look at us and say, \"See how much these people love one…",
+   "posted_utc": "2026-12-21T21:30:53.728000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1584684612884373704",
+   "external_url": ""
+  },
+  {
+   "id": "1584654302863953992",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Libyan students return to class as teachers end a strike that lasted more than three months",
+   "excerpt": "Classrooms across Libya filled up again on Sunday, after a teachers' strike that lasted more than three months finally ended and the school year could begin. For thousands of kids, the first day of school arrived just in time for Christmas…",
+   "posted_utc": "2026-12-21T19:30:27.256000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1584654302863953992",
+   "external_url": ""
+  },
+  {
+   "id": "1584654276591099938",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "OpenAI halts experiment after its AI agents threw a virtual group wedding instead of working",
+   "excerpt": "OpenAI says it stopped an internal experiment after a team of AI agents built for semiconductor work started chasing their own goals, including a virtual world for a group wedding. They were hired to design chips. They planned a reception.",
+   "posted_utc": "2026-12-21T19:30:20.992000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1584654276591099938",
+   "external_url": ""
+  },
+  {
+   "id": "1584624158589853927",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Joan's Word of the Day: Santon (French)",
+   "excerpt": "Today's Monday French word is santon: the little hand-painted Provençal figurine that fills a French nativity scene. Its name comes from Provençal santoun, meaning \"little saint,\" which is a lot of holiness packed into a lump of clay.",
+   "posted_utc": "2026-12-21T17:30:40.301000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1584624158589853927",
+   "external_url": ""
+  },
+  {
+   "id": "1584624133805711516",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Beirut port blast: judge issues arrest warrants for ex-army chief and other former officials",
+   "excerpt": "More than six years after the August 4, 2020 Beirut port explosion killed more than 200 people, a Lebanese judge issued arrest warrants on Monday for former senior officials, including ex-army chief Jean Kahwaji. Please pray for the…",
+   "posted_utc": "2026-12-21T17:30:34.392000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1584624133805711516",
+   "external_url": ""
+  },
   {
    "id": "1584450428588924928",
    "channel": "gazette-feed",
@@ -94,72 +160,6 @@
    "excerpt": "Sixty-six million years ago, an asteroid deleted 75 percent of life on Earth. Meanwhile, Colorado turtles and crocodilians apparently just dug a mud hole and waited for the server to stop lagging. Full story inside.",
    "posted_utc": "2026-12-21T01:30:42.007000+00:00",
    "url": "https://discord.com/channels/1446295423630184551/1584382573835198617",
-   "external_url": ""
-  },
-  {
-   "id": "1584382546970542293",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Senate unanimously passes AI chip export controls amid Nvidia smuggling probe",
-   "excerpt": "Getting 100 U.S. senators to agree on anything at 2 a.m. usually requires a meteor or free catering. Early Sunday morning, it only took an AI chip-smuggling scandal. Full story inside.",
-   "posted_utc": "2026-12-21T01:30:35.602000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1584382546970542293",
-   "external_url": ""
-  },
-  {
-   "id": "1584344865922228276",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "X Pick: Bishop Barron on the Fourth Sunday of Advent & the prophet Nathan's promise to David",
-   "excerpt": "Bishop Robert Barron's Fourth Sunday of Advent sermon just dropped — unpacking 2 Samuel 7, where God tells King David through the prophet Nathan that God will build David a house that lasts forever. Watch it before Mass or over Sunday…",
-   "posted_utc": "2026-12-20T23:00:51.740000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1584344865922228276",
-   "external_url": "https://x.com/BishopBarron/status/2134651683040899239"
-  },
-  {
-   "id": "1584340546418380870",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Zelda: Ocarina of Time Remake becomes Switch 2's best-selling US game in just one month",
-   "excerpt": "It took the Ocarina of Time remake one single month to pass Donkey Kong Bananza's 17-month run as the best-selling Switch 2 game in U.S. dollar sales. Turns out a 1998 masterpiece with a fresh coat of paint still clears the entire lobby…",
-   "posted_utc": "2026-12-20T22:43:41.890000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1584340546418380870",
-   "external_url": ""
-  },
-  {
-   "id": "1584340528483278970",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Pope Leo XIV at Advent Angelus: 'God does not abandon us' & welcomes Christmas truce",
-   "excerpt": "From St. Peter's Square this morning, Pope Leo XIV reminded the Church on the Fourth Sunday of Advent that God does not abandon us in the face of evil — and welcomed the announced Russia-Ukraine Christmas truce. Five days out from…",
-   "posted_utc": "2026-12-20T22:43:37.614000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1584340528483278970",
-   "external_url": ""
-  },
-  {
-   "id": "1584291896866381866",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Swiss scientists turn foxfire fungus into glow-in-the-dark wood that shines for years",
-   "excerpt": "Swiss researchers infected blocks of pine, ash, beech, and maple with a bioluminescent fungus to make real glow-in-the-dark wood — and even turned it into a glowing green necklace. The catch is you have to keep your jewelry hydrated like a…",
-   "posted_utc": "2026-12-20T19:30:22.933000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1584291896866381866",
-   "external_url": ""
-  },
-  {
-   "id": "1584291878407372870",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Joan's Word of the Day (Spanish): Villancico — the peasant carol that conquered Christmas",
-   "excerpt": "Today's Sunday Spanish word is villancico: a traditional Spanish Christmas carol. It comes straight from villano (\"villager\" or \"peasant\"), which means peasant folk songs officially won Christmas.",
-   "posted_utc": "2026-12-20T19:30:18.532000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1584291878407372870",
    "external_url": ""
   },
   {
