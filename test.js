@@ -112,9 +112,10 @@ for(const d of fs.readdirSync(path.join(__dirname,"day")).filter(x=>/^\d{4}-\d\d
    } else t(kn?(k>i('id="surrender"')&&k<h.length&&h.includes("Mary, Undoer of Knots Novena &middot; Day "+kn+" of 9")):k<0,`${d} Undoer of Knots: ${kn?"Day "+kn+" of 9 after Surrender, before Scripture":"none before 2026-11-29"}`);
    const K=require("./data/undoer_knots.json"),ki=i('id="knots-intentions"'),cr=i("The Apostles\u2019 Creed"),ib=i('id="intentions"');
    const PURITY_KNOT="For all who struggle with sexual sin, that Mary, Undoer of Knots, may place these wounds in the hands of her Son, and that He may give freedom from all forms of it and healing of the wounds that cause or produce it.";
-   const knotItems=d>="2026-12-20"?K.intentions:K.intentions.filter(x=>x!==PURITY_KNOT);
+   const VOICE_KNOT="For all who wonder whether they have heard the voice of God, for true clarity, discernment, truth, and peace to ring forth, and that all confusion and the devil's lies may be cast out.";
+   const knotItems=d>="2026-12-20"?K.intentions:K.intentions.filter(x=>x!==PURITY_KNOT&&x!==VOICE_KNOT);
    const focus=((L.diffDays("2026-10-23",d)%knotItems.length)+knotItems.length)%knotItems.length;
-   t(ki>0&&(ib<0||ki>ib)&&ki<cr&&[K.intentionsTitle,K.intentionsOpening,K.focusNote,K.shortPrayerTitle,...knotItems,...K.shortPrayer,K.shortPrayerNote].every(x=>h.includes(esc(x)))&&h.includes('class="knot-today"')&&h.includes(esc(knotItems[focus]))&&(d>="2026-12-20"||!h.includes(esc(PURITY_KNOT))),`${d}: Intentions to Mary, Undoer of Knots block with original prayer, after Prayer of Intentions, before the Creed`);}
+   t(ki>0&&(ib<0||ki>ib)&&ki<cr&&[K.intentionsTitle,K.intentionsOpening,K.focusNote,K.shortPrayerTitle,...knotItems,...K.shortPrayer,K.shortPrayerNote].every(x=>h.includes(esc(x)))&&h.includes('class="knot-today"')&&h.includes(esc(knotItems[focus]))&&(d>="2026-12-20"||(!h.includes(esc(PURITY_KNOT))&&!h.includes(esc(VOICE_KNOT)))),`${d}: Intentions to Mary, Undoer of Knots block with original prayer, after Prayer of Intentions, before the Creed`);}
   {const sn=L.saintsNovenaDay(d),s=i('id="saints-novena"'),SN=require("./data/saints_novena.json");
    t(sn?(s>i('id="undoer-knots"')&&s>0&&h.includes(esc(SN.title)+" &middot; Day "+sn+" of 9")&&SN.novenas.every(nv=>h.includes(esc(nv.title))&&h.includes(esc(nv.intention))&&h.includes(esc(nv.opening[0])))&&h.includes(esc(SN.days[sn-1].focus))):s<0,`${d} saints novena: ${sn?"Day "+sn+" of 9 after Undoer of Knots, before Scripture":"none before 2026-12-06"}`);}
   {const DW=require("./data/dwynwen_novena.json"),w=i('id="dwynwen-novena"'),dn=L.dwynwenDay(d);
@@ -136,7 +137,7 @@ const pd=L.compute("2026-09-20",site,books);t(pd.phase==="petition"&&L.compute("
   // expected anchors: right after each intention block
   const after=(anchor,within=900)=>{const a=h.indexOf(anchor);if(a<0)return false;const e=h.indexOf('data-spouse-especially',a);return e>a&&e-a<within;};
   const checks={
-   "54-day novena Intention line (date card)":after('<span class="lu-chip">Intention</span> <i>the favor I place in your hands</i></p>',2200), // 2200: from Dec 10 on, the First Major Intention line sits between the date-card Intention line and the "Especially:" spouse line; from Dec 20 on, the general Major Intention line sits there too
+   "54-day novena Intention line (date card)":after('<span class="lu-chip">Intention</span> <i>the favor I place in your hands</i></p>',3200), // 3200: from Dec 10 on, the First Major Intention line sits between the date-card Intention line and the "Especially:" spouse line; from Dec 20 on, the two general Major Intention lines sit there too
    "Prayer of Intentions":after('id="intentions"',20000),
    "Intentions to Mary, Undoer of Knots":after('id="knots-intentions"',20000),
    "Undoer of Knots novena intention":after('data-knots-part="before-decade-1"',3000),
@@ -345,7 +346,7 @@ t(/href="https:\/\/nathanpburson.github.io\/novena\/rewind\/\?obs=1"/.test(fs.re
   const dwFm=dw<0?-1:h.indexOf('data-first-major="1"',dw);
   if(d>=ff){
    // every spouse "Especially:" line has a first-major line directly before it
-   const paired=sp.every(p=>{const prev=fm.filter(x=>x<p).pop();return prev!==undefined&&p-prev<1500&&!sp.some(q=>q>prev&&q<p);});
+   const paired=sp.every(p=>{const prev=fm.filter(x=>x<p).pop();return prev!==undefined&&p-prev<(d>="2026-12-20"?3000:1500)&&!sp.some(q=>q>prev&&q<p);});
    const dwOk=dw<0||(dwFm>dw&&dwFm<dwInt);
    t(top>=0&&mi>top&&paired&&fm.length===sp.length+2&&dwOk&&h.includes(esc(FM.text)),`${d} First Major Intention (stop begging, trust God) emphasized above the Main Intention box, above all ${sp.length} "Especially:" spouse lines, and above the St. Dwynwen spouse intention`);
   } else t(fm.length===0&&top<0,`${d} no First Major Intention (before ${ff})`);}}
@@ -389,11 +390,29 @@ t(/href="https:\/\/nathanpburson.github.io\/novena\/rewind\/\?obs=1"/.test(fs.re
   const dw=h.indexOf('id="dwynwen-novena"'),dwInt=dw<0?-1:h.indexOf('<p class="lu-intent"><span class="lu-chip">Intention</span>',dw);
   const dwPm=dw<0?-1:h.indexOf('data-major-intention="purity"',dw);
   if(d>=FROM){
-   const paired=sp.every(p=>{const prev=marks.filter(x=>x<p).pop();return prev!==undefined&&p-prev<1500&&!sp.some(q=>q>prev&&q<p);});
+   const paired=sp.every(p=>{const prev=marks.filter(x=>x<p).pop();return prev!==undefined&&p-prev<2500&&!sp.some(q=>q>prev&&q<p);});
    const afterFirst=marks.every(p=>{const prev=fm.filter(x=>x<p).pop();return prev!==undefined&&p-prev<2000;});
    const dwOk=dw<0||(dwPm>dw&&dwPm<dwInt);
    t(h.includes(esc(LINE))&&h.includes(esc(KNOT))&&KEEP.every(x=>h.includes(esc(x)))&&top>=0&&fmTop>=0&&fmTop<top&&mi>top&&paired&&afterFirst&&marks.length===sp.length+2&&dwOk&&h.includes(esc(PM.text)),`${d} purity major intention on the Prayer of Intentions, Undoer of Knots intentions, top of the Rosary, every Especially line, and the St. Dwynwen novena`);
   } else t(!h.includes(esc(LINE))&&!h.includes(esc(KNOT))&&marks.length===0&&top<0,`${d} past page keeps earlier intentions (untouched)`);}}
+// Second permanent general major intention (Dec 21 2026): for all who wonder whether they have heard the voice of God. General, nameless, no private details. Day pages from 2026-12-20 on; past pages untouched.
+{const I=require("./data/intentions.json"),K=require("./data/undoer_knots.json"),VM=fs.existsSync(path.join(__dirname,"data/voice_major_intention.json"))?require("./data/voice_major_intention.json"):null;
+ const LINE="For all who wonder whether they have heard the voice of God, for true clarity, discernment, truth, and peace to ring forth, and that all confusion and the devil's lies may be cast out.";
+ const PURITY="For all who struggle with sexual sin, for freedom from all forms of it, and for the healing of the wounds that cause or produce it.";
+ const KEEP=["For all of us, for discernment and freedom from all spiritual deception, that God in grace and mercy make the truth abundantly clear.","For discernment for all who have had bizarre or spiritual experiences, that they may know with truth and clarity whether it truly was Jesus who spoke to them, a demon, or a trick of their own mind — and if it truly was Him, what it meant."];
+ const FROM=(VM&&VM.fromDate)||"2026-12-20";
+ t(VM&&VM.text===LINE&&VM.label==="Major Intention"&&I.items.includes(LINE)&&K.intentions.includes(LINE)&&KEEP.every(x=>I.items.includes(x))&&I.items.indexOf(LINE)===I.items.indexOf(PURITY)+1&&K.intentions.indexOf(LINE)===K.intentions.indexOf("For all who struggle with sexual sin, that Mary, Undoer of Knots, may place these wounds in the hands of her Son, and that He may give freedom from all forms of it and healing of the wounds that cause or produce it.")+1&&!/Genevieve|Genny|Jenny|Nathan/i.test(LINE+JSON.stringify(VM)),"voice major intention data: general, nameless line for all who wonder; existing discernment lines unchanged");
+ for(const d of fs.readdirSync(path.join(__dirname,"day")).filter(x=>/^\d{4}-\d\d-\d\d$/.test(x))){const h=fs.readFileSync(path.join(__dirname,"day",d,"index.html"),"utf8");
+  const marks=[...h.matchAll(/data-major-intention="voice"/g)].map(m=>m.index),pm=[...h.matchAll(/data-major-intention="purity"/g)].map(m=>m.index),sp=[...h.matchAll(/data-spouse-especially="1"/g)].map(m=>m.index);
+  const top=h.indexOf('class="voice-major-top"'),pmTop=h.indexOf('class="purity-major-top"'),mi=h.indexOf('id="main-intention"');
+  const dw=h.indexOf('id="dwynwen-novena"'),dwInt=dw<0?-1:h.indexOf('<p class="lu-intent"><span class="lu-chip">Intention</span>',dw);
+  const dwVm=dw<0?-1:h.indexOf('data-major-intention="voice"',dw);
+  if(d>=FROM){
+   const paired=sp.every(p=>{const prev=marks.filter(x=>x<p).pop();return prev!==undefined&&p-prev<1500&&!sp.some(q=>q>prev&&q<p);});
+   const afterPurity=marks.every(p=>{const prev=pm.filter(x=>x<p).pop();return prev!==undefined&&p-prev<2000;});
+   const dwOk=dw<0||(dwVm>dw&&dwVm<dwInt);
+   t(h.includes(esc(LINE))&&KEEP.every(x=>h.includes(esc(x)))&&top>=0&&pmTop>=0&&pmTop<top&&mi>top&&paired&&afterPurity&&marks.length===sp.length+2&&dwOk&&h.includes(esc(VM.text)),`${d} voice major intention on the Prayer of Intentions, Undoer of Knots intentions, top of the Rosary, every Especially line, and the St. Dwynwen novena`);
+  } else t(!h.includes(esc(LINE))&&marks.length===0&&top<0,`${d} past page keeps earlier intentions without the voice major intention`);}}
 console.log("NY today:",L.todayNY());process.exit(ok?0:1);
 
 
