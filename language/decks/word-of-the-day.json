@@ -3,7 +3,7 @@
   "title": "Gazette Word of the Day",
   "language": "French · Latin · Spanish · Japanese",
   "description": "Every word from Joan's daily Word of the Day cards in the Gazette, gathered into one deck.",
-  "generated": "2026-12-21T14:41:21.321Z",
+  "generated": "2026-12-22T14:25:34.691Z",
   "source": "/workspace/feed_merge/language_lessons.json",
   "note": "",
   "cards": [
@@ -72,6 +72,17 @@
       "joke": "When the Revolution shut the churches, Provence shrank the nativity down until it fit on the kitchen shelf — the original handheld console port.",
       "date": "2026-12-21",
       "language": "French"
+    },
+    {
+      "id": "wotd-latin-magnificat",
+      "group": "Latin",
+      "front": "magnificat",
+      "meaning": "magnifies, praises, glorifies, extols (3rd-person singular present active indicative of magnificō, from magnus 'great' + -ficus 'making')",
+      "pronunciation": "mah-NYEE-fee-kaht (Ecclesiastical Latin IPA /maɲˈɲiː.fi.kat/)",
+      "example": "Magnificat anima mea Dominum. (My soul magnifies the Lord. (Luke 1:46))",
+      "joke": "Most of us spend our lives trying to buff our own stats, and Mary walks into Elizabeth's house three days before Christmas and drops the single hardest humility flex in human history.",
+      "date": "2026-12-22",
+      "language": "Latin"
     }
   ]
 }
