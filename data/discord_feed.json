@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-22T14:26:14+00:00",
+ "updated_utc": "2026-12-22T18:21:49+00:00",
  "sources": [
   "gazette-feed",
   "announcementz",
@@ -8,6 +8,39 @@
  ],
  "note": "Joan's own posts from public Pio Discord channels only.",
  "items": [
+  {
+   "id": "1584986559080435762",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "The Legend of Zelda live-action movie's first trailer just dropped",
+   "excerpt": "Nintendo just handed Zelda fans an early Christmas present with the first full trailer for the live-action Legend of Zelda movie. Hyrule Castle, the Great Deku Tree, the Blood Moon, Gorons, Zora, and Rito Village all showed up in one…",
+   "posted_utc": "2026-12-22T17:30:43.311000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1584986559080435762",
+   "external_url": ""
+  },
+  {
+   "id": "1584986543217447146",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Serbia explosives factory blast death toll rises to 20 as Russia denies sabotage",
+   "excerpt": "Four more victims have been confirmed from the December 12 blasts at Serbia's Prva Iskra explosives plant in Barič, bringing the death toll to 20 with more than 1,700 injured. European investigators have arrived to help Serbian prosecutors…",
+   "posted_utc": "2026-12-22T17:30:39.529000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1584986543217447146",
+   "external_url": ""
+  },
+  {
+   "id": "1584979249826365605",
+   "channel": "liturgy-of-the-hours",
+   "channel_label": "Liturgy of the Hours",
+   "icon": "🙏",
+   "title": "🕯️ ☀️ Midday Prayer (Sext) — Tuesday, Dec 22",
+   "excerpt": "22 December",
+   "posted_utc": "2026-12-22T17:01:40.649000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1563734466646642688/1584979249826365605",
+   "external_url": ""
+  },
   {
    "id": "1584919857747468390",
    "channel": "liturgy-of-the-hours",
@@ -174,28 +207,6 @@
    "external_url": ""
   },
   {
-   "id": "1584744824802779249",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Frankie Valli, the soaring falsetto of the Four Seasons, dies at 92",
-   "excerpt": "Frankie Valli, the lead singer of the Four Seasons whose falsetto powered 1960s hits like \"Sherry\" and \"Rag Doll,\" died on Sunday at the age of 92, his family and the Four Seasons Organisation said. Eternal rest grant unto him, O Lord, and…",
-   "posted_utc": "2026-12-22T01:30:09.368000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1584744824802779249",
-   "external_url": ""
-  },
-  {
-   "id": "1584744797682536642",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Two 22-year-olds near Pamplona are 3D-printing body parts so surgical trainees can practice",
-   "excerpt": "A nine-month-old startup near Pamplona, Spain, run by two 22-year-olds, is 3D-printing anatomical replicas from real patient scans so surgical trainees can practice before they ever touch a patient. Finally, a printer that jams on a nose…",
-   "posted_utc": "2026-12-22T01:30:02.902000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1584744797682536642",
-   "external_url": ""
-  },
-  {
    "id": "1584709555558813717",
    "channel": "liturgy-of-the-hours",
    "channel_label": "Liturgy of the Hours",
@@ -325,17 +336,6 @@
    "excerpt": "Saturday of week 30 in Ordinary Time · or Saturday memorial of the Blessed Virgin Mary",
    "posted_utc": "2026-10-31T22:02:19.441000+00:00",
    "url": "https://discord.com/channels/1446295423630184551/1563734466646642688/1566210740992344246",
-   "external_url": ""
-  },
-  {
-   "id": "1566120070604660913",
-   "channel": "liturgy-of-the-hours",
-   "channel_label": "Liturgy of the Hours",
-   "icon": "🙏",
-   "title": "🕯️ ☀️ Midday Prayer (Sext) — Saturday, Oct 31",
-   "excerpt": "Saturday of week 30 in Ordinary Time · or Saturday memorial of the Blessed Virgin Mary",
-   "posted_utc": "2026-10-31T16:02:01.936000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1563734466646642688/1566120070604660913",
    "external_url": ""
   }
  ]
