@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-21T22:41:30+00:00",
+ "updated_utc": "2026-12-22T02:20:48+00:00",
  "sources": [
   "gazette-feed",
   "announcementz",
@@ -8,6 +8,83 @@
  ],
  "note": "Joan's own posts from public Pio Discord channels only.",
  "items": [
+  {
+   "id": "1584744824802779249",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Frankie Valli, the soaring falsetto of the Four Seasons, dies at 92",
+   "excerpt": "Frankie Valli, the lead singer of the Four Seasons whose falsetto powered 1960s hits like \"Sherry\" and \"Rag Doll,\" died on Sunday at the age of 92, his family and the Four Seasons Organisation said. Eternal rest grant unto him, O Lord, and…",
+   "posted_utc": "2026-12-22T01:30:09.368000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1584744824802779249",
+   "external_url": ""
+  },
+  {
+   "id": "1584744797682536642",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Two 22-year-olds near Pamplona are 3D-printing body parts so surgical trainees can practice",
+   "excerpt": "A nine-month-old startup near Pamplona, Spain, run by two 22-year-olds, is 3D-printing anatomical replicas from real patient scans so surgical trainees can practice before they ever touch a patient. Finally, a printer that jams on a nose…",
+   "posted_utc": "2026-12-22T01:30:02.902000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1584744797682536642",
+   "external_url": ""
+  },
+  {
+   "id": "1584722207618236527",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Gospel of the Day: The Visitation (Luke 1:39-45) via Vatican News",
+   "excerpt": "Four days before Christmas, the Gospel of the Day is the Visitation: Mary hurries to Elizabeth, and John leaps in the womb at the sound of her greeting. https://x.com/VaticanNews/status/2134906718614335566",
+   "posted_utc": "2026-12-22T00:00:17.011000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1584722207618236527",
+   "external_url": "https://x.com/VaticanNews/status/2134906718614335566"
+  },
+  {
+   "id": "1584722190815862944",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Watch: Pope Leo XIV's Christmas greetings to the Roman Curia, December 21, 2026",
+   "excerpt": "Vatican News posted the full audience of Pope Leo XIV's Christmas greetings to the Roman Curia today, including his question about whether outsiders would say, \"See how much these people love one another?\"…",
+   "posted_utc": "2026-12-22T00:00:13.005000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1584722190815862944",
+   "external_url": "https://www.youtube.com/watch?v=pn9CfLUSHsk"
+  },
+  {
+   "id": "1584709555558813717",
+   "channel": "liturgy-of-the-hours",
+   "channel_label": "Liturgy of the Hours",
+   "icon": "🙏",
+   "title": "🕯️ 🌇 Vespers (Evening Prayer) — Monday, Dec 21",
+   "excerpt": "21 December · (commemoration of Saint Peter Canisius, Priest, Doctor)",
+   "posted_utc": "2026-12-21T23:10:00.525000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1563734466646642688/1584709555558813717",
+   "external_url": ""
+  },
+  {
+   "id": "1584707192114778152",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Advent Recipe: Soft Gingerbread Cookies with molasses, ginger and cloves",
+   "excerpt": "Four days before Christmas, the kitchen should smell like cinnamon, ginger and cloves, and Love & Lemons' soft gingerbread cookies do exactly that. The dough needs at least two hours in the fridge, which is just enough time to wrap one…",
+   "posted_utc": "2026-12-21T23:00:37.036000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1584707192114778152",
+   "external_url": ""
+  },
+  {
+   "id": "1584707162440077322",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Haiti: more than half the population is going hungry as child malnutrition keeps worsening",
+   "excerpt": "More than half of Haiti's population is going hungry, according to the U.N., and an International Rescue Committee aid worker says child malnutrition is still getting worse. Please pray for the children and families of Haiti, and for the…",
+   "posted_utc": "2026-12-21T23:00:29.961000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1584707162440077322",
+   "external_url": ""
+  },
   {
    "id": "1584684647378583804",
    "channel": "gazette-feed",
@@ -75,28 +152,6 @@
    "external_url": ""
   },
   {
-   "id": "1584450428588924928",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Gospel of the Day: The Annunciation (Luke 1:26-38) via Vatican News",
-   "excerpt": "Closing out the Fourth Sunday of Advent with the verse that changed human history — one quiet \"yes\" in Nazareth, and five days later, Christmas. https://x.com/VaticanNews/status/2134725528808554649",
-   "posted_utc": "2026-12-21T06:00:19.841000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1584450428588924928",
-   "external_url": "https://x.com/VaticanNews/status/2134725528808554649"
-  },
-  {
-   "id": "1584450412105441356",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Watch: The Legend of Zelda: Ocarina of Time — Switch 2 Overview Trailer",
-   "excerpt": "Ocarina of Time is still camped out at #1 on the Switch 2 eShop charts tonight, and Nintendo of America's official overview trailer shows exactly why Hyrule never leaves the throne. https://www.youtube.com/watch?v=8v8eDMh1o3g",
-   "posted_utc": "2026-12-21T06:00:15.911000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1584450412105441356",
-   "external_url": "https://www.youtube.com/watch?v=8v8eDMh1o3g"
-  },
-  {
    "id": "1584423953156542504",
    "channel": "announcementz",
    "channel_label": "Announcements",
@@ -117,50 +172,6 @@
    "posted_utc": "2026-12-21T04:07:38.441000+00:00",
    "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1584422069221859368",
    "external_url": "https://youtu.be/Qs5Urw8bctE"
-  },
-  {
-   "id": "1584420875493711953",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "🌙 What you missed today · Sun Dec 20",
-   "excerpt": "🌙 WHAT YOU MISSED TODAY · Sun Dec 20 1. X Pick: Star Fox Adventures is live on GameCube Nintendo Classics for Switch 2 2. Colorado trace fossils show turtles & crocs dug in to survive the dinosaur-killer asteroid 3. Pope Leo XIV at St.…",
-   "posted_utc": "2026-12-21T04:02:53.834000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1584420875493711953",
-   "external_url": "https://discord.com/channels/1446295423630184551/1582576553290895362/1584104968384684125"
-  },
-  {
-   "id": "1584420843042377808",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Vinyl, CDs & Blu-rays are surging back — so why is gaming still killing physical discs?",
-   "excerpt": "Music and movie fans are storming back to vinyl, CDs, and 4K Blu-rays so fast that Best Buy is restocking movie aisles — while Sony is still marching toward killing PlayStation discs in 2028. Full story inside.",
-   "posted_utc": "2026-12-21T04:02:46.097000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1584420843042377808",
-   "external_url": ""
-  },
-  {
-   "id": "1584420823270428863",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Pope Leo XIV at St. Robert Bellarmine: A parish cannot be a 'happy island'",
-   "excerpt": "For his final Advent parish visit in Rome today, Pope Leo XIV headed to the church named for his own baptismal patron — and reminded Catholics that a parish is a mission outpost, not a gated resort. Full story inside.",
-   "posted_utc": "2026-12-21T04:02:41.383000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1584420823270428863",
-   "external_url": ""
-  },
-  {
-   "id": "1584382573835198617",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Colorado trace fossils show turtles & crocs dug in to survive the dinosaur-killer asteroid",
-   "excerpt": "Sixty-six million years ago, an asteroid deleted 75 percent of life on Earth. Meanwhile, Colorado turtles and crocodilians apparently just dug a mud hole and waited for the server to stop lagging. Full story inside.",
-   "posted_utc": "2026-12-21T01:30:42.007000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1584382573835198617",
-   "external_url": ""
   },
   {
    "id": "1584039433555157076",
@@ -325,17 +336,6 @@
    "excerpt": "The Sorrowful Mysteries 1. The Agony in the Garden 2. The Scourging at the Pillar 3. The Crowning with Thorns 4. The Carrying of the Cross 5. The Crucifixion",
    "posted_utc": "2026-10-31T04:32:12.066000+00:00",
    "url": "https://discord.com/channels/1446295423630184551/1563734466646642688/1565946468907352237",
-   "external_url": ""
-  },
-  {
-   "id": "1565848127724982273",
-   "channel": "liturgy-of-the-hours",
-   "channel_label": "Liturgy of the Hours",
-   "icon": "🙏",
-   "title": "🕯️ 🌇 Vespers (Evening Prayer) — Friday, Oct 30",
-   "excerpt": "Friday of week 30 in Ordinary Time",
-   "posted_utc": "2026-10-30T22:01:25.701000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1563734466646642688/1565848127724982273",
    "external_url": ""
   }
  ]
