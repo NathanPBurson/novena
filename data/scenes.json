@@ -1861,6 +1861,171 @@
    "callout": "“What is man, that you should praise him?” · 7:17",
    "pop": true,
    "image": "images/scenes/job-7-20.jpg"
+  },
+  {
+   "ref": "job:8",
+   "after": 10,
+   "scene": "Baldad tells Job to inquire of the former generation, for our days on earth are a shadow",
+   "art": [
+    "File:Giulia Lama - Eliphaz, Bildad and Zophar consoling Job 191N10007 B2D4F.jpg"
+   ],
+   "callout": "“our days on earth are like a shadow” · 8:9",
+   "pop": true,
+   "image": "images/scenes/job-8-10.jpg"
+  },
+  {
+   "ref": "job:8",
+   "after": 20,
+   "scene": "The hope of the hypocrite is like a spider’s web, and God will not discard the simple",
+   "art": [
+    "File:Gonzalo Carrasco - Job on the Dunghill - Google Art Project.jpg"
+   ],
+   "callout": "“God will not discard the simple” · 8:20",
+   "pop": true,
+   "image": "images/scenes/job-8-20.jpg"
+  },
+  {
+   "ref": "job:9",
+   "after": 10,
+   "scene": "Job says God alone extends the heavens and walks upon the waves of the sea",
+   "art": [
+    "File:Gustave Moreau-Job et les anges-Cat. 585.jpg"
+   ],
+   "callout": "“He alone extends the heavens” · 9:8",
+   "pop": true,
+   "image": "images/scenes/job-9-10.jpg"
+  },
+  {
+   "ref": "job:9",
+   "after": 20,
+   "scene": "Job says that if he would justify himself, his own mouth would condemn him",
+   "art": [
+    "File:Antonio Zanchi - Naigrywanie się z Hioba.jpg"
+   ],
+   "callout": "“my own mouth will condemn me” · 9:20",
+   "pop": true,
+   "image": "images/scenes/job-9-20.jpg"
+  },
+  {
+   "ref": "job:9",
+   "after": 30,
+   "scene": "Job asks for a mediator who could place a hand between himself and God",
+   "art": [
+    "File:Domenico Piola - Job and His Children - Google Art Project.jpg"
+   ],
+   "callout": "“placing his hand between the two” · 9:33",
+   "pop": true,
+   "image": "images/scenes/job-9-30.jpg"
+  },
+  {
+   "ref": "job:10",
+   "after": 10,
+   "scene": "Job asks God to remember that He fashioned him like clay",
+   "art": [
+    "File:Trionfo di san Giobbe - Reni.jpg"
+   ],
+   "callout": "“you have fashioned me like clay” · 10:9",
+   "pop": true,
+   "image": "images/scenes/job-10-10.jpg"
+  },
+  {
+   "ref": "job:10",
+   "after": 20,
+   "scene": "Job asks for a little space to lament before he goes to the land of darkness",
+   "art": [
+    "File:Jacob Jordaens - Job - 43.418 - Detroit Institute of Arts.jpg"
+   ],
+   "callout": "“so that I may lament my sorrows a little” · 10:20",
+   "pop": true,
+   "image": "images/scenes/job-10-20.jpg"
+  },
+  {
+   "ref": "job:11",
+   "after": 10,
+   "scene": "Zophar asks whether Job can comprehend the footsteps of God",
+   "art": [
+    "File:Eberhard von Wächter Hiob und seine Freunde.jpg"
+   ],
+   "callout": "“will you comprehend the footsteps of God” · 11:7",
+   "pop": true,
+   "image": "images/scenes/job-11-10.jpg"
+  },
+  {
+   "ref": "job:11",
+   "after": 20,
+   "scene": "Zophar promises that misery would be forgotten like waters that have passed",
+   "art": [
+    "File:School of Netherlands (Leiden) - Job and his Comforters, Circa 1530-40, P.1947.LF.227.jpg"
+   ],
+   "callout": "“like waters that have passed by” · 11:16",
+   "pop": true,
+   "image": "images/scenes/job-11-20.jpg"
+  },
+  {
+   "ref": "job:12",
+   "after": 10,
+   "scene": "Job says the soul of every living thing is in the hand of the Lord",
+   "art": [
+    "File:Albrecht Dürer - Job and His Wife - WGA6951.jpg"
+   ],
+   "callout": "“In his hand is the soul of all the living” · 12:10",
+   "pop": true,
+   "image": "images/scenes/job-12-10.jpg"
+  },
+  {
+   "ref": "job:12",
+   "after": 20,
+   "scene": "Job says that with God are wisdom and strength, and that He leads counselors to a foolish end",
+   "art": [
+    "File:Seghersjob.jpg"
+   ],
+   "callout": "“With him is wisdom and strength” · 12:13",
+   "pop": true,
+   "image": "images/scenes/job-12-20.jpg"
+  },
+  {
+   "ref": "job:13",
+   "after": 10,
+   "scene": "Job tells his friends that God has no need of their lie",
+   "art": [
+    "File:Gaspare Traversi - Job mocked by his wife.jpg"
+   ],
+   "callout": "“Does God require your lie?” · 13:7",
+   "pop": true,
+   "image": "images/scenes/job-13-10.jpg"
+  },
+  {
+   "ref": "job:13",
+   "after": 20,
+   "scene": "Job says that if God would kill him, he will still hope in Him",
+   "art": [
+    "File:Folio 82r - Job Mocked by His Friends.jpg"
+   ],
+   "callout": "“if he would kill me, I will hope in him” · 13:15",
+   "pop": true,
+   "image": "images/scenes/job-13-20.jpg"
+  },
+  {
+   "ref": "job:14",
+   "after": 10,
+   "scene": "Job says man comes forth like a flower and is crushed, and asks who can make the unclean clean",
+   "art": [
+    "File:Meynier - Job raillé par sa femme.jpg"
+   ],
+   "callout": "“Who can make him clean” · 14:4",
+   "pop": true,
+   "image": "images/scenes/job-14-10.jpg"
+  },
+  {
+   "ref": "job:14",
+   "after": 20,
+   "scene": "Job waits through the days of his battle until his transformation occurs",
+   "art": [
+    "File:Job Blagoveshenskiy sobor.jpg"
+   ],
+   "callout": "“I wait until my transformation occurs” · 14:14",
+   "pop": true,
+   "image": "images/scenes/job-14-20.jpg"
   }
  ]
 }
