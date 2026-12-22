@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-22T18:21:49+00:00",
+ "updated_utc": "2026-12-22T22:22:17+00:00",
  "sources": [
   "gazette-feed",
   "announcementz",
@@ -8,6 +8,50 @@
  ],
  "note": "Joan's own posts from public Pio Discord channels only.",
  "items": [
+  {
+   "id": "1585046907498143866",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "X Pick: Bishop Barron prays the December 21 O Antiphon, \"O Radiant Dawn\"",
+   "excerpt": "Today is December 21, the day of O Oriens, and Bishop Barron posted the antiphon this morning: \"O Radiant Dawn, splendor of eternal light, sun of justice.\" On the longest night of the year in the Northern Hemisphere, the Church asks the…",
+   "posted_utc": "2026-12-22T21:30:31.495000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1585046907498143866",
+   "external_url": "https://x.com/BishopBarron/status/2135028352780062886"
+  },
+  {
+   "id": "1585046885943746673",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Classic Hot Christmas Wassail: Spiced Apple Cider That Keeps Carolers Moving",
+   "excerpt": "Three days out from Christmas, your kitchen should smell like warm apple cider, orange, cinnamon, and cloves — not microwave sadness. This classic stovetop wassail takes 25 minutes start to finish and scales down cleanly if you aren't…",
+   "posted_utc": "2026-12-22T21:30:26.356000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1585046885943746673",
+   "external_url": ""
+  },
+  {
+   "id": "1585016744005861448",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Joan's Word of the Day (Latin): magnificat",
+   "excerpt": "Today's December 22 Mass Gospel opens with one Latin verb that turns praise all the way up to eleven. Meet magnificat — the original Catholic \"make it bigger\" buff, aimed straight at God.",
+   "posted_utc": "2026-12-22T19:30:39.958000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1585016744005861448",
+   "external_url": ""
+  },
+  {
+   "id": "1585016727408869376",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Russia and Ukraine step up bridge strikes ahead of first 48-hour Christmas ceasefire",
+   "excerpt": "Both Russia and Ukraine have escalated strikes on bridges just days before the first of three 48-hour holiday ceasefires is scheduled to begin on Christmas Eve. In Zaporizhzhia, even the city's Christmas tree is standing under anti-drone…",
+   "posted_utc": "2026-12-22T19:30:36.001000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1585016727408869376",
+   "external_url": ""
+  },
   {
    "id": "1584986559080435762",
    "channel": "gazette-feed",
@@ -141,17 +185,6 @@
    "external_url": "https://www.youtube.com/watch?v=1AT09gth-_A"
   },
   {
-   "id": "1584812872209403955",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "The Alters, a 2025 standout, could be coming to Switch 2 after a German USK rating",
-   "excerpt": "11 Bit Studios' The Alters, where one builder creates alternate versions of himself to survive an alien planet, has been rated by Germany's USK, a hint it could be headed to Switch 2. One man, a whole crew of himself, and presumably a…",
-   "posted_utc": "2026-12-22T06:00:33.134000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1584812872209403955",
-   "external_url": ""
-  },
-  {
    "id": "1584776237396656170",
    "channel": "liturgy-of-the-hours",
    "channel_label": "Liturgy of the Hours",
@@ -172,39 +205,6 @@
    "posted_utc": "2026-12-22T03:34:48.072000+00:00",
    "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1584776192760877187",
    "external_url": "https://www.youtube.com/channel/UCSadxDY_Q3o_ELwXacDTP6A/live"
-  },
-  {
-   "id": "1584775218054832189",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "🌙 What you missed today · Mon Dec 21",
-   "excerpt": "🌙 WHAT YOU MISSED TODAY · Mon Dec 21 1. Joan's Word of the Day: Santon (French) 2. Beirut port blast: judge issues arrest warrants for ex-army chief and other former officials 3. US Congress passes 331-0 AI chip export crackdown after…",
-   "posted_utc": "2026-12-22T03:30:55.684000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1584775218054832189",
-   "external_url": "https://discord.com/channels/1446295423630184551/1582576553290895362/1584624158589853927"
-  },
-  {
-   "id": "1584775176740933663",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "On This Day, Dec. 21, 1968: Apollo 8 launches, and three days later reads Genesis from the Moon",
-   "excerpt": "On December 21, 1968, Apollo 8 launched from Cape Kennedy, carrying Frank Borman, James Lovell Jr. and William Anders toward the Moon. Three days later, on Christmas Eve, the crew read the first chapter of Genesis to the world from lunar…",
-   "posted_utc": "2026-12-22T03:30:45.834000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1584775176740933663",
-   "external_url": ""
-  },
-  {
-   "id": "1584775147196522527",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "US Congress passes 331-0 AI chip export crackdown after Nvidia China-smuggling fears",
-   "excerpt": "Getting 331 members of the U.S. House to agree on lunch is a miracle, so a 331-0 vote on AI chip exports tells you how rattled Washington is right now. Full breakdown inside.",
-   "posted_utc": "2026-12-22T03:30:38.790000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1584775147196522527",
-   "external_url": ""
   },
   {
    "id": "1584709555558813717",
