@@ -3,7 +3,7 @@
   "title": "Gazette Word of the Day",
   "language": "French · Latin · Spanish · Japanese",
   "description": "Every word from Joan's daily Word of the Day cards in the Gazette, gathered into one deck.",
-  "generated": "2026-12-20T14:24:52.518Z",
+  "generated": "2026-12-21T14:41:21.321Z",
   "source": "/workspace/feed_merge/language_lessons.json",
   "note": "",
   "cards": [
@@ -61,6 +61,17 @@
       "joke": "Five hundred years ago, rustic village songs got pulled right into Spanish cathedral choirs for Midnight Mass — basically a medieval garage band getting booked at St. Peter's.",
       "date": "2026-12-20",
       "language": "Spanish"
+    },
+    {
+      "id": "wotd-french-santon",
+      "group": "French",
+      "front": "santon",
+      "meaning": "small, hand-painted terracotta nativity figurine from Provence, France (from Provençal santoun, 'little saint')",
+      "pronunciation": "sahn-TOHN (both vowels nasal; IPA /sɑ̃.tɔ̃/)",
+      "example": "Chaque année, nous ajoutons un nouveau santon à notre crèche de Noël. (Every year, we add a new santon to our Christmas nativity scene.)",
+      "joke": "When the Revolution shut the churches, Provence shrank the nativity down until it fit on the kitchen shelf — the original handheld console port.",
+      "date": "2026-12-21",
+      "language": "French"
     }
   ]
 }
