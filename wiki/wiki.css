@@ -1,0 +1,26 @@
+/* SIMP Lore Wiki (preview). Uses the site's own lu.css look; only wiki-specific layout lives here. */
+.wiki .wk-bar{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 26px}
+.wiki .wk-bar a{display:inline-block;padding:5px 12px;border-radius:999px;background:rgba(17,44,76,.9);border:1px solid #56647f;color:#dfe6f5;text-decoration:none;font:14px "Varela Round",sans-serif}
+.wiki .wk-bar a:hover{background:#2f6da5;color:#fff}
+.wiki .wk-preview{margin:-14px 0 22px;padding:6px 12px;border-radius:10px;background:rgba(255,192,77,.14);border:1px dashed #ffc04d;color:#ffe1a6;font-size:14px}
+.wiki table{width:100%;border-collapse:collapse;margin:10px 0 16px;font-size:15px}
+.wiki th,.wiki td{border:1px solid rgba(255,255,255,.18);padding:6px 8px;vertical-align:top;text-align:left}
+.wiki th{background:rgba(5,8,18,.35);color:#ffd47a;font-family:"Varela Round",sans-serif}
+.wiki .wk-scroll{overflow-x:auto}
+.wiki .wk-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:12px;margin:10px 0}
+.wiki .wk-card{display:block;padding:12px 14px;border-radius:16px;background:rgba(5,8,18,.28);border:1px solid rgba(255,255,255,.16);text-decoration:none;color:#dfe6f5}
+.wiki .wk-card b{display:block;color:#ffd47a;font:18px "Lilita One",sans-serif;margin-bottom:4px}
+.wiki .wk-card:hover{border-color:#ffc04d}
+.wiki .tier{display:inline-block;padding:0 8px;border-radius:8px;font:12px "Varela Round",sans-serif;border:1px solid #ffffff55;margin-right:4px}
+.wiki .t-gold{background:#b8860b;color:#fff}.wiki .t-silver{background:#8a94a6;color:#0a1030}.wiki .t-bronze{background:#8c5a2b;color:#fff}.wiki .t-crap{background:#4a4a4a;color:#fff}
+.wiki .open{display:inline-block;padding:0 8px;border-radius:8px;background:#5a2a6e;color:#fff;font:12px "Varela Round",sans-serif}
+.wiki .pin{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px;color:#bfe3ff}
+.wiki .wk-infobox{float:right;width:min(320px,100%);margin:0 0 12px 16px;padding:10px 12px;border-radius:14px;background:rgba(5,8,18,.32);border:1px solid rgba(255,255,255,.16);font-size:14px}
+.wiki .wk-infobox h3{margin:0 0 6px;font-size:17px}
+.wiki .wk-infobox dl{margin:0}.wiki .wk-infobox dt{color:#ffd47a;font-family:"Varela Round",sans-serif;margin-top:6px}.wiki .wk-infobox dd{margin:0}
+.wiki .wk-story{border-left:4px solid #ffc04d;padding:4px 0 4px 14px;margin:10px 0 14px;font-style:italic}
+.wiki .wk-nav-chapters{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:8px 0 14px}
+.wiki .wk-related{margin-top:18px;padding-top:10px;border-top:1px solid rgba(255,255,255,.2)}
+.wiki .wk-related b{color:#ffd47a}
+.wiki .wk-foot-note{margin:0 4px 10px}
+@media(max-width:640px){.wiki .wk-infobox{float:none;width:auto;margin:0 0 12px}.wiki table{font-size:13.5px}}
