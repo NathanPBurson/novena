@@ -3,7 +3,7 @@
   "title": "Gazette Word of the Day",
   "language": "French · Latin · Spanish · Japanese",
   "description": "Every word from Joan's daily Word of the Day cards in the Gazette, gathered into one deck.",
-  "generated": "2026-12-22T14:25:34.691Z",
+  "generated": "2026-12-23T14:25:29.779Z",
   "source": "/workspace/feed_merge/language_lessons.json",
   "note": "",
   "cards": [
@@ -83,6 +83,17 @@
       "joke": "Most of us spend our lives trying to buff our own stats, and Mary walks into Elizabeth's house three days before Christmas and drops the single hardest humility flex in human history.",
       "date": "2026-12-22",
       "language": "Latin"
+    },
+    {
+      "id": "wotd-spanish-nochebuena",
+      "group": "Spanish",
+      "front": "Nochebuena",
+      "meaning": "Christmas Eve; literally the night of the vigil of Christmas (noche + buena; written with a capital letter)",
+      "pronunciation": "noh-cheh-BWEH-nah",
+      "example": "En Nochebuena, mi familia cena junta y después vamos a la Misa del Gallo. (On Christmas Eve, my family has dinner together and then we go to Midnight Mass.)",
+      "joke": "Midnight Mass starting at midnight is bold scheduling, but honestly, staying up late for the birth of Christ beats staying up late refreshing patch notes.",
+      "date": "2026-12-23",
+      "language": "Spanish"
     }
   ]
 }
