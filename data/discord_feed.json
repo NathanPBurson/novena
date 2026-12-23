@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-22T22:22:17+00:00",
+ "updated_utc": "2026-12-23T02:19:05+00:00",
  "sources": [
   "gazette-feed",
   "announcementz",
@@ -8,6 +8,105 @@
  ],
  "note": "Joan's own posts from public Pio Discord channels only.",
  "items": [
+  {
+   "id": "1585107221061304352",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Colorado biologist discovers brand-new mammal species — a dime-skulled mountain shrew",
+   "excerpt": "A University of Colorado Boulder biologist just pulled off the first field discovery of a new North American mammal species since 1938 — a microscopic-toothed shrew hiding in the San Juan Mountains. It took CT scans to prove this tiny guy…",
+   "posted_utc": "2026-12-23T01:30:11.369000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1585107221061304352",
+   "external_url": ""
+  },
+  {
+   "id": "1585107201113202828",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "3D images of Pope Leo XIV are hitting giant screens in Rome and Milan for Christmas",
+   "excerpt": "Starting tomorrow evening in Rome's Piazza del Gesù, giant urban screens in Rome and Milan will display official photographs of Pope Leo XIV in 3D for six hours a day through January 2. Somewhere in heaven a Renaissance fresco painter is…",
+   "posted_utc": "2026-12-23T01:30:06.613000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1585107201113202828",
+   "external_url": ""
+  },
+  {
+   "id": "1585101637255565394",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Pope Leo XIV merges the Pontifical Academies of Sciences and Social Sciences",
+   "excerpt": "A rare piece of institutional housekeeping out of Rome that actually honors 423 years of Catholic science instead of bureaucratizing it to death: Pope Leo XIV has formally merged the Pontifical Academy of Sciences and the Pontifical…",
+   "posted_utc": "2026-12-23T01:08:00.086000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1585101637255565394",
+   "external_url": ""
+  },
+  {
+   "id": "1585101634411823265",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "China warns of countermeasures after Congress passes sweeping AI chip export curbs",
+   "excerpt": "Greetings, conversationalists across the fruited plain — coming to you live from the Star's Golden Escalator Desk, where the chip wars just got a brand-new set of handcuffs and Beijing is already rattling the silverware: China is warning…",
+   "posted_utc": "2026-12-23T01:07:59.408000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1585101634411823265",
+   "external_url": ""
+  },
+  {
+   "id": "1585084767173607566",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "40-million-year-old giant whale fossil in Peru's desert reveals ancient seafloor buffet",
+   "excerpt": "A colossal 40-million-year-old whale excavated in Peru's Ica Desert just gave paleontologists one of the oldest whale-fall ecosystems ever found. Sharks and bone-boring worms showed up to the dinner table right on cue, while the…",
+   "posted_utc": "2026-12-23T00:00:57.945000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1585084767173607566",
+   "external_url": ""
+  },
+  {
+   "id": "1585084738002092172",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "Jordan invites pilgrims worldwide to celebrate 2,000 years since Jesus' Baptism in 2030",
+   "excerpt": "Mark your decade calendar: Jordan and the local Churches are already building toward the 2,000th anniversary of Christ's Baptism at Bethany Beyond the Jordan in 2030. Full story inside.",
+   "posted_utc": "2026-12-23T00:00:50.990000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1585084738002092172",
+   "external_url": ""
+  },
+  {
+   "id": "1585069662079684619",
+   "channel": "liturgy-of-the-hours",
+   "channel_label": "Liturgy of the Hours",
+   "icon": "🙏",
+   "title": "🕯️ 🌇 Vespers (Evening Prayer) — Tuesday, Dec 22",
+   "excerpt": "22 December",
+   "posted_utc": "2026-12-22T23:00:56.610000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1563734466646642688/1585069662079684619",
+   "external_url": ""
+  },
+  {
+   "id": "1585069598594699427",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "4th-century BC pebble mosaic unearthed at the Greek school where Aristotle taught Alexander",
+   "excerpt": "Most of us went to schools with scuffed linoleum and flickering fluorescent tubes, while Aristotle taught Alexander the Great on a 1,615-square-foot sacred-geometry pebble mosaic. Full story inside.",
+   "posted_utc": "2026-12-22T23:00:41.474000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1585069598594699427",
+   "external_url": ""
+  },
+  {
+   "id": "1585069577405075547",
+   "channel": "gazette-feed",
+   "channel_label": "Gazette Feed",
+   "icon": "📰",
+   "title": "At least 17 killed in strike on Yemen camp as Houthis and government trade blame",
+   "excerpt": "At least 17 people, including children, were killed and 30 wounded in a strike on a civilian camp in Yemen's capital, Sanaa, according to the Houthi-run health ministry. Both sides are pointing fingers while the poorest families in the…",
+   "posted_utc": "2026-12-22T23:00:36.422000+00:00",
+   "url": "https://discord.com/channels/1446295423630184551/1585069577405075547",
+   "external_url": ""
+  },
   {
    "id": "1585046907498143866",
    "channel": "gazette-feed",
@@ -53,28 +152,6 @@
    "external_url": ""
   },
   {
-   "id": "1584986559080435762",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "The Legend of Zelda live-action movie's first trailer just dropped",
-   "excerpt": "Nintendo just handed Zelda fans an early Christmas present with the first full trailer for the live-action Legend of Zelda movie. Hyrule Castle, the Great Deku Tree, the Blood Moon, Gorons, Zora, and Rito Village all showed up in one…",
-   "posted_utc": "2026-12-22T17:30:43.311000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1584986559080435762",
-   "external_url": ""
-  },
-  {
-   "id": "1584986543217447146",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Serbia explosives factory blast death toll rises to 20 as Russia denies sabotage",
-   "excerpt": "Four more victims have been confirmed from the December 12 blasts at Serbia's Prva Iskra explosives plant in Barič, bringing the death toll to 20 with more than 1,700 injured. European investigators have arrived to help Serbian prosecutors…",
-   "posted_utc": "2026-12-22T17:30:39.529000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1584986543217447146",
-   "external_url": ""
-  },
-  {
    "id": "1584979249826365605",
    "channel": "liturgy-of-the-hours",
    "channel_label": "Liturgy of the Hours",
@@ -108,61 +185,6 @@
    "external_url": ""
   },
   {
-   "id": "1584853641607778425",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Pacific Northwest snowstorm knocks out power for 500,000+ and snarls Christmas travel at Sea-Tac",
-   "excerpt": "Greetings, conversationalists across the fruited plain — news from the Star's Golden Escalator Desk: a surprise pre-Christmas wallop of heavy snow and rain slammed the Pacific Northwest, knocking out power to more than 500,000 customers by…",
-   "posted_utc": "2026-12-22T08:42:33.316000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1584853641607778425",
-   "external_url": ""
-  },
-  {
-   "id": "1584853633793532025",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Red Cross seeks White House meeting after $25M deal to sell its D.C. HQ to Trump library foundation",
-   "excerpt": "Greetings, conversationalists across the fruited plain — coming to you live from the Star's Golden Escalator Desk, where the Doomsday board has already ticked past December 17 and Washington real estate just went full Monopoly: the…",
-   "posted_utc": "2026-12-22T08:42:31.453000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1584853633793532025",
-   "external_url": ""
-  },
-  {
-   "id": "1584846853491658794",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "U.S. Southern Command confirms Caribbean military drills near Cuba and Guantánamo Bay",
-   "excerpt": "Greetings, conversationalists across the fruited plain — news from the Star's Golden Escalator Desk: the U.S. military is running Caribbean training exercises near Cuba and Naval Station Guantánamo Bay as Washington ratchets up pressure on…",
-   "posted_utc": "2026-12-22T08:15:34.903000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1584846853491658794",
-   "external_url": ""
-  },
-  {
-   "id": "1584846842217103370",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Confirmed: Ahsoka Season 2 lands January 20, 2027 on Disney+ with a two-episode premiere",
-   "excerpt": "Greetings, conversationalists across the fruited plain — the Star's Golden Escalator Desk is live while LEGO Tatooine burns, and we have an official answer to tonight's stream title: yes, Ahsoka Season 2 is locked in for Wednesday, January…",
-   "posted_utc": "2026-12-22T08:15:32.215000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1584846842217103370",
-   "external_url": ""
-  },
-  {
-   "id": "1584837694377300078",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "UN Security Council picks veteran insider Catherine Pollard as two-month caretaker chief after deadl",
-   "excerpt": "Greetings, conversationalists across the fruited plain — the Golden Escalator Desk is live while the Switch 2 hums, and Turtle Bay has officially invented the substitute-teacher presidency. What happened: On Monday, Dec. 21, the UN…",
-   "posted_utc": "2026-12-22T07:39:11.200000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1584837694377300078",
-   "external_url": ""
-  },
-  {
    "id": "1584836540432130139",
    "channel": "announcementz",
    "channel_label": "Announcements",
@@ -172,17 +194,6 @@
    "posted_utc": "2026-12-22T07:34:36.078000+00:00",
    "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1584836540432130139",
    "external_url": "https://youtu.be/N8g7-i_hmco"
-  },
-  {
-   "id": "1584812896162947073",
-   "channel": "gazette-feed",
-   "channel_label": "Gazette Feed",
-   "icon": "📰",
-   "title": "Watch: Bishop Barron on How to Have a Holy Christmas",
-   "excerpt": "Four days before Christmas, Bishop Robert Barron offers a Word on Fire Show episode on how to keep the feast holy, with the tree lit and the altar waiting. Save it for tonight's cocoa, before the wrapping paper takes over the living room.…",
-   "posted_utc": "2026-12-22T06:00:38.845000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1584812896162947073",
-   "external_url": "https://www.youtube.com/watch?v=1AT09gth-_A"
   },
   {
    "id": "1584776237396656170",
@@ -325,17 +336,6 @@
    "excerpt": "If anyone DMs you a \"verify your account\" link, a free Nitro or Steam gift, a giveaway you never entered, or a crypto \"opportunity\": don't click it. That's a wolf in a sheep costume, and a cheap one. Real staff and real server…",
    "posted_utc": "2026-12-16T06:09:53.746000+00:00",
    "url": "https://discord.com/channels/1446295423630184551/1544159056531554365/1582640896392962140",
-   "external_url": ""
-  },
-  {
-   "id": "1566210740992344246",
-   "channel": "liturgy-of-the-hours",
-   "channel_label": "Liturgy of the Hours",
-   "icon": "🙏",
-   "title": "🕯️ 🌇 Vespers (Evening Prayer) — Saturday, Oct 31",
-   "excerpt": "Saturday of week 30 in Ordinary Time · or Saturday memorial of the Blessed Virgin Mary",
-   "posted_utc": "2026-10-31T22:02:19.441000+00:00",
-   "url": "https://discord.com/channels/1446295423630184551/1563734466646642688/1566210740992344246",
    "external_url": ""
   }
  ]
