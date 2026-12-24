@@ -22,9 +22,15 @@
     "discord": "https://discord.gg/HqXPUEd5JQ",
     "kofi": "https://ko-fi.com/pioslostsheep"
   },
-  "updated": "2026-12-23",
-  "featured": "XDXNAvXL0EY",
+  "updated": "2026-12-24",
+  "featured": "xfUAxV5sAGk",
   "homeShorts": [
+    {
+      "id": "mBpSSS-xz8c",
+      "title": "YGGDRASIL IN THE FIRST CAPTAIN AMERICA MOVIE?! | Avengers: Doomsday Review",
+      "duration": "1:21",
+      "summary": "The Short asks whether Yggdrasil is in the first Captain America movie. The description says Nathan's live review of Avengers: Doomsday explains how Thor reaches Yggdrasil, and how the World Tree can appear before Avengers: Endgame because it exists outside of time next to the TVA."
+    },
     {
       "id": "9fwsFL6Wwzw",
       "title": "WHAT HAPPENED TO \"JOE BIDEN CAP\"?! | Avengers: Doomsday Review",
@@ -54,21 +60,15 @@
       "title": "COME BACK HERE, STAR! Fire Luigi Chases the Runaway Star | Super Mario 3D World",
       "duration": "0:20",
       "summary": "Fire Luigi yells \"Come back here, star!\" as the runaway star heads for the pipe in Super Mario 3D World."
-    },
-    {
-      "id": "oT5uORqGu3E",
-      "title": "CAT LUIGI: The Power-Up Galaxy Never Had",
-      "duration": "0:11",
-      "summary": "Cat Luigi in Super Mario 3D World, a situational power-up, with Pio's live reaction."
     }
   ],
   "streams": [
     {
-      "startUtc": "2026-12-24T02:00:00Z",
-      "label": "Tonight's stream (Wed Dec 23)",
-      "display": "Wednesday night, Dec 23 · 9:00 PM ET · Star Wars: The Skywalker Saga | Pio's Lost Sheep LIVE",
+      "startUtc": "2026-12-25T02:00:00Z",
+      "label": "Tonight's stream (Thu Dec 24)",
+      "display": "Thursday night, Dec 24 · 9:00 PM ET · Christmas Eve Super Mario 3D World! Have We Underrated It? | Pio's Lost Sheep LIVE",
       "title": "Watch live on YouTube",
-      "url": "https://www.youtube.com/watch?v=m9rS-NXYkAg"
+      "url": "https://www.youtube.com/watch?v=MIdKaJNkLzs"
     }
   ]
 }
