@@ -22,9 +22,27 @@
     "discord": "https://discord.gg/HqXPUEd5JQ",
     "kofi": "https://ko-fi.com/pioslostsheep"
   },
-  "updated": "2026-12-24",
-  "featured": "xfUAxV5sAGk",
+  "updated": "2026-12-25",
+  "featured": "fHFJ5EjrvJg",
   "homeShorts": [
+    {
+      "id": "G0FlBnw5XAo",
+      "title": "THE MULTIVERSE SAGA IS A BEAUTIFUL MESS?! | Avengers: Doomsday Review",
+      "duration": "1:06",
+      "summary": "The Short asks whether the Multiverse Saga is a beautiful mess. The description says Nathan calls the MCU's Multiverse Saga a very beautiful mess, and says Dr. Doom's mentality of infinite possibility and zero accountability is the same mindset critics bring to it."
+    },
+    {
+      "id": "RtXWmZ_kSd0",
+      "title": "XENOBLADE 3 IS JUST SECRET WARS?! | Avengers: Doomsday Review",
+      "duration": "1:00",
+      "summary": "The Short asks whether Xenoblade 3 is just Secret Wars. The description says Nathan calls Avengers: Doomsday the kind of cosmic multiverse story he loves in Xenoblade, because Xenoblade 3 is basically Secret Wars."
+    },
+    {
+      "id": "Osh-ENJux58",
+      "title": "THEY FORGOT EVERYTHING SINCE ENDGAME?! | Avengers: Doomsday Review",
+      "duration": "1:16",
+      "summary": "The Short asks whether they forgot everything since Endgame. The description says Nathan walks through Fantastic Four, Shang-Chi, Shuri, Steve, and Thor building off Love and Thunder."
+    },
     {
       "id": "mBpSSS-xz8c",
       "title": "YGGDRASIL IN THE FIRST CAPTAIN AMERICA MOVIE?! | Avengers: Doomsday Review",
@@ -42,33 +60,15 @@
       "title": "DOOMSDAY'S OPENING: MOST EXCITING EVER? | Avengers: Doomsday Review",
       "duration": "0:39",
       "summary": "The Short asks whether Doomsday's opening is the most exciting ever. The description says the movie opens on an incursion, the collision of two Earths."
-    },
-    {
-      "id": "LL5w5kJwBwY",
-      "title": "DOOM'S MOTIVE FIXES ENDGAME'S PLOT HOLE? | Avengers: Doomsday Review",
-      "duration": "2:47",
-      "summary": "The Short asks whether Doctor Doom's motive fixes a plot hole in Endgame, and the description names Steve staying in the past and the experiment that blew up Doom's family."
-    },
-    {
-      "id": "xlaTbyU0aJo",
-      "title": "DOOMSDAY IS JUST ENDGAME'S SEQUEL?! | Avengers: Doomsday Review",
-      "duration": "1:20",
-      "summary": "The Short asks whether Doomsday is just Endgame's sequel. The description says Endgame was a time-travel movie and that Doomsday builds on what that time travel set in motion."
-    },
-    {
-      "id": "21N0C9L65nc",
-      "title": "COME BACK HERE, STAR! Fire Luigi Chases the Runaway Star | Super Mario 3D World",
-      "duration": "0:20",
-      "summary": "Fire Luigi yells \"Come back here, star!\" as the runaway star heads for the pipe in Super Mario 3D World."
     }
   ],
   "streams": [
     {
-      "startUtc": "2026-12-25T02:00:00Z",
-      "label": "Tonight's stream (Thu Dec 24)",
-      "display": "Thursday night, Dec 24 · 9:00 PM ET · Christmas Eve Super Mario 3D World! Have We Underrated It? | Pio's Lost Sheep LIVE",
+      "startUtc": "2026-12-26T02:00:00Z",
+      "label": "Tonight's stream (Fri Dec 25)",
+      "display": "Friday night, Dec 25 · 9:00 PM ET · Super Mario 3D World | Pio's Lost Sheep LIVE",
       "title": "Watch live on YouTube",
-      "url": "https://www.youtube.com/watch?v=MIdKaJNkLzs"
+      "url": "https://www.youtube.com/watch?v=x3WZ1ZNiznI"
     }
   ]
 }
