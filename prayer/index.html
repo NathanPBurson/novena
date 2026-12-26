@@ -20,7 +20,7 @@
 <script src="../js/logic.js"></script>
 <script>
 (function () {
-  var d = NovenaLogic.todayNY(), a = document.getElementById("go"), anchor = "#pray";
+  var d = NovenaLogic.todayNY(), a = document.getElementById("go"), anchor = d>="2026-12-26"?"#surrender":"#pray";
   function set(u) { a.href = u; }
   set("../day/" + d + "/" + anchor);
   fetch("../day/" + d + "/", { method: "HEAD" }).then(function (r) {

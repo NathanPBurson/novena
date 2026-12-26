@@ -57,6 +57,37 @@ const saintsNovenaBox=T=>{const n=T.saintsNovenaDay;if(!SN||!n)return "";const d
   });
   h+=pr("End: Sign of the Cross",P.sign)+`</section>`;
   return h};
+// Nathan, Dec 26 2026 standing layout: Surrender Novena at the top of the daily prayer page; short saint prayers interleaved one per Rosary decade.
+// Past pages (before 2026-12-26) keep Scripture first, Surrender after the Rosary, and the long bottom saints / Dwynwen panels.
+const LAYOUT_FROM="2026-12-26";
+const SAINT_DECADE_IDS=["jude","pio","joan","thomas"];
+const saintsRosaryHead=(T,date)=>{
+  const n=T.saintsNovenaDay;if(!SN||!n||date<LAYOUT_FROM)return "";
+  const day=SN.days[n-1];
+  return `<div class="lu-note saint-decade" id="saints-novena"><div class="lu-tabhead">${esc(SN.shortTitle||SN.title)} &middot; Day ${n} of 9 &middot; ${esc(fmt(date))}</div>`+
+    `<p class="lu-muted">${esc(SN.shortIntro||SN.intro)}</p><p class="lu-muted"><b>Today:</b> ${esc(day.focus)}</p>`+spouseEmphasis(date)+`</div>`};
+const saintDecadeBox=(T,date,i)=>{
+  if(date<LAYOUT_FROM)return "";
+  if(i<4){
+    const n=T.saintsNovenaDay;if(!SN||!n)return "";
+    const nv=SN.novenas.find(x=>x.id===SAINT_DECADE_IDS[i]);if(!nv)return "";
+    const prayers=[].concat(nv.shortPrayer||[]);
+    return `<div class="lu-note saint-decade" data-saint-decade="${i+1}">`+
+      `<h3 class="lu-step" data-saint-novena="${esc(nv.id)}">${esc(nv.title)} &middot; Day ${n} of 9</h3>`+
+      `<p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(nv.intention)}</i></p>`+spouseEmphasis(date)+
+      prs(nv.shortTitle||nv.openingTitle,prayers)+`</div>`;
+  }
+  const n=dwynwenDay(date);if(!DW||!n||date<DWYNWEN_FROM)return "";
+  const day=DW.days[n-1],prayers=[].concat(DW.shortPrayer||DW.prayer);
+  return `<div class="lu-note saint-decade" id="dwynwen-novena" data-saint-decade="5">`+
+    `<div class="lu-tabhead">${esc(DW.title)} &middot; Day ${n} of 9 &middot; ${esc(fmt(date))}</div>`+
+    firstMajorLine(date)+`<p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(DW.intention)}</i></p>`+
+    (DW.intentionSecondary?`<p class="lu-muted">${esc(DW.intentionSecondary)}</p>`:"")+
+    (day&&day.focus?`<p class="lu-muted"><b>Today:</b> ${esc(day.focus)}</p>`:"")+
+    prs(DW.shortPrayerTitle||DW.prayerTitle,prayers)+`</div>`};
+const surrenderBox=(T,active)=>{
+  if(active)return `<section class="lu-panel" id="surrender"><div class="lu-tabhead">Surrender Novena (Don Dolindo Ruotolo) &middot; Day ${T.surrenderDay} of 9</div>`+pr("Day "+T.surrenderDay,C.surrender[T.surrenderDay-1])+pr("Ten times",C.surrenderRefrain)+pr("To Our Lady",C.surrenderMarian)+`</section>`;
+  return `<section class="lu-panel" id="surrender"><div class="lu-tabhead">Surrender Novena</div><p>${T.status==="done"?"The 54 day novena is finished. Deo gratias! You may begin the Surrender Novena again at any time:":""}</p>`+pr("Day 1",C.surrender[0])+pr("Ten times",C.surrenderRefrain)+`</section>`};
 // Nathan (live, Dec 9 2026 ~1:41 AM ET): "going forward add a novena to saint dwynwen as well ..." -> continual 9-day novena, Day 1 = 2026-12-08, own panel after the saints novena; day pages from 2026-12-08 on only.
 // Nathan (live, Dec 9 2026 ~1:46-1:47 AM ET): the overarching intention of everything on the page: headline = the spouse intention; careers = short secondary line. Text lives in data/dwynwen_novena.json (intention, intentionSecondary). Day pages from 2026-12-08 on only.
 // Nathan (live, Dec 9 2026 2:04 AM ET): "the intention i mentioned to put emphasis on include that in all sections mentioning intentions".
@@ -172,7 +203,8 @@ function dayPage(date){
   const onToday=date===L.todayNY();
   // ---- 1. SCRIPTURE FIRST (Nathan, Dec 8 2026): the very first section on the page, before everything else ----
   const scrip=`<section class="lu-panel" id="scripture"><div class="lu-tabhead">Scripture &middot; ${esc(r.name)} ${r.chapter} (CPDV) &middot; ${esc(wk(date))} ${esc(fmt(date))}</div><p class="lu-pager"><a class="lu-btn gold" href="#pray">Rosary prayers &darr;</a></p><p><a class="lu-btn blue" href="${nl.url}" rel="noopener">Read ${esc(r.name)} ${r.chapter} in the NABRE &rarr;</a></p>${nl.note?`<p class="lu-muted">${esc(nl.note)}</p>`:""}<p class="lu-verses">${vh}</p>${rf&&!MI.chapters[r.book+":"+r.chapter]?`<div class="lu-note"><b>Reflection</b><p>${esc(rf.reflection)}</p><ol>${rf.questions.map(q=>"<li>"+esc(q)+"</li>").join("")}</ol></div>`:""}</section>`,miBlock=moreInfo(r.book+":"+r.chapter,r.name,r.chapter);
-  let h=scrip+`<section class="lu-panel lu-title" data-date="${date}"><div class="lu-tabhead">${esc(wk(date))} &middot; ${esc(fmt(date))} <span class="lu-chip" id="today-flag"${onToday?"":" hidden"}>Today</span></div>
+  const newLayout=date>=LAYOUT_FROM;
+  let h=(newLayout?surrenderBox(T,active):"")+scrip+`<section class="lu-panel lu-title" data-date="${date}"><div class="lu-tabhead">${esc(wk(date))} &middot; ${esc(fmt(date))} <span class="lu-chip" id="today-flag"${onToday?"":" hidden"}>Today</span></div>
 <div class="lu-stats">${active?`<div class="lu-stat"><b>Day ${T.day}</b><span>of 54</span><i class="lu-bar"><em style="width:${(T.day/54*100).toFixed(1)}%"></em></i></div><div class="lu-stat"><b>${pet?"Petition":"Thanksgiving"}</b><span>${pet?"Prayer in petition":"Prayer in thanksgiving"}</span></div>`:`<div class="lu-stat"><b>${T.status==="done"?"Novena complete":"Before the novena"}</b><span>${T.status==="done"?"The 54 days ended "+fmt(T.endDate)+". Daily Scripture continues.":"Day 1 is "+fmt(T.startDate)}</span></div>`}
 <div class="lu-stat"><b class="m-${T.mystery}">${MN[T.mystery]}</b><span>Mysteries</span></div><div class="lu-stat"><b>${esc(r.name)} ${r.chapter}</b><span>Today's chapter</span></div></div>
 ${active?`<p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(intention())}</i></p>`+spouseEmphasis(date):""}
@@ -188,17 +220,20 @@ ${active?`<p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(i
   const KP=(date>=KNOTS_INTERLEAVE_FROM)?knotsParts(T):null;
   m.decades.forEach((d,i)=>{const rd=C.mysteryReadings[T.mystery][i];
     if(KP&&i===0)h+=KP.open;
+    if(newLayout&&i===0)h+=saintsRosaryHead(T,date);
     h+=`<h3 class="lu-step" data-step="decade">Decade ${i+1} &middot; ${esc(d.title)}</h3><p class="lu-muted">Fruit: ${esc(d.fruit)} &middot; ${esc(rd.reading)}</p><p>${esc(d.meditation)}</p>`+pr("Our Father",P.ourFather)+hm10+tail+
     (active?`<div class="novena-decade" data-phase="${T.phase}">`+pr(pet?"Binding the bouquet (in Petition)":"Binding the bouquet (in Thanksgiving)",fill(pet?NT.petitionDecade:NT.thanksDecade))+`</div>`:"");
+    if(newLayout)h+=saintDecadeBox(T,date,i);
     if(KP&&i===2)h+=KP.mid;
     if(KP&&i===4)h+=KP.close;});
   h+=`<h3 class="lu-step" data-step="closing">Closing</h3>`+pr("Spiritual Communion",NT.spiritualCommunion)+
    (active?`<div class="novena-closing" data-phase="${T.phase}">`+pr(pet?"Closing Prayer in Petition":"Closing Prayer in Thanksgiving",fill(pet?NT.petitionClosing:NT.thanksClosing))+`</div>`:"")+
    pr("Hail, Holy Queen",P.hailHolyQueen)+pr("Versicle",P.versicle)+pr("Let us pray",P.collect)+(date>="2026-10-24"&&SA?closingPrayers(date):purityBox())+pr("The Sign of the Cross",P.sign)+complineBox(date);
   h+=`<p><a class="lu-btn gold" href="../../novena/#pray">Novena section &raquo;</a></p></section>`;
-  if(active)h+=`<section class="lu-panel" id="surrender"><div class="lu-tabhead">Surrender Novena (Don Dolindo Ruotolo) &middot; Day ${T.surrenderDay} of 9</div>`+pr("Day "+T.surrenderDay,C.surrender[T.surrenderDay-1])+pr("Ten times",C.surrenderRefrain)+pr("To Our Lady",C.surrenderMarian)+`</section>`;
-  else h+=`<section class="lu-panel" id="surrender"><div class="lu-tabhead">Surrender Novena</div><p>${T.status==="done"?"The 54 day novena is finished. Deo gratias! You may begin the Surrender Novena again at any time:":""}</p>`+pr("Day 1",C.surrender[0])+pr("Ten times",C.surrenderRefrain)+`</section>`;
-  h+=(KP?"":knotsBox(T))+saintsNovenaBox(T)+dwynwenBox(T,date);
+  if(!newLayout){
+    h+=surrenderBox(T,active);
+    h+=(KP?"":knotsBox(T))+saintsNovenaBox(T)+dwynwenBox(T,date);
+  }else h+=(KP?"":knotsBox(T));
   // Nathan (live, Dec 9 2026 ~1:17 AM ET): "move our more info on Leviticus 4 up to right below Leviticus 4" -> only the Dec 8 page (Leviticus 4)
   // Nathan (Dec 10 2026 2:31 PM ET): "the trivia at the end needs to go after the reading not after the prayers" -> More Info directly after the Scripture section on every day page (Dec 8 already had it there)
   {const se=h.indexOf("</section>",h.indexOf('<section class="lu-panel" id="scripture">'))+10;h=h.slice(0,se)+miBlock+h.slice(se);}
