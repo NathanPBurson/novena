@@ -22,9 +22,15 @@
     "discord": "https://discord.gg/HqXPUEd5JQ",
     "kofi": "https://ko-fi.com/pioslostsheep"
   },
-  "updated": "2026-12-25",
-  "featured": "fHFJ5EjrvJg",
+  "updated": "2026-12-26",
+  "featured": "x3WZ1ZNiznI",
   "homeShorts": [
+    {
+      "id": "oYKeWphf82E",
+      "title": "DOOMSDAY RE-RELEASE? I BOYCOTTED THAT. | Avengers: Doomsday",
+      "duration": "0:35",
+      "summary": "Nathan loved Avengers: Endgame Encore, but he's boycotting a Doomsday re-release."
+    },
     {
       "id": "G0FlBnw5XAo",
       "title": "THE MULTIVERSE SAGA IS A BEAUTIFUL MESS?! | Avengers: Doomsday Review",
@@ -54,21 +60,15 @@
       "title": "WHAT HAPPENED TO \"JOE BIDEN CAP\"?! | Avengers: Doomsday Review",
       "duration": "0:51",
       "summary": "The Short asks what happened to old Steve, who went back and lived his happy ending with Peggy. The description quotes the review: \"It's selfish, actually.\""
-    },
-    {
-      "id": "JPV1ghjDMfg",
-      "title": "DOOMSDAY'S OPENING: MOST EXCITING EVER? | Avengers: Doomsday Review",
-      "duration": "0:39",
-      "summary": "The Short asks whether Doomsday's opening is the most exciting ever. The description says the movie opens on an incursion, the collision of two Earths."
     }
   ],
   "streams": [
     {
-      "startUtc": "2026-12-26T02:00:00Z",
-      "label": "Tonight's stream (Fri Dec 25)",
-      "display": "Friday night, Dec 25 · 9:00 PM ET · Super Mario 3D World | Pio's Lost Sheep LIVE",
+      "startUtc": "2026-12-27T02:00:00Z",
+      "label": "Tonight's stream (Sat Dec 26)",
+      "display": "Saturday night, Dec 26 · 9:00 PM ET · Super Mario 3D World | Pio's Lost Sheep LIVE",
       "title": "Watch live on YouTube",
-      "url": "https://www.youtube.com/watch?v=x3WZ1ZNiznI"
+      "url": "https://www.youtube.com/watch?v=7AnqV1MgeO8"
     }
   ]
 }
