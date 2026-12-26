@@ -52,6 +52,7 @@ body.lu:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.18
 .lu-prayer ul{margin:.4em 0 .5em 1.25em;padding:0;font:16px/1.7 Georgia,serif}.lu-prayer li{margin:.45em 0}
 .lu-prayer li.knot-today{background:rgba(255,232,180,.6);margin-left:-8px;padding:6px 10px;border-radius:8px}.lu-prayer li.knot-today .lu-chip{margin-right:6px}
 .lu-note{margin-top:12px;padding:10px 16px;border-radius:14px;background:rgba(106,44,140,.35);border:2px solid #b07ad6}
+.saint-decade{margin:12px 0}
 .lu-intent{font-size:18px}.lu-pager{margin-top:12px}
 .lu-list li,.lu-links li{margin:8px 0}.lu-links{list-style:none;padding:0}
 .lu-hero{display:flex;gap:20px;align-items:stretch;flex-wrap:wrap;padding-top:22px}

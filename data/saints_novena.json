@@ -1,8 +1,10 @@
 {
-  "_comment": "Continual nine-night novena to St. Jude Thaddeus, St. Pio of Pietrelcina, St. Joan of Arc, and St. Thomas the Apostle, prayed side by side, in the same way as the Mary, Undoer of Knots novena. Nathan asked Dec 6 2026 that Jude, Pio, and Joan be added to the nightly prayers, and later the same day that St. Thomas be added for all who struggle with faith and doubt. That same evening (Dec 6 2026, 5:47 PM ET) he asked that all of these be kept as permanent devotions, like the Undoer of Knots novena. Day 1 = 2026-12-06, loops every 9 days forever (Dec 14 is the first Day 9; Dec 15 is Day 1 again); null before the start date. days[].date marks the first cycle only, as a reference; the page shows the actual calendar date. Intentions are general and plural, for all of us lost sheep; no private names. St. Jude opening prayer: traditional public-domain form long used on holy cards and in older manuals; the old 'here make your request' line is pointed to the general intention above (a pastoral note, not a change of doctrine). St. Pio opening prayer: 'Stay with me, Lord' (Rimanete con me, Signore), composed by St. Pio of Pietrelcina; English translation in common public devotion, credited to him. St. Joan opening prayer: original to this site, in the traditional style. St. Thomas opening prayer: original to this site, in the traditional style, drawn from John 20:24–29. Closing Our Father, Hail Mary, and Glory Be use the wording already on this site (data/content.json).",
+  "_comment": "Continual nine-night novena to St. Jude Thaddeus, St. Pio of Pietrelcina, St. Joan of Arc, and St. Thomas the Apostle, prayed side by side, in the same way as the Mary, Undoer of Knots novena. Nathan asked Dec 6 2026 that Jude, Pio, and Joan be added to the nightly prayers, and later the same day that St. Thomas be added for all who struggle with faith and doubt. That same evening (Dec 6 2026, 5:47 PM ET) he asked that all of these be kept as permanent devotions, like the Undoer of Knots novena. Day 1 = 2026-12-06, loops every 9 days forever (Dec 14 is the first Day 9; Dec 15 is Day 1 again); null before the start date. days[].date marks the first cycle only, as a reference; the page shows the actual calendar date. Intentions are general and plural, for all of us lost sheep; no private names. St. Jude opening prayer: traditional public-domain form long used on holy cards and in older manuals; the old 'here make your request' line is pointed to the general intention above (a pastoral note, not a change of doctrine). St. Pio opening prayer: 'Stay with me, Lord' (Rimanete con me, Signore), composed by St. Pio of Pietrelcina; English translation in common public devotion, credited to him. St. Joan opening prayer: original to this site, in the traditional style. St. Thomas opening prayer: original to this site, in the traditional style, drawn from John 20:24–29. Closing Our Father, Hail Mary, and Glory Be use the wording already on this site (data/content.json). Nathan, Dec 26 2026 standing layout: from 2026-12-26 the long bottom saints panel is replaced by short pray-aloud prayers (shortPrayer) interleaved one saint per Rosary decade; the 9-day loop and each saint's intention stay. Past pages keep the original opening texts.",
   "startDate": "2026-12-06",
   "title": "Novena to St. Jude, St. Pio, St. Joan of Arc, and St. Thomas",
   "intro": "Starting December 6, 2026, we pray these four novenas side by side, continually, in a nine-night cycle — the same way we pray the novena to Mary, Undoer of Knots. Each night we say one opening prayer to each saint, then an Our Father, Hail Mary, and Glory Be. The intentions are general, for all of us lost sheep.",
+  "shortTitle": "Saint prayers in the Rosary",
+  "shortIntro": "From December 26, 2026, we keep this nine-day cycle, with one short saint prayer after each Rosary decade. The Our Father, Hail Mary, and Glory Be are prayed in the Rosary itself.",
   "intentionNote": "Wherever a prayer leaves a request, we offer the intention named under that saint, for all of us.",
   "days": [
     {
@@ -52,7 +54,11 @@
         "Most holy Apostle, St. Jude, faithful servant and friend of Jesus, the Church honors and invokes you universally as the patron of hopeless cases, of things almost despaired of. Pray for me, I am so helpless and alone. Intercede with God for me that He bring visible and speedy help where help is almost despaired of. Come to my assistance in this great need, that I may receive the consolation and help of heaven in all my necessities, tribulations, and sufferings, particularly — (here we offer the intention above) — and that I may praise God with you and all the elect forever. I promise, O blessed St. Jude, to be ever mindful of this great favor, to always honor you as my special and powerful patron, and to gratefully encourage devotion to you. Amen.",
         "St. Jude, pray for us."
       ],
-      "source": "Traditional prayer to St. Jude Thaddeus, long in public Catholic use. The request line is offered for the general intention named above."
+      "source": "Traditional prayer to St. Jude Thaddeus, long in public Catholic use. The request line is offered for the general intention named above.",
+      "shortTitle": "Prayer to St. Jude",
+      "shortPrayer": [
+        "St. Jude, patron of hopeless causes, pray for us. For all who are despairing or in need of hope, obtain help from the Lord. St. Jude, pray for us. Amen."
+      ]
     },
     {
       "id": "pio",
@@ -77,7 +83,11 @@
         "Stay with me, Lord, for it is You alone I look for, Your Love, Your Grace, Your Will, Your Heart, Your Spirit, because I love You and ask no other reward but to love You more and more.",
         "With a firm love, I will love You with all my heart while on earth and continue to love You perfectly during all eternity. Amen."
       ],
-      "source": "Composed by St. Pio of Pietrelcina (\"Stay with me, Lord\"; Rimanete con me, Signore). English translation in common public devotion."
+      "source": "Composed by St. Pio of Pietrelcina (\"Stay with me, Lord\"; Rimanete con me, Signore). English translation in common public devotion.",
+      "shortTitle": "Prayer to St. Pio",
+      "shortPrayer": [
+        "Stay with us, Lord. St. Pio of Pietrelcina, pray for us: that we may pray, hope, and not worry, and for all who suffer. Amen."
+      ]
     },
     {
       "id": "joan",
@@ -87,7 +97,11 @@
       "opening": [
         "Saint Joan of Arc, faithful servant of God, who listened to the saints and obeyed the Lord even unto death, pray for us. You were courageous without hatred, honest without fear, and loyal to Jesus and His Church. Obtain for us the same courage, honesty, and faithfulness. Help us to do the will of God, to finish the work He has given us, and to trust Him completely. Saint Joan of Arc, pray for us. Amen."
       ],
-      "source": "Original to this site, in the traditional style."
+      "source": "Original to this site, in the traditional style.",
+      "shortTitle": "Prayer to St. Joan of Arc",
+      "shortPrayer": [
+        "St. Joan of Arc, obtain for us courage, honesty, and faithfulness, that we may stand firm without hatred. St. Joan of Arc, pray for us. Amen."
+      ]
     },
     {
       "id": "thomas",
@@ -98,7 +112,11 @@
         "Saint Thomas the Apostle, who doubted and then believed, pray for us. When the risen Lord stood among the Twelve, He said to you, “Put your finger here, and see my hands.” Out of His abundant mercy, may Jesus show us too the wounds of His hands, we who struggle with faith and doubt. Obtain for us a living faith, that we may confess with you, “My Lord and my God.” Blessed are those who have not seen and yet believe. Amen.",
         "St. Thomas, pray for us."
       ],
-      "source": "Original to this site, in the traditional style, drawn from John 20:24–29."
+      "source": "Original to this site, in the traditional style, drawn from John 20:24–29.",
+      "shortTitle": "Prayer to St. Thomas",
+      "shortPrayer": [
+        "St. Thomas the Apostle, who doubted and then believed, pray for all who struggle with faith and doubt. May Jesus show us the wounds of His hands, that we may say with you, \"My Lord and my God.\" St. Thomas, pray for us. Amen."
+      ]
     }
   ],
   "loop": true

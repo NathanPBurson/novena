@@ -5,7 +5,9 @@ var ICON={joyful:"\u2605",sorrowful:"\u271D",glorious:"\u2600",luminous:"\u2726"
 function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function fmt(d){var a=d.split("-");return["January","February","March","April","May","June","July","August","September","October","November","December"][a[1]-1]+" "+(+a[2])+", "+a[0]}
 function getJSON(u){return fetch(u,{cache:"no-cache"}).then(function(r){if(!r.ok)throw Error(u);return r.json()})}
-var KN=null,SN=null;
+var KN=null,SN=null,DW=null;
+var LAYOUT_FROM="2026-12-26";
+var SAINT_DECADE_IDS=["jude","pio","joan","thomas"];
 function knotsFocus(d){if(!KN||!KN.intentions||!KN.intentions.length)return 0;var k=L.diffDays("2026-10-23",d);return ((k%KN.intentions.length)+KN.intentions.length)%KN.intentions.length}
 function knotsIntentionsSec(d){if(!KN||!KN.intentions)return "";var focus=knotsFocus(d|| (T&&T.date));
   var items=KN.intentions.map(function(x,i){return "<li"+(i===focus?' class="knot-today"':'')+">"+(i===focus?"<b>Today: </b>":"")+esc(x)+"</li>"}).join("");
@@ -26,6 +28,23 @@ function saintsNovenaSec(T){var n=T.saintsNovenaDay;if(!SN||!n)return "";var day
       pr("Our Father",P.ourFather)+pr("Hail Mary",P.hailMary)+pr("Glory Be",P.glory);
   });
   return h+pr("End: Sign of the Cross",P.sign)}
+function saintsRosaryHead(T){var n=T.saintsNovenaDay;if(!SN||!n||T.date<LAYOUT_FROM)return "";var day=SN.days[n-1];
+  return '<div class="sec" id="saints-novena">'+esc(SN.shortTitle||SN.title)+' &middot; Day '+n+' of 9 &middot; '+esc(fmt(T.date))+'</div>'+
+    '<p class="muted">'+esc(SN.shortIntro||SN.intro)+'</p><p class="muted"><b>Today:</b> '+esc(day.focus)+'</p>'}
+function saintDecadeSec(T,i){if(T.date<LAYOUT_FROM)return "";
+  function ps(t,xs){return '<div class="prayer"><h4>'+esc(t)+'</h4>'+xs.map(function(x){return '<p>'+esc(x)+'</p>'}).join("")+'</div>'}
+  if(i<4){var n=T.saintsNovenaDay;if(!SN||!n)return "";var nv=null;SN.novenas.forEach(function(x){if(x.id===SAINT_DECADE_IDS[i])nv=x});if(!nv)return "";
+    return '<div class="sec" data-saint-novena="'+esc(nv.id)+'" data-saint-decade="'+(i+1)+'">'+esc(nv.title)+' &middot; Day '+n+' of 9</div>'+
+      '<p><b>Intention:</b> <i>'+esc(nv.intention)+'</i></p>'+ps(nv.shortTitle||nv.openingTitle,[].concat(nv.shortPrayer||[]))}
+  var dn=T.dwynwenDay|| (L.dwynwenDay?L.dwynwenDay(T.date):null);if(!DW||!dn)return "";var day=DW.days[dn-1];
+  return '<div class="sec" id="dwynwen-novena" data-saint-decade="5">'+esc(DW.title)+' &middot; Day '+dn+' of 9 &middot; '+esc(fmt(T.date))+'</div>'+
+    '<p><b>Intention:</b> <i>'+esc(DW.intention)+'</i></p>'+(DW.intentionSecondary?'<p class="muted">'+esc(DW.intentionSecondary)+'</p>':'')+
+    (day&&day.focus?'<p class="muted"><b>Today:</b> '+esc(day.focus)+'</p>':'')+
+    ps(DW.shortPrayerTitle||DW.prayerTitle,[].concat(DW.shortPrayer||DW.prayer))}
+function surrenderSec(T){
+  return '<div class="sec" id="surrender">The Surrender Novena (Don Dolindo Ruotolo) &middot; Day '+T.surrenderDay+' of 9</div>'+
+    pr("Day "+T.surrenderDay,C.surrender[T.surrenderDay-1])+pr("Ten times",C.surrenderRefrain)+pr("To Our Lady",C.surrenderMarian)+'<p class="muted">Servant of God Don Dolindo Ruotolo.</p>'+
+    '<details><summary>All nine days of the Surrender Novena</summary>'+C.surrender.map(function(t,i){return pr("Day "+(i+1),t)}).join("")+'</details>'}
 function pr(t,x){return '<div class="prayer"><h4>'+esc(t)+'</h4><p>'+esc(x)+'</p></div>'}
 function testDate(){var m=location.search.match(/[?&]date=(\d{4}-\d\d-\d\d)/);return m?m[1]:L.todayNY()}
 function imgCheck(el,src,cls,fallback){var i=new Image();i.onload=function(){el.style.backgroundImage="url("+src+")";if(el.id!=="header")el.innerHTML=""};i.onerror=function(){el.classList.add(cls);if(fallback)fallback()};i.src=src}
@@ -71,25 +90,29 @@ function vToday(){
 }
 
 function vPray(){
-  var P=C.prayers,pet=T.phase==="petition",m=myst(),h='<div class="box"><h2>The Rosary Novena &middot; Day '+T.prayerDay+'</h2><p class="muted">'+(pet?"Prayer in petition":"Prayer in thanksgiving")+' &middot; <span class="m-'+T.mystery+'">'+MN[T.mystery]+' Mysteries</span> &middot; Intention: <i>'+esc(intention())+'</i></p>';
+  var P=C.prayers,pet=T.phase==="petition",m=myst(),neu=T.date>=LAYOUT_FROM,h='<div class="box">';
+  if(neu)h+=surrenderSec(T);
+  h+='<h2>The Rosary Novena &middot; Day '+T.prayerDay+'</h2><p class="muted">'+(pet?"Prayer in petition":"Prayer in thanksgiving")+' &middot; <span class="m-'+T.mystery+'">'+MN[T.mystery]+' Mysteries</span> &middot; Intention: <i>'+esc(intention())+'</i></p>';
   h+='<div class="sec">Opening</div>'+pr("The Sign of the Cross",P.sign)+pr("Hail Mary",P.hailMary)+
     pr(pet?"The Petition Prayer":"The Thanksgiving Prayer",[P.mysteries[T.mystery].crown,pet?P.petitionQueen:P.thanksQueen,pet?P.petitionEnd:P.thanksEnd].join("\n\n"))+
     pr("The Apostles\u2019 Creed",P.creed)+pr("Our Father",P.ourFather)+pr("Hail Mary (three times)",P.hailMary)+pr("Glory Be",P.glory)+pr("Fatima Prayer",P.fatima);
   m.decades.forEach(function(d,i){var rd=C.mysteryReadings[T.mystery][i];
+    if(neu&&i===0)h+=saintsRosaryHead(T);
     h+='<div class="sec">Decade '+(i+1)+'</div>'+pr(d.title,d.address+"\n\n"+d.meditation+"\n\nI humbly pray \u2014")+'<p class="muted"><a href="#read/'+rd.book+'/'+rd.chapter+'">'+esc(rd.reading)+'</a></p>'+
     pr("Our Father",P.ourFather)+pr("Hail Mary (ten times)",P.hailMary)+pr("Glory Be",P.glory)+pr("Fatima Prayer",P.fatima)+
-    pr("Bind the decade","I bind these "+P.roses[T.mystery]+" with a petition for the grace of "+d.fruit+", and humbly lay this bouquet at your feet.")});
+    pr("Bind the decade","I bind these "+P.roses[T.mystery]+" with a petition for the grace of "+d.fruit+", and humbly lay this bouquet at your feet.");
+    if(neu)h+=saintDecadeSec(T,i)});
   var hr=+new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",hour:"numeric",hour12:false}).format(new Date());
   h+='<div class="sec">Closing</div>'+pr("Spiritual Communion",P.spiritual)+
     pr(pet?"Prayer in Petition":"Prayer in Thanksgiving",(pet?P.petitionClose:P.thanksClose).replace("(specify request here)",intention()))+
     pr("Hail Mary",P.hailMary)+pr("Hail, Holy Queen",P.hailHolyQueen)+pr("Versicle",P.versicle)+pr("Let us pray",P.collect)+pr("May the divine assistance",P.assistance)+
     pr("For the faithful departed",P.souls)+pr("Blessing",P.blessing.replace("(day/night)",(hr>=17||hr<5)?"night":"day"))+pr(P.michaelTitle,P.michael)+pr(P.memorareTitle,P.memorare);
   h+='<details><summary>'+esc(P.litany[0])+'</summary><p style="white-space:pre-line;font-family:Georgia">'+esc(P.litany.slice(1).join("\n"))+'</p></details>';
-  h+='<div class="sec">Closing &middot; The Surrender Novena (Don Dolindo Ruotolo) &middot; Day '+T.surrenderDay+' of 9</div>'+
+  if(!neu)h+='<div class="sec">Closing &middot; The Surrender Novena (Don Dolindo Ruotolo) &middot; Day '+T.surrenderDay+' of 9</div>'+
     pr("Day "+T.surrenderDay,C.surrender[T.surrenderDay-1])+pr("Ten times",C.surrenderRefrain)+pr("To Our Lady",C.surrenderMarian)+'<p class="muted">Servant of God Don Dolindo Ruotolo.</p>'+
-    '<details><summary>All nine days of the Surrender Novena</summary>'+C.surrender.map(function(t,i){return pr("Day "+(i+1),t)}).join("")+'</details>'+
-    pr("The Sign of the Cross",P.sign)+pr("At the crucifix",P.kiss.replace(/^\*/,""))+
-    knotsIntentionsSec(T.date)+knotsSec(T)+saintsNovenaSec(T)+
+    '<details><summary>All nine days of the Surrender Novena</summary>'+C.surrender.map(function(t,i){return pr("Day "+(i+1),t)}).join("")+'</details>';
+  h+=pr("The Sign of the Cross",P.sign)+pr("At the crucifix",P.kiss.replace(/^\*/,""))+
+    knotsIntentionsSec(T.date)+knotsSec(T)+(neu?"":saintsNovenaSec(T))+
     '<div class="sec">Night Prayer (Compline)</div><details><summary>Full text &middot; public-domain Douay/CPDV</summary>'+window.NovenaCompline.html(CD,"prayer")+'</details>'+
     '<p><a class="gbtn blue" href="https://universalis.com/USA/'+T.date.replace(/-/g,"")+'/compline.htm" rel="noopener">Official modern text on Universalis &raquo;</a></p></div>';
   return h;
@@ -130,8 +153,8 @@ function route(){
   else main.innerHTML=({pray:vPray,days:vDays,feasts:vFeasts}[tab]||vToday)();
   window.scrollTo(0,0);
 }
-Promise.all([getJSON(R+"data/site.json"),getJSON(R+"data/content.json"),getJSON(R+"data/compline.json"),getJSON(R+"data/undoer_knots.json").catch(function(){return null}),getJSON(R+"data/saints_novena.json").catch(function(){return null})]).then(function(a){
-  S=a[0];C=a[1];CD=a[2];KN=a[3];SN=a[4];C.books.forEach(function(b){bookById[b.id]=b});T=L.compute(testDate(),S,C.books);
+Promise.all([getJSON(R+"data/site.json"),getJSON(R+"data/content.json"),getJSON(R+"data/compline.json"),getJSON(R+"data/undoer_knots.json").catch(function(){return null}),getJSON(R+"data/saints_novena.json").catch(function(){return null}),getJSON(R+"data/dwynwen_novena.json").catch(function(){return null})]).then(function(a){
+  S=a[0];C=a[1];CD=a[2];KN=a[3];SN=a[4];DW=a[5];C.books.forEach(function(b){bookById[b.id]=b});T=L.compute(testDate(),S,C.books);
   var ln=S.links||{};if(ln.live)document.getElementById("l-live").href=ln.live;
   document.getElementById("upd").textContent="Updated "+(S.updated||"");
   imgCheck(document.getElementById("header"),R+"images/header.jpg","noimg");
