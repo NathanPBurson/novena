@@ -3,7 +3,7 @@
   "title": "Gazette Word of the Day",
   "language": "French · Latin · Spanish · Japanese",
   "description": "Every word from Joan's daily Word of the Day cards in the Gazette, gathered into one deck.",
-  "generated": "2026-12-23T14:25:29.779Z",
+  "generated": "2026-12-26T14:26:02.278Z",
   "source": "/workspace/feed_merge/language_lessons.json",
   "note": "",
   "cards": [
@@ -94,6 +94,39 @@
       "joke": "Midnight Mass starting at midnight is bold scheduling, but honestly, staying up late for the birth of Christ beats staying up late refreshing patch notes.",
       "date": "2026-12-23",
       "language": "Spanish"
+    },
+    {
+      "id": "wotd-japanese-聖夜-せいや",
+      "group": "Japanese",
+      "front": "聖夜 (せいや)",
+      "meaning": "Christmas Eve; holy night (literally 聖 'holy, saint' + 夜 'night')",
+      "pronunciation": "SAY-yah (long 'eh' sound; Tokyo IPA [se̞ːja̠])",
+      "example": "今夜は聖夜だから、ゲームをセーブして真夜中のミサへ行こう。 (Tonight is Christmas Eve, so let's save the game and head to Midnight Mass.)",
+      "joke": "Every December, JRPGs drop snowy festival quests, and right underneath the tinsel the kanji straight-up says 'saint night' — save at the inn and show up for the real quest.",
+      "date": "2026-12-24",
+      "language": "Japanese"
+    },
+    {
+      "id": "wotd-french-cr-che",
+      "group": "French",
+      "front": "crèche",
+      "meaning": "Nativity scene, manger; also a day nursery for very young children in France (from Old French creche 'manger, feeding trough', cognate with English 'crib')",
+      "pronunciation": "KRESH (French IPA /kʁɛʃ/)",
+      "example": "Sur la place enneigée, toute la famille s'arrête devant la crèche de Noël. (On the snowy square, the whole family stops in front of the Christmas Nativity scene.)",
+      "joke": "Only the French could take the word for the wooden feeding trough in Bethlehem and also slap it on the neighborhood daycare—so yes, in Paris, a toddler literally goes to the crèche with a tiny backpack.",
+      "date": "2026-12-25",
+      "language": "French"
+    },
+    {
+      "id": "wotd-latin-verbum",
+      "group": "Latin",
+      "front": "verbum",
+      "meaning": "word; proverb, saying; (grammar) verb; (plural verba) discourse, or mere/empty words (verba dare = to trick/deceive)",
+      "pronunciation": "VEHR-boom (Ecclesiastical IPA /ˈvɛr.bum/; Classical IPA /ˈwɛr.bũː/)",
+      "example": "In principio erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum. (John 1:1, Vulgate) (In the beginning was the Word, and the Word was with God, and the Word was God.)",
+      "joke": "Verbum is Latin for word, which means 'In principio erat Verbum' is the greatest opening line in history—and 'verba dare' (literally 'to give words') meant 'to con somebody,' proving the Romans already knew about podcast bros.",
+      "date": "2026-12-26",
+      "language": "Latin"
     }
   ]
 }
