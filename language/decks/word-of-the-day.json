@@ -3,7 +3,7 @@
   "title": "Gazette Word of the Day",
   "language": "French · Latin · Spanish · Japanese",
   "description": "Every word from Joan's daily Word of the Day cards in the Gazette, gathered into one deck.",
-  "generated": "2026-12-26T14:26:02.278Z",
+  "generated": "2026-12-27T14:36:17.208Z",
   "source": "/workspace/feed_merge/language_lessons.json",
   "note": "",
   "cards": [
@@ -127,6 +127,17 @@
       "joke": "Verbum is Latin for word, which means 'In principio erat Verbum' is the greatest opening line in history—and 'verba dare' (literally 'to give words') meant 'to con somebody,' proving the Romans already knew about podcast bros.",
       "date": "2026-12-26",
       "language": "Latin"
+    },
+    {
+      "id": "wotd-spanish-familia",
+      "group": "Spanish",
+      "front": "familia",
+      "meaning": "family; a group of people linked by marriage, kinship, living together, or affinity (RAE). Holy Family = Sagrada Familia.",
+      "pronunciation": "fah-MEE-lyah",
+      "example": "La Sagrada Familia es Jesús, María y José. (The Holy Family is Jesus, Mary, and Joseph.)",
+      "joke": "familia is the original party system. Three members, one stable, and nobody filed a seating chart.",
+      "date": "2026-12-27",
+      "language": "Spanish"
     }
   ]
 }
