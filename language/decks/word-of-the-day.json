@@ -3,7 +3,7 @@
   "title": "Gazette Word of the Day",
   "language": "French · Latin · Spanish · Japanese",
   "description": "Every word from Joan's daily Word of the Day cards in the Gazette, gathered into one deck.",
-  "generated": "2026-12-27T14:36:17.208Z",
+  "generated": "2026-12-28T14:41:54.855Z",
   "source": "/workspace/feed_merge/language_lessons.json",
   "note": "",
   "cards": [
@@ -138,6 +138,17 @@
       "joke": "familia is the original party system. Three members, one stable, and nobody filed a seating chart.",
       "date": "2026-12-27",
       "language": "Spanish"
+    },
+    {
+      "id": "wotd-french-r-veillon",
+      "group": "French",
+      "front": "réveillon",
+      "meaning": "the eve of Christmas or New Year's; a festive late meal on Christmas night or New Year's night, and by extension the feast itself (derived from réveiller, to wake)",
+      "pronunciation": "ray-veh-YOHN (French IPA /ʁe.vɛ.jɔ̃/ ~ /ʁe.ve.jɔ̃/)",
+      "example": "Nous faisons le réveillon après la messe de minuit. (We have the réveillon after Midnight Mass.)",
+      "joke": "réveillon is French for scheduling the feast at the hour your pillow files a formal complaint, and then naming the meal after waking up anyway.",
+      "date": "2026-12-28",
+      "language": "French"
     }
   ]
 }
