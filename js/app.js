@@ -26,6 +26,14 @@ function saintsNovenaSec(T){var n=T.saintsNovenaDay;if(!SN||!n)return "";var day
       pr("Our Father",P.ourFather)+pr("Hail Mary",P.hailMary)+pr("Glory Be",P.glory);
   });
   return h+pr("End: Sign of the Cross",P.sign)}
+// Dec 27 2026 (Nathan, 9:07-9:08 PM ET): same streamlined layout as the daily pages from 2026-12-27: short saint intercession inside each Rosary decade
+// (1 St. Joan of Arc and 2 St. Padre Pio, the two main focus saints; 3 St. Dwynwen; 4 St. Patrick; 5 St. Joseph, Guardian of the Holy Family); the trailing saints novena (St. Jude, St. Pio, St. Joan, St. Thomas) is dropped.
+var DS27=[["St. Joan of Arc",1,"Saint Joan of Arc, brave and faithful servant of God, pray for us: obtain for our families courage, honesty, and faithfulness, and help every home stand firm in God's love."],
+ ["St. Padre Pio",1,"Saint Padre Pio, pray for us: teach us to pray, hope, and not worry, and to trust Jesus completely with our marriages, our families, and our work."],
+ ["St. Dwynwen, Patron of Lovers",0,"Saint Dwynwen, patron of true-hearted lovers, pray for us: intercede for new healthy marriages, and for broken marriages and families to be healed and brought back together."],
+ ["St. Patrick",0,"Saint Patrick, pray for us: may Christ be with us, Christ before us, Christ within us, guarding our families and leading every relationship as God wills."],
+ ["St. Joseph, Guardian of the Holy Family",0,"Saint Joseph, guardian of the Holy Family and faithful worker of Nazareth, pray for us: guide our careers and our daily work, so that we may support our families."]];
+function decadeSaint27(i){var x=DS27[i];if(!x||T.date<"2026-12-27")return "";return '<div class="prayer decade-saint" data-decade-saint="'+(i+1)+'"><h4>Decade '+(i+1)+' &middot; '+esc(x[0])+(x[1]?' &middot; Main focus saint':'')+'</h4><p><i>'+esc(x[2])+'</i></p></div>'}
 function pr(t,x){return '<div class="prayer"><h4>'+esc(t)+'</h4><p>'+esc(x)+'</p></div>'}
 function testDate(){var m=location.search.match(/[?&]date=(\d{4}-\d\d-\d\d)/);return m?m[1]:L.todayNY()}
 function imgCheck(el,src,cls,fallback){var i=new Image();i.onload=function(){el.style.backgroundImage="url("+src+")";if(el.id!=="header")el.innerHTML=""};i.onerror=function(){el.classList.add(cls);if(fallback)fallback()};i.src=src}
@@ -78,7 +86,7 @@ function vPray(){
   m.decades.forEach(function(d,i){var rd=C.mysteryReadings[T.mystery][i];
     h+='<div class="sec">Decade '+(i+1)+'</div>'+pr(d.title,d.address+"\n\n"+d.meditation+"\n\nI humbly pray \u2014")+'<p class="muted"><a href="#read/'+rd.book+'/'+rd.chapter+'">'+esc(rd.reading)+'</a></p>'+
     pr("Our Father",P.ourFather)+pr("Hail Mary (ten times)",P.hailMary)+pr("Glory Be",P.glory)+pr("Fatima Prayer",P.fatima)+
-    pr("Bind the decade","I bind these "+P.roses[T.mystery]+" with a petition for the grace of "+d.fruit+", and humbly lay this bouquet at your feet.")});
+    decadeSaint27(i)+pr("Bind the decade","I bind these "+P.roses[T.mystery]+" with a petition for the grace of "+d.fruit+", and humbly lay this bouquet at your feet.")});
   var hr=+new Intl.DateTimeFormat("en-US",{timeZone:"America/New_York",hour:"numeric",hour12:false}).format(new Date());
   h+='<div class="sec">Closing</div>'+pr("Spiritual Communion",P.spiritual)+
     pr(pet?"Prayer in Petition":"Prayer in Thanksgiving",(pet?P.petitionClose:P.thanksClose).replace("(specify request here)",intention()))+
@@ -89,7 +97,7 @@ function vPray(){
     pr("Day "+T.surrenderDay,C.surrender[T.surrenderDay-1])+pr("Ten times",C.surrenderRefrain)+pr("To Our Lady",C.surrenderMarian)+'<p class="muted">Servant of God Don Dolindo Ruotolo.</p>'+
     '<details><summary>All nine days of the Surrender Novena</summary>'+C.surrender.map(function(t,i){return pr("Day "+(i+1),t)}).join("")+'</details>'+
     pr("The Sign of the Cross",P.sign)+pr("At the crucifix",P.kiss.replace(/^\*/,""))+
-    knotsIntentionsSec(T.date)+knotsSec(T)+saintsNovenaSec(T)+
+    knotsIntentionsSec(T.date)+knotsSec(T)+(T.date>="2026-12-27"?"":saintsNovenaSec(T))+
     '<div class="sec">Night Prayer (Compline)</div><details><summary>Full text &middot; public-domain Douay/CPDV</summary>'+window.NovenaCompline.html(CD,"prayer")+'</details>'+
     '<p><a class="gbtn blue" href="https://universalis.com/USA/'+T.date.replace(/-/g,"")+'/compline.htm" rel="noopener">Official modern text on Universalis &raquo;</a></p></div>';
   return h;

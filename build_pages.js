@@ -167,6 +167,31 @@ function shell(title,root,body,extra=""){return `<!DOCTYPE html>
 ${root?`<script src="${root}js/appbar.js?v=${GV}"></script>`:""}<main class="lu-wrap">${body}</main>
 <footer class="lu-foot">Scripture: Catholic Public Domain Version &middot; NABRE links to USCCB.org &middot; Art: public-domain paintings via Wikimedia Commons &middot; Fonts: Nunito, Varela Round, Lilita One (SIL OFL, <a href="${root}fonts/">licenses</a>)<br>Fan-made devotional site; not affiliated with any game or toy company. Ad Jesum per Mariam.</footer><script src="${root}js/share.js?v=8556c4d" defer></script></body></html>
 `}
+// Nathan (phone, Sun Dec 27 2026, 9:07-9:08 PM ET): heavily condense and remove the long trailing saints section, spreading short saint intercessions through the Rosary decades.
+// Drop St. Jude and St. Thomas. Main focus saints: St. Joan of Arc and St. Padre Pio. Also St. Patrick and St. Dwynwen (voice-to-text 'Saint Gwynwyn'). Fifth decade: St. Joseph, Guardian of the Holy Family (today is the feast of the Holy Family; Mary, Undoer of Knots already has her own steps in the Rosary).
+// Intentions centered on the family: new healthy marriages, healing broken marriages (even where reconciliation seems impossible or a bad idea), families back together against divorce, relationships as God wills, love reigning supreme,
+// career guidance so we may support our families, and Jesus with the woman at the well (John 4). Supersedes the R350 trailing four-saint novena block and the trailing St. Dwynwen novena panel. R465 (Dec 26 2026): Surrender Novena at the top. Day pages from 2026-12-27 on; past pages untouched.
+const LAYOUT27_FROM="2026-12-27";
+const DECADE_SAINTS=[
+ {id:"joan",name:"St. Joan of Arc",main:true,prayer:"Saint Joan of Arc, brave and faithful servant of God, pray for us: obtain for our families courage, honesty, and faithfulness, and help every home stand firm in God's love."},
+ {id:"pio",name:"St. Padre Pio",main:true,prayer:"Saint Padre Pio, pray for us: teach us to pray, hope, and not worry, and to trust Jesus completely with our marriages, our families, and our work."},
+ {id:"dwynwen",name:"St. Dwynwen, Patron of Lovers",main:false,prayer:"Saint Dwynwen, patron of true-hearted lovers, pray for us: intercede for new healthy marriages, and for broken marriages and families to be healed and brought back together."},
+ {id:"patrick",name:"St. Patrick",main:false,prayer:"Saint Patrick, pray for us: may Christ be with us, Christ before us, Christ within us, guarding our families and leading every relationship as God wills."},
+ {id:"joseph",name:"St. Joseph, Guardian of the Holy Family",main:false,prayer:"Saint Joseph, guardian of the Holy Family and faithful worker of Nazareth, pray for us: guide our careers and our daily work, so that we may support our families."}];
+const decadeSaintBox=i=>{const x=DECADE_SAINTS[i];if(!x)return "";return '<div class="lu-note decade-saint'+(x.main?" main-saint":"")+'" data-decade-saint="'+x.id+'"'+(x.main?' style="border-color:#f6c42b;background:rgba(246,196,43,.12)"':"")+'><p style="margin:0 0 4px"><span class="lu-chip">Decade '+(i+1)+' &middot; '+esc(x.name)+'</span>'+(x.main?'<span class="lu-chip main-saint-chip" style="background:#f6c42b;color:#0b1a2e;border-color:#ffe28a;font-weight:bold">Main focus saint</span>':"")+'</p><p style="margin:0"><i>'+esc(x.prayer)+'</i></p></div>'};
+const saintsFocusBanner=()=>'<div class="lu-note saints-focus" id="saints-focus" style="border-color:#f6c42b"><p style="margin:0 0 4px"><span class="lu-chip main-saint-chip" style="background:#f6c42b;color:#0b1a2e;border-color:#ffe28a;font-weight:bold">Our main saints</span> <b>St. Joan of Arc</b> and <b>St. Padre Pio</b></p><p class="lu-muted" style="margin:0">Each decade of the Rosary asks one saint&rsquo;s intercession: 1 &middot; St. Joan of Arc &middot; 2 &middot; St. Padre Pio &middot; 3 &middot; St. Dwynwen &middot; 4 &middot; St. Patrick &middot; 5 &middot; St. Joseph, Guardian of the Holy Family.</p></div>';
+const FAMILY_FOCUS={
+ title:"For the Family: Marriages, Homes, and the Work That Supports Them",
+ well:"Lord Jesus, at the well You said to the Samaritan woman, “Whoever shall drink from the water that I will give to him will not thirst for eternity” (John 4:13–14). We live in an age like the woman at the well: people who need to be set free by God’s love. Give us, and all who thirst, Your living water.",
+ items:[
+  "For new healthy marriages to be created and blessed, and for all who are preparing for holy marriage.",
+  "For the healing of broken marriages and families, even where reconciliation seems utterly impossible, or even a bad idea, that God would do what only He can do, as He wills.",
+  "For families to come back together, against the evils of divorce.",
+  "That every relationship may go as God wills and as God wants, and that love may reign supreme.",
+  "For career guidance, wise direction, and steady work for all of us, our guests, and our viewers, so that we may be able to support our families, and for the success and growth of this channel.",
+  "For freedom from all forms of sexual sin, and for healing of the wounds that cause or produce it.",
+  "For all who wonder whether they have heard the voice of God: true clarity, discernment, truth, and peace."]};
+const familyFocusBox=date=>date<LAYOUT27_FROM?"":'<div class="lu-prayer" id="family-focus" style="border-left:5px solid #f6c42b;padding-left:12px"><h4>'+esc(FAMILY_FOCUS.title)+'</h4><p class="well-citation" data-john4="1"><i>'+esc(FAMILY_FOCUS.well)+'</i></p><ul>'+FAMILY_FOCUS.items.map(x=>"<li>"+esc(x)+"</li>").join("")+"</ul></div>";
 function dayPage(date){
   const T=L.compute(date,site,C.books),r=T.reading,b=byId[r.book],P=C.prayers,root="../../";
   const verses=J("bible/cpdv/"+r.book+".json").chapters[r.chapter-1]||[];
@@ -184,7 +209,7 @@ function dayPage(date){
   const onToday=date===L.todayNY();
   // ---- 1. SCRIPTURE FIRST (Nathan, Dec 8 2026): the very first section on the page, before everything else ----
   const scrip=`<section class="lu-panel" id="scripture"><div class="lu-tabhead">Scripture &middot; ${esc(r.name)} ${r.chapter} (CPDV) &middot; ${esc(wk(date))} ${esc(fmt(date))}</div><p class="lu-pager"><a class="lu-btn gold" href="#pray">Rosary prayers &darr;</a></p><p><a class="lu-btn blue" href="${nl.url}" rel="noopener">Read ${esc(r.name)} ${r.chapter} in the NABRE &rarr;</a></p>${nl.note?`<p class="lu-muted">${esc(nl.note)}</p>`:""}<p class="lu-verses">${vh}</p>${rf&&!MI.chapters[r.book+":"+r.chapter]?`<div class="lu-note"><b>Reflection</b><p>${esc(rf.reflection)}</p><ol>${rf.questions.map(q=>"<li>"+esc(q)+"</li>").join("")}</ol></div>`:""}</section>`,miBlock=moreInfo(r.book+":"+r.chapter,r.name,r.chapter);
-  let h=scrip+`<section class="lu-panel lu-title" data-date="${date}"><div class="lu-tabhead">${esc(wk(date))} &middot; ${esc(fmt(date))} <span class="lu-chip" id="today-flag"${onToday?"":" hidden"}>Today</span></div>
+  let h=(date>=LAYOUT27_FROM?surrenderSection(T,active):"")+scrip+`<section class="lu-panel lu-title" data-date="${date}"><div class="lu-tabhead">${esc(wk(date))} &middot; ${esc(fmt(date))} <span class="lu-chip" id="today-flag"${onToday?"":" hidden"}>Today</span></div>
 <div class="lu-stats">${active?`<div class="lu-stat"><b>Day ${T.day}</b><span>of 54</span><i class="lu-bar"><em style="width:${(T.day/54*100).toFixed(1)}%"></em></i></div><div class="lu-stat"><b>${pet?"Petition":"Thanksgiving"}</b><span>${pet?"Prayer in petition":"Prayer in thanksgiving"}</span></div>`:`<div class="lu-stat"><b>${T.status==="done"?"Novena complete":"Before the novena"}</b><span>${T.status==="done"?"The 54 days ended "+fmt(T.endDate)+". Daily Scripture continues.":"Day 1 is "+fmt(T.startDate)}</span></div>`}
 <div class="lu-stat"><b class="m-${T.mystery}">${MN[T.mystery]}</b><span>Mysteries</span></div><div class="lu-stat"><b>${esc(r.name)} ${r.chapter}</b><span>Today's chapter</span></div></div>
 ${active?`<p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(intention())}</i></p>`+spouseEmphasis(date):""}
@@ -195,12 +220,13 @@ ${active?`<p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(i
   h+=`<section class="lu-panel" id="pray"><div class="lu-tabhead">Prayers &middot; The Rosary${active?` Novena &middot; Day ${T.day} &middot; ${pet?"Petition":"Thanksgiving"}`:""}</div>${mainIntentionBox(date)}
 <p class="lu-muted">${active?(pet?"Days 1&ndash;27: prayed in petition.":"Days 28&ndash;54: prayed in thanksgiving.")+` <span class="m-${T.mystery}">${MN[T.mystery]} Mysteries</span>.`:`<span class="m-${T.mystery}">${MN[T.mystery]} Mysteries</span>.`}</p>
 <h3 class="lu-step" data-step="opening">Opening</h3>`.replace('<h3',rosaryArt(date,T.mystery)+'<h3')+pr("The Sign of the Cross",P.sign)+
-   (active?`<div class="novena-offering" data-phase="${T.phase}">`+pr(pet?"Novena Opening Offering (in Petition)":"Novena Opening Offering (in Thanksgiving)",fill(pet?NT.petitionOffering:NT.thanksOffering))+`</div>`:"")+(date>="2026-10-24"?intentionsBox(date):"")+marriageIntentionsBox(date)+knotsIntentionsBox(date)+
+   (active?`<div class="novena-offering" data-phase="${T.phase}">`+pr(pet?"Novena Opening Offering (in Petition)":"Novena Opening Offering (in Thanksgiving)",fill(pet?NT.petitionOffering:NT.thanksOffering))+`</div>`:"")+(date>="2026-10-24"?intentionsBox(date):"")+marriageIntentionsBox(date)+familyFocusBox(date)+knotsIntentionsBox(date)+
    pr("The Apostles\u2019 Creed",P.creed)+pr("Our Father",P.ourFather)+pr("Hail Mary (three times, for faith, hope and charity)",P.hailMary)+tail;
   const KP=(date>=KNOTS_INTERLEAVE_FROM)?knotsParts(T):null;
+  if(date>=LAYOUT27_FROM)h+=saintsFocusBanner();
   m.decades.forEach((d,i)=>{const rd=C.mysteryReadings[T.mystery][i];
     if(KP&&i===0)h+=KP.open;
-    h+=`<h3 class="lu-step" data-step="decade">Decade ${i+1} &middot; ${esc(d.title)}</h3><p class="lu-muted">Fruit: ${esc(d.fruit)} &middot; ${esc(rd.reading)}</p><p>${esc(d.meditation)}</p>`+pr("Our Father",P.ourFather)+hm10+tail+
+    h+=`<h3 class="lu-step" data-step="decade">Decade ${i+1} &middot; ${esc(d.title)}</h3><p class="lu-muted">Fruit: ${esc(d.fruit)} &middot; ${esc(rd.reading)}</p><p>${esc(d.meditation)}</p>`+(date>=LAYOUT27_FROM?decadeSaintBox(i):"")+pr("Our Father",P.ourFather)+hm10+tail+
     (active?`<div class="novena-decade" data-phase="${T.phase}">`+pr(pet?"Binding the bouquet (in Petition)":"Binding the bouquet (in Thanksgiving)",fill(pet?NT.petitionDecade:NT.thanksDecade))+`</div>`:"");
     if(KP&&i===2)h+=KP.mid;
     if(KP&&i===4)h+=KP.close;});
@@ -208,9 +234,9 @@ ${active?`<p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(i
    (active?`<div class="novena-closing" data-phase="${T.phase}">`+pr(pet?"Closing Prayer in Petition":"Closing Prayer in Thanksgiving",fill(pet?NT.petitionClosing:NT.thanksClosing))+`</div>`:"")+
    pr("Hail, Holy Queen",P.hailHolyQueen)+pr("Versicle",P.versicle)+pr("Let us pray",P.collect)+(date>="2026-10-24"&&SA?closingPrayers(date):purityBox())+pr("The Sign of the Cross",P.sign)+complineBox(date);
   h+=`<p><a class="lu-btn gold" href="../../novena/#pray">Novena section &raquo;</a></p></section>`;
-  if(active)h+=`<section class="lu-panel" id="surrender"><div class="lu-tabhead">Surrender Novena (Don Dolindo Ruotolo) &middot; Day ${T.surrenderDay} of 9</div>`+pr("Day "+T.surrenderDay,C.surrender[T.surrenderDay-1])+pr("Ten times",C.surrenderRefrain)+pr("To Our Lady",C.surrenderMarian)+`</section>`;
-  else h+=`<section class="lu-panel" id="surrender"><div class="lu-tabhead">Surrender Novena</div><p>${T.status==="done"?"The 54 day novena is finished. Deo gratias! You may begin the Surrender Novena again at any time:":""}</p>`+pr("Day 1",C.surrender[0])+pr("Ten times",C.surrenderRefrain)+`</section>`;
-  h+=(KP?"":knotsBox(T))+saintsNovenaBox(T)+dwynwenBox(T,date);
+  function surrenderSection(T,active){return active?`<section class="lu-panel" id="surrender"><div class="lu-tabhead">Surrender Novena (Don Dolindo Ruotolo) &middot; Day ${T.surrenderDay} of 9</div>`+pr("Day "+T.surrenderDay,C.surrender[T.surrenderDay-1])+pr("Ten times",C.surrenderRefrain)+pr("To Our Lady",C.surrenderMarian)+`</section>`:`<section class="lu-panel" id="surrender"><div class="lu-tabhead">Surrender Novena</div><p>${T.status==="done"?"The 54 day novena is finished. Deo gratias! You may begin the Surrender Novena again at any time:":""}</p>`+pr("Day 1",C.surrender[0])+pr("Ten times",C.surrenderRefrain)+`</section>`}
+  if(date<LAYOUT27_FROM)h+=surrenderSection(T,active);
+  h+=(KP?"":knotsBox(T))+(date>=LAYOUT27_FROM?"":saintsNovenaBox(T)+dwynwenBox(T,date));
   // Nathan (live, Dec 9 2026 ~1:17 AM ET): "move our more info on Leviticus 4 up to right below Leviticus 4" -> only the Dec 8 page (Leviticus 4)
   // Nathan (Dec 10 2026 2:31 PM ET): "the trivia at the end needs to go after the reading not after the prayers" -> More Info directly after the Scripture section on every day page (Dec 8 already had it there)
   {const se=h.indexOf("</section>",h.indexOf('<section class="lu-panel" id="scripture">'))+10;h=h.slice(0,se)+miBlock+h.slice(se);}
