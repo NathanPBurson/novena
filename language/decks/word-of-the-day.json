@@ -3,7 +3,7 @@
   "title": "Gazette Word of the Day",
   "language": "French · Latin · Spanish · Japanese",
   "description": "Every word from Joan's daily Word of the Day cards in the Gazette, gathered into one deck.",
-  "generated": "2026-12-28T14:41:54.855Z",
+  "generated": "2026-12-30T01:26:05.988Z",
   "source": "/workspace/feed_merge/language_lessons.json",
   "note": "",
   "cards": [
@@ -149,6 +149,17 @@
       "joke": "réveillon is French for scheduling the feast at the hour your pillow files a formal complaint, and then naming the meal after waking up anyway.",
       "date": "2026-12-28",
       "language": "French"
+    },
+    {
+      "id": "wotd-latin-custos",
+      "group": "Latin",
+      "front": "custos",
+      "meaning": "a guard, protector, watchman; a guardian, tutor (third declension noun, masculine or feminine)",
+      "pronunciation": "KOOS-tohs (Classical Latin custōs, genitive custōdis, plural custōdēs)",
+      "example": "Quis custodiet ipsos custodes? (Who will guard the guards themselves? (Juvenal, Satire VI, 347-348))",
+      "joke": "custos is Latin for the one person on the plaza who is not allowed to keep the key he is guarding, which is exactly why Rush wants the job.",
+      "date": "2026-12-29",
+      "language": "Latin"
     }
   ]
 }
