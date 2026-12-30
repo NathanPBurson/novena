@@ -3,7 +3,7 @@
   "title": "Gazette Word of the Day",
   "language": "French · Latin · Spanish · Japanese",
   "description": "Every word from Joan's daily Word of the Day cards in the Gazette, gathered into one deck.",
-  "generated": "2026-12-30T01:26:05.988Z",
+  "generated": "2026-12-30T14:28:15.946Z",
   "source": "/workspace/feed_merge/language_lessons.json",
   "note": "",
   "cards": [
@@ -160,6 +160,17 @@
       "joke": "custos is Latin for the one person on the plaza who is not allowed to keep the key he is guarding, which is exactly why Rush wants the job.",
       "date": "2026-12-29",
       "language": "Latin"
+    },
+    {
+      "id": "wotd-spanish-refugio",
+      "group": "Spanish",
+      "front": "refugio",
+      "meaning": "a refuge or shelter; protection from danger (masculine noun, el refugio; plural los refugios)",
+      "pronunciation": "rreh-foo-hyoh",
+      "example": "Esta sala es un refugio. (This room is a refuge.)",
+      "joke": "Rush announced that he was everyone's refugio while standing on Joan's foot.",
+      "date": "2026-12-30",
+      "language": "Spanish"
     }
   ]
 }
