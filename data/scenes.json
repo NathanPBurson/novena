@@ -2026,6 +2026,222 @@
    "callout": "“I wait until my transformation occurs” · 14:14",
    "pop": true,
    "image": "images/scenes/job-14-20.jpg"
+  },
+  {
+   "ref": "job:15",
+   "after": 10,
+   "scene": "Eliphaz rebukes Job and claims that Job’s own words condemn him",
+   "art": [
+    "File:Job Rebuked by His Friends Butts set.jpg"
+   ],
+   "callout": "“Your own mouth will condemn you” · 15:6",
+   "pillar": true,
+   "image": "images/scenes/job-15-10.jpg",
+   "pop": true
+  },
+  {
+   "ref": "job:15",
+   "after": 20,
+   "scene": "Job’s companions contend with him as Eliphaz appeals to the wisdom of the elders",
+   "art": [
+    "File:Kievskaya psaltir iov 02.jpg"
+   ],
+   "callout": "Listen to me · 15:17",
+   "pillar": true,
+   "image": "images/scenes/job-15-20.jpg",
+   "pop": true
+  },
+  {
+   "ref": "job:15",
+   "after": 30,
+   "scene": "A ruined household recalls the desolate cities and deserted houses Eliphaz describes",
+   "art": [
+    "File:Livre de job 05.jpg"
+   ],
+   "callout": "Ruined houses · 15:28",
+   "pillar": true,
+   "image": "images/scenes/job-15-30.jpg",
+   "pop": true
+  },
+  {
+   "ref": "job:16",
+   "after": 10,
+   "scene": "Job describes his suffering and the reproaches he endures",
+   "art": [
+    "File:Les Épreuves de Job de Jan Mandijn.jpg"
+   ],
+   "callout": "“Aggravating comforters” · 16:2",
+   "pillar": true,
+   "image": "images/scenes/job-16-10.jpg",
+   "pop": true
+  },
+  {
+   "ref": "job:16",
+   "after": 20,
+   "scene": "Job faces his companion while appealing to his witness in heaven",
+   "art": [
+    "File:Μονή Μεγίστης Λαύρας. Κώδικας αρ. Β100. Ερμηνεία στον Ιωβ. 13ος αιώνας.jpg"
+   ],
+   "callout": "“My witness is in heaven” · 16:20",
+   "pillar": true,
+   "image": "images/scenes/job-16-20.jpg",
+   "pop": true
+  },
+  {
+   "ref": "job:17",
+   "after": 10,
+   "scene": "Job asks the Lord to free him and set him beside Him",
+   "art": [
+    "File:Icon of Job (North Russia, 17 c.).jpg"
+   ],
+   "callout": "“Free me, O Lord” · 17:3",
+   "pillar": true,
+   "image": "images/scenes/job-17-10.jpg",
+   "pop": true
+  },
+  {
+   "ref": "job:18",
+   "after": 10,
+   "scene": "Job is confronted with Baldad’s picture of darkness and snares",
+   "art": [
+    "File:Kardos The God-fearing Job.jpg"
+   ],
+   "callout": "“Light will become darkness” · 18:6",
+   "pillar": true,
+   "image": "images/scenes/job-18-10.jpg",
+   "pop": true
+  },
+  {
+   "ref": "job:18",
+   "after": 20,
+   "scene": "Job in the midst of his trials, as Baldad describes the wicked driven into darkness",
+   "art": [
+    "File:SyriacBibleParisFolio46rJob.jpg"
+   ],
+   "callout": "From light into darkness · 18:18",
+   "pillar": true,
+   "image": "images/scenes/job-18-20.jpg",
+   "pop": true
+  },
+  {
+   "ref": "job:19",
+   "after": 10,
+   "scene": "Job sits in suffering and feels that his hope has been taken away like an uprooted tree",
+   "art": [
+    "File:Leopold Layer - Job.jpg"
+   ],
+   "callout": "“Like an uprooted tree” · 19:10",
+   "pillar": true,
+   "image": "images/scenes/job-19-10.jpg",
+   "pop": true
+  },
+  {
+   "ref": "job:19",
+   "after": 20,
+   "scene": "Job laments that his brothers, friends, and household have withdrawn from him",
+   "art": [
+    "File:Job na gnoju (panjska končnica, 1857).jpg"
+   ],
+   "callout": "“My kinsmen have forsaken me” · 19:14",
+   "pillar": true,
+   "image": "images/scenes/job-19-20.jpg",
+   "pop": true
+  },
+  {
+   "ref": "job:20",
+   "after": 10,
+   "scene": "The pride and pleasure of the wicked pass quickly, as in the Gospel parable of the rich man and Lazarus",
+   "art": [
+    "File:Dives and Lazarus - Tilliot Hours (c.1500), f.70v - BL Yates Thompson MS 5.jpg"
+   ],
+   "callout": "“The joy of the hypocrite” · 20:5",
+   "pillar": true,
+   "image": "images/scenes/job-20-10.jpg",
+   "pop": true
+  },
+  {
+   "ref": "job:20",
+   "after": 20,
+   "scene": "The rich man feasts while poor Lazarus waits, echoing Zophar’s warning against stripping the poor",
+   "art": [
+    "File:Parabola di Lazzaro e del ricco Epulone - Fetti.jpg"
+   ],
+   "callout": "He stripped the poor · 20:19",
+   "pillar": true,
+   "image": "images/scenes/job-20-20.jpg",
+   "pop": true
+  },
+  {
+   "ref": "job:21",
+   "after": 10,
+   "scene": "Job asks why the impious live on and grow rich, as the rich man in the Gospel does",
+   "art": [
+    "File:Притча о богатом и Лазаре 17 век.jpg"
+   ],
+   "callout": "“Why then do the impious live” · 21:7",
+   "pillar": true,
+   "image": "images/scenes/job-21-10.jpg",
+   "pop": true
+  },
+  {
+   "ref": "job:21",
+   "after": 20,
+   "scene": "A wealthy household enjoys its feast, while Job insists that earthly goods do not belong to anyone by right",
+   "art": [
+    "File:Gaspar van den Hoecke – Lazarus and the Rich Man's Table.jpg"
+   ],
+   "callout": "“May the counsel of the impious be far from me” · 21:16",
+   "pillar": true,
+   "image": "images/scenes/job-21-20.jpg",
+   "pop": true
+  },
+  {
+   "ref": "job:21",
+   "after": 30,
+   "scene": "The rich man lies dying; Job reminds his friends that the rich and the poor alike sleep in the dust",
+   "art": [
+    "File:Master of James IV of Scotland (Flemish, before 1465 - about 1541) - Deathbed Scene - Google Art Project.jpg"
+   ],
+   "callout": "“They will sleep together in the dust” · 21:26",
+   "pillar": true,
+   "image": "images/scenes/job-21-30.jpg",
+   "pop": true
+  },
+  {
+   "ref": "job:22",
+   "after": 10,
+   "scene": "Poor Lazarus is neglected at the rich man’s house; Eliphaz falsely accuses Job of turning away the needy",
+   "art": [
+    "File:Master of James IV of Scotland (Flemish, before 1465 - about 1541) - The Feast of Dives - Google Art Project.jpg"
+   ],
+   "callout": "Water for the weary · 22:7",
+   "pillar": true,
+   "image": "images/scenes/job-22-10.jpg",
+   "pop": true
+  },
+  {
+   "ref": "job:22",
+   "after": 20,
+   "scene": "The rich man ignores God and the poor, while Eliphaz accuses Job of saying that God takes no notice",
+   "art": [
+    "File:Meister des Codex Aureus Epternacensis 001.jpg"
+   ],
+   "callout": "“What does God know?” · 22:13",
+   "pillar": true,
+   "image": "images/scenes/job-22-20.jpg",
+   "pop": true
+  },
+  {
+   "ref": "job:22",
+   "after": 30,
+   "scene": "Job restored to prosperity: Eliphaz calls Job to return to the Almighty and be at peace",
+   "art": [
+    "File:Job-restored-to-prosperity.jpg"
+   ],
+   "callout": "“Return to the Almighty” · 22:23",
+   "pillar": true,
+   "image": "images/scenes/job-22-30.jpg",
+   "pop": true
   }
  ]
 }
