@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>The Gazette (Pio's Lost Sheep)</title>
+    <link>https://nathanpburson.github.io/novena/gazette/listen.html</link>
+    <description>Audio editions of The Gazette from Pio's Lost Sheep. Stories from Earth-310, with a little prayer and a lot of questionable sheep.</description>
+    <language>en-us</language>
+    <itunes:author>Pio's Lost Sheep</itunes:author>
+    <itunes:summary>Audio editions of The Gazette from Pio's Lost Sheep. Stories from Earth-310, with a little prayer and a lot of questionable sheep.</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <atom:link href="https://nathanpburson.github.io/novena/gazette/feed.xml" rel="self" type="application/rss+xml" />
+    <itunes:image href="https://nathanpburson.github.io/novena/images/channel_avatar.jpg" />
+    <itunes:category>Religion &amp; Spirituality</itunes:category>
+    <image>
+      <url>https://nathanpburson.github.io/novena/images/channel_avatar.jpg</url>
+      <title>The Gazette (Pio's Lost Sheep)</title>
+      <link>https://nathanpburson.github.io/novena/gazette/listen.html</link>
+    </image>
+    <item>
+      <title>Harry #7: The Night He Came for All the Copies</title>
+      <link>https://nathanpburson.github.io/novena/gazette/listen.html#harry-aws-module2-07</link>
+      <description>Harry #7: The Night He Came for All the Copies</description>
+      <pubDate>Wed, 30 Dec 2026 21:13:56 -0500</pubDate>
+      <guid isPermaLink="false">https://nathanpburson.github.io/novena/gazette/audio/harry-aws-module2-07.mp3</guid>
+      <enclosure url="https://nathanpburson.github.io/novena/gazette/audio/harry-aws-module2-07.mp3" length="6131814" type="audio/mpeg" />
+      <itunes:duration>766</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://nathanpburson.github.io/novena/images/channel_avatar.jpg" />
+    </item>
+    <item>
+      <title>Harry #6: The Image That Remembered the Server</title>
+      <link>https://nathanpburson.github.io/novena/gazette/listen.html#harry-aws-module2-06</link>
+      <description>Harry #6: The Image That Remembered the Server</description>
+      <pubDate>Wed, 30 Dec 2026 21:13:10 -0500</pubDate>
+      <guid isPermaLink="false">https://nathanpburson.github.io/novena/gazette/audio/harry-aws-module2-06.mp3</guid>
+      <enclosure url="https://nathanpburson.github.io/novena/gazette/audio/harry-aws-module2-06.mp3" length="6099750" type="audio/mpeg" />
+      <itunes:duration>762</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://nathanpburson.github.io/novena/images/channel_avatar.jpg" />
+    </item>
+    <item>
+      <title>Harry #5: The Line Outside the Backup Door</title>
+      <link>https://nathanpburson.github.io/novena/gazette/listen.html#harry-aws-module2-05</link>
+      <description>Harry #5: The Line Outside the Backup Door</description>
+      <pubDate>Wed, 30 Dec 2026 21:12:30 -0500</pubDate>
+      <guid isPermaLink="false">https://nathanpburson.github.io/novena/gazette/audio/harry-aws-module2-05.mp3</guid>
+      <enclosure url="https://nathanpburson.github.io/novena/gazette/audio/harry-aws-module2-05.mp3" length="4911842" type="audio/mpeg" />
+      <itunes:duration>614</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://nathanpburson.github.io/novena/images/channel_avatar.jpg" />
+    </item>
+    <item>
+      <title>Harry #4: The Bill That Knocked on the Vestry Door</title>
+      <link>https://nathanpburson.github.io/novena/gazette/listen.html#harry-aws-module2-04</link>
+      <description>Harry #4: The Bill That Knocked on the Vestry Door</description>
+      <pubDate>Wed, 30 Dec 2026 21:12:18 -0500</pubDate>
+      <guid isPermaLink="false">https://nathanpburson.github.io/novena/gazette/audio/harry-aws-module2-04.mp3</guid>
+      <enclosure url="https://nathanpburson.github.io/novena/gazette/audio/harry-aws-module2-04.mp3" length="5368234" type="audio/mpeg" />
+      <itunes:duration>671</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://nathanpburson.github.io/novena/images/channel_avatar.jpg" />
+    </item>
+    <item>
+      <title>Harry #3: The Clicks That Would Not Repeat</title>
+      <link>https://nathanpburson.github.io/novena/gazette/listen.html#harry-aws-module2-03</link>
+      <description>Harry #3: The Clicks That Would Not Repeat</description>
+      <pubDate>Wed, 30 Dec 2026 21:10:34 -0500</pubDate>
+      <guid isPermaLink="false">https://nathanpburson.github.io/novena/gazette/audio/harry-aws-module2-03.mp3</guid>
+      <enclosure url="https://nathanpburson.github.io/novena/gazette/audio/harry-aws-module2-03.mp3" length="4930082" type="audio/mpeg" />
+      <itunes:duration>616</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://nathanpburson.github.io/novena/images/channel_avatar.jpg" />
+    </item>
+    <item>
+      <title>Harry #2: The Server That Wore the Wrong Size</title>
+      <link>https://nathanpburson.github.io/novena/gazette/listen.html#harry-aws-module2-02</link>
+      <description>Harry #2: The Server That Wore the Wrong Size</description>
+      <pubDate>Wed, 30 Dec 2026 21:09:57 -0500</pubDate>
+      <guid isPermaLink="false">https://nathanpburson.github.io/novena/gazette/audio/harry-aws-module2-02.mp3</guid>
+      <enclosure url="https://nathanpburson.github.io/novena/gazette/audio/harry-aws-module2-02.mp3" length="5284901" type="audio/mpeg" />
+      <itunes:duration>661</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://nathanpburson.github.io/novena/images/channel_avatar.jpg" />
+    </item>
+    <item>
+      <title>Harry #1: The Backup Server Behind Five Doors</title>
+      <link>https://nathanpburson.github.io/novena/gazette/listen.html#harry-aws-module2-01</link>
+      <description>Harry #1: The Backup Server Behind Five Doors</description>
+      <pubDate>Wed, 30 Dec 2026 21:09:39 -0500</pubDate>
+      <guid isPermaLink="false">https://nathanpburson.github.io/novena/gazette/audio/harry-aws-module2-01.mp3</guid>
+      <enclosure url="https://nathanpburson.github.io/novena/gazette/audio/harry-aws-module2-01.mp3" length="7135781" type="audio/mpeg" />
+      <itunes:duration>892</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://nathanpburson.github.io/novena/images/channel_avatar.jpg" />
+    </item>
+  </channel>
+</rss>

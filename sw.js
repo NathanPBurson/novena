@@ -29,5 +29,6 @@ function offline(r,u){return caches.match(r,{ignoreSearch:true}).then(function(m
 self.addEventListener("fetch",function(e){var r=e.request,u=new URL(r.url);
  if(r.method!=="GET"||u.origin!==self.location.origin||PRIVATE.test(u.pathname)||SKIP.test(u.pathname))return;
  if(u.pathname.indexOf(new URL("./",self.location).pathname)!==0)return;
+ if(u.pathname.indexOf(new URL("gazette/",self.location).pathname)===0||r.headers.has("range"))return; // Native audio streaming and seeking
  e.respondWith(fetch(r).then(function(res){if(res&&res.ok&&res.type==="basic"){var cp=res.clone();caches.open(V).then(function(c){c.put(r,cp)})}return res}).catch(function(){return offline(r,u)}));
 });
