@@ -3,7 +3,7 @@
   "title": "Gazette Word of the Day",
   "language": "French · Latin · Spanish · Japanese",
   "description": "Every word from Joan's daily Word of the Day cards in the Gazette, gathered into one deck.",
-  "generated": "2026-12-30T14:28:15.946Z",
+  "generated": "2026-12-31T14:44:08.942Z",
   "source": "/workspace/feed_merge/language_lessons.json",
   "note": "",
   "cards": [
@@ -171,6 +171,17 @@
       "joke": "Rush announced that he was everyone's refugio while standing on Joan's foot.",
       "date": "2026-12-30",
       "language": "Spanish"
+    },
+    {
+      "id": "wotd-japanese-大晦日-おおみそか",
+      "group": "Japanese",
+      "front": "大晦日 (おおみそか)",
+      "meaning": "the last day of the year; New Year's Eve (from 大, ō, 'great' + misoka, the last day of a lunar month)",
+      "pronunciation": "ōmisoka: oh-oh-mee-soh-kah (five beats; hold the first o)",
+      "example": "今日は大晦日です。 (Kyō wa ōmisoka desu.) (Today is New Year's Eve.)",
+      "joke": "Rush Limbot tried to declare the year over before lunch; the pigeon kept the calendar open until midnight.",
+      "date": "2026-12-31",
+      "language": "Japanese"
     }
   ]
 }

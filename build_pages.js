@@ -25,22 +25,27 @@ const LIT=fs.existsSync(path.join(R,"data/liturgy.json"))?J("data/liturgy.json")
 const liturgyBox=d=>{const x=LIT[d];if(!x)return "";return '<div class="lu-note" id="liturgy"><h4>'+esc(x.name)+'</h4><p class="lu-muted">'+esc(x.note)+'</p><ul>'+x.readings.map(r=>'<li><b>'+esc(r.label)+':</b> '+esc(r.ref)+'</li>').join("")+'</ul><p><a href="'+esc(x.url)+'" rel="noopener">Read the Mass readings on USCCB &rarr;</a></p></div>'};
 const pr=(t,x)=>`<div class="lu-prayer"><h4>${esc(t)}</h4><p>${esc(x)}</p></div>`;
 const KN=fs.existsSync(path.join(R,"data/undoer_knots.json"))?J("data/undoer_knots.json"):null;
+// Dec 31 2026: second, equally presented Undoer of Knots intention. Earlier day pages retain their content.
+const knotsFor=d=>{if(!KN||!KN.expandedIntentionsFrom||!d||d>=KN.expandedIntentionsFrom)return KN;const o=KN.beforeExpansion;
+ return {...KN,intentionNote:o.intentionNote,intentionsOpening:o.intentionsOpening,intentions:KN.intentions.filter(x=>x!==KN.workStudyIntention),
+ shortPrayer:KN.shortPrayer.map((x,i)=>i===1?o.shortPrayer:x),workStudyIntention:null,saintsIntercessions:null}};
+const saintsLine=key=>`<p class="saints-intercession" data-saints-intercession="${key}">${KN.prayerPageSaints[key].map(esc).join(" ")}</p>`;
 const prs=(t,xs)=>`<div class="lu-prayer"><h4>${esc(t)}</h4>${xs.map(x=>"<p>"+esc(x)+"</p>").join("")}</div>`;
-const knotsFocus=d=>{if(!KN||!KN.intentions||!KN.intentions.length)return 0;const k=L.diffDays("2026-10-23",d);return ((k%KN.intentions.length)+KN.intentions.length)%KN.intentions.length};
-const knotsIntentionsBox=d=>{if(!KN||!KN.intentions)return "";const focus=knotsFocus(d);
+const knotsFocus=d=>{const KN=knotsFor(d);if(!KN||!KN.intentions||!KN.intentions.length)return 0;const k=L.diffDays("2026-10-23",d);return ((k%KN.intentions.length)+KN.intentions.length)%KN.intentions.length};
+const knotsIntentionsBox=d=>{const KN=knotsFor(d);if(!KN||!KN.intentions)return "";const focus=knotsFocus(d);
   const items=KN.intentions.map((x,i)=>`<li${i===focus?' class="knot-today"':""}>${i===focus?'<span class="lu-chip">Today</span> ':""}${esc(x)}</li>`).join("");
   return `<div class="lu-prayer" id="knots-intentions"><h4>${esc(KN.intentionsTitle)}</h4><p>${esc(KN.intentionsOpening)}</p><p class="lu-muted">${esc(KN.focusNote)}</p><ul>${items}</ul>`+spouseEmphasis(d)+
-    `<h4>${esc(KN.shortPrayerTitle)}</h4>${[].concat(KN.shortPrayer).map(x=>"<p>"+esc(x)+"</p>").join("")}`+(KN.shortPrayerNote?`<p class="lu-muted">${esc(KN.shortPrayerNote)}</p>`:"")+`</div>`};
-const knotsBox=T=>{const n=T.knotsDay;if(!KN||!n)return "";return `<section class="lu-panel" id="undoer-knots"><div class="lu-tabhead">${esc(KN.title)} &middot; Day ${n} of 9</div>`+
-  `<p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(KN.intention)}</i></p><p class="lu-muted">${esc(KN.intentionNote)}</p>`+
+    `${KN.saintsIntercessions?KN.saintsIntercessions.map(x=>'<p class="saints-intercession" data-saints-intercession="knots">'+esc(x)+'</p>').join(''):''}<h4>${esc(KN.shortPrayerTitle)}</h4>${[].concat(KN.shortPrayer).map(x=>"<p>"+esc(x)+"</p>").join("")}`+(KN.shortPrayerNote?`<p class="lu-muted">${esc(KN.shortPrayerNote)}</p>`:"")+`</div>`};
+const knotsBox=T=>{const KN=knotsFor(T.date),n=T.knotsDay;if(!KN||!n)return "";return `<section class="lu-panel" id="undoer-knots"><div class="lu-tabhead">${esc(KN.title)} &middot; Day ${n} of 9</div>`+
+  `<p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(KN.intention)}</i></p>${KN.workStudyIntention?'<p class="lu-intent"><span class="lu-chip">Intention</span> <i>'+esc(KN.workStudyIntention)+'</i></p>':''}<p class="lu-muted">${esc(KN.intentionNote)}</p>`+
   pr("Begin: Sign of the Cross",KN.sign)+pr("Act of Contrition",KN.contrition)+`<p class="lu-muted">${esc(KN.rosaryNote)}</p>`+
   prs("Meditation for Day "+n,KN.days[n-1])+prs(KN.closingTitle,KN.closing)+pr("End: Sign of the Cross",KN.sign)+`</section>`};
 // Nathan (live, Dec 9 2026 ~1:40 AM ET): "shouldn't those prayers be before our first three mysteries, then after our third mystery and then after a fifth"
 // -> Mary, Undoer of Knots novena, split by its own steps (data/undoer_knots.json "steps"): Sign of the Cross + Act of Contrition before Decade 1;
 //    meditation for the day after Decade 3; closing Prayer to Mary, Undoer of Knots after Decade 5. Same text, moved only. Current + future day pages (>= 2026-12-08).
 const KNOTS_INTERLEAVE_FROM="2026-12-08";
-const knotsParts=T=>{const n=T.knotsDay;if(!KN||!n)return null;
-  const head=`<div class="lu-tabhead">${esc(KN.title)} &middot; Day ${n} of 9</div>`+`<p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(KN.intention)}</i></p><p class="lu-muted">${esc(KN.intentionNote)}</p>`+spouseEmphasis(T.date);
+const knotsParts=T=>{const KN=knotsFor(T.date),n=T.knotsDay;if(!KN||!n)return null;
+  const head=`<div class="lu-tabhead">${esc(KN.title)} &middot; Day ${n} of 9</div>`+`<p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(KN.intention)}</i></p>${KN.workStudyIntention?'<p class="lu-intent"><span class="lu-chip">Intention</span> <i>'+esc(KN.workStudyIntention)+'</i></p>':''}<p class="lu-muted">${esc(KN.intentionNote)}</p>`+spouseEmphasis(T.date);
   return {
     open:`<div class="lu-note knots-part" id="undoer-knots" data-knots-part="before-decade-1">`+head+pr("Begin: Sign of the Cross",KN.sign)+pr("Act of Contrition",KN.contrition)+`<p class="lu-muted">${esc(KN.rosaryNote)}</p></div>`,
     mid:`<div class="lu-note knots-part" data-knots-part="after-decade-3">`+prs("Meditation for Day "+n,KN.days[n-1])+`</div>`,
@@ -235,14 +240,14 @@ ${active?`<p class="lu-intent"><span class="lu-chip">Intention</span> <i>${esc(i
     if(KP&&i===4)h+=KP.close;});
   h+=`<h3 class="lu-step" data-step="closing">Closing</h3>`+pr("Spiritual Communion",NT.spiritualCommunion)+
    (active?`<div class="novena-closing" data-phase="${T.phase}">`+pr(pet?"Closing Prayer in Petition":"Closing Prayer in Thanksgiving",fill(pet?NT.petitionClosing:NT.thanksClosing))+`</div>`:"")+
-   pr("Hail, Holy Queen",P.hailHolyQueen)+pr("Versicle",P.versicle)+pr("Let us pray",P.collect)+(date>="2026-10-24"&&SA?closingPrayers(date):purityBox())+pr("The Sign of the Cross",P.sign)+complineBox(date);
+   pr("Hail, Holy Queen",P.hailHolyQueen)+pr("Versicle",P.versicle)+pr("Let us pray",P.collect)+(date>="2026-10-24"&&SA?closingPrayers(date):purityBox())+pr("The Sign of the Cross",P.sign)+(date>="2026-12-31"?saintsLine("night"):"")+complineBox(date);
   h+=`<p><a class="lu-btn gold" href="../../novena/#pray">Novena section &raquo;</a></p></section>`;
-  function surrenderSection(T,active){return active?`<section class="lu-panel" id="surrender"><div class="lu-tabhead">Surrender Novena (Don Dolindo Ruotolo) &middot; Day ${T.surrenderDay} of 9</div>`+pr("Day "+T.surrenderDay,C.surrender[T.surrenderDay-1])+pr("Ten times",C.surrenderRefrain)+pr("To Our Lady",C.surrenderMarian)+`</section>`:`<section class="lu-panel" id="surrender"><div class="lu-tabhead">Surrender Novena</div><p>${T.status==="done"?"The 54 day novena is finished. Deo gratias! You may begin the Surrender Novena again at any time:":""}</p>`+pr("Day 1",C.surrender[0])+pr("Ten times",C.surrenderRefrain)+`</section>`}
+  function surrenderSection(T,active){return active?`<section class="lu-panel" id="surrender"><div class="lu-tabhead">Surrender Novena (Don Dolindo Ruotolo) &middot; Day ${T.surrenderDay} of 9</div>`+pr("Day "+T.surrenderDay,C.surrender[T.surrenderDay-1])+pr("Ten times",C.surrenderRefrain)+pr("To Our Lady",C.surrenderMarian)+(T.date>="2026-12-31"?saintsLine("surrender"):"")+`</section>`:`<section class="lu-panel" id="surrender"><div class="lu-tabhead">Surrender Novena</div><p>${T.status==="done"?"The 54 day novena is finished. Deo gratias! You may begin the Surrender Novena again at any time:":""}</p>`+pr("Day 1",C.surrender[0])+pr("Ten times",C.surrenderRefrain)+(T.date>="2026-12-31"?saintsLine("surrender"):"")+`</section>`}
   if(date<LAYOUT27_FROM)h+=surrenderSection(T,active);
   h+=(KP?"":knotsBox(T))+(date>=LAYOUT27_FROM?"":saintsNovenaBox(T)+dwynwenBox(T,date));
   // Nathan (live, Dec 9 2026 ~1:17 AM ET): "move our more info on Leviticus 4 up to right below Leviticus 4" -> only the Dec 8 page (Leviticus 4)
   // Nathan (Dec 10 2026 2:31 PM ET): "the trivia at the end needs to go after the reading not after the prayers" -> More Info directly after the Scripture section on every day page (Dec 8 already had it there)
-  {const se=h.indexOf("</section>",h.indexOf('<section class="lu-panel" id="scripture">'))+10;h=h.slice(0,se)+miBlock+h.slice(se);}
+  {const se=h.indexOf("</section>",h.indexOf('<section class="lu-panel" id="scripture">'))+10;h=h.slice(0,se-10)+(date>="2026-12-31"?saintsLine("scripture"):"")+"</section>"+miBlock+h.slice(se);}
   h+=`<script src="${root}js/logic.js?v=${GV}"></script><script>(function(){var p=document.querySelector("main [data-date]"),f=document.getElementById("today-flag");if(!p||!f||!window.NovenaLogic)return;if(p.getAttribute("data-date")===NovenaLogic.todayNY())f.removeAttribute("hidden");else f.setAttribute("hidden","");})();</script>`;
   return shell(`${fmt(date)} · ${r.name} ${r.chapter} · Pio's Lost Sheep`,root,h).replace(`og:url" content="${OG_BASE}day/"`,`og:url" content="${OG_BASE}day/${date}/"`);
 }
@@ -261,7 +266,7 @@ fs.writeFileSync(path.join(R,"day","index.html"),shell("Daily Pages · Pio's Los
 const sec=h=>`<section class="hrs-hour" id="hour-${h.k}"><h2>${esc(h.label)}</h2><iframe class="hrs-frame" id="hrs-frame-${h.k}" title="${esc(h.label)} from Universalis" loading="lazy" referrerpolicy="no-referrer" width="100%"></iframe><p class="lu-muted"><a id="hrs-open-${h.k}" data-hour="${h.k}" href="https://universalis.com/usa/${h.k}.htm" rel="noopener">Open ${esc(h.label)} on Universalis &rarr;</a></p></section>`;
 fs.mkdirSync(path.join(R,"hours"),{recursive:true});
 fs.writeFileSync(path.join(R,"hours","index.html"),shell("Liturgy of the Hours · Pio's Lost Sheep","../",`<section class="lu-panel" id="hrs-app"><div class="lu-tabhead">Liturgy of the Hours &middot; <span id="hrs-date">today</span></div>
-<p>Pray the Church's daily prayer right here: scroll down through the Office of Readings, Morning Prayer, Midday Prayer, Evening Prayer and Night Prayer. It follows the date (New York time) and changes every day.</p>
+<p>Pray the Church's daily prayer right here: scroll down through the Office of Readings, Morning Prayer, Midday Prayer, Evening Prayer and Night Prayer. It follows the date (New York time) and changes every day.</p>${saintsLine("hours")}
 <div class="hrs-row" id="hrs-datenav"><button type="button" class="lu-btn sm" id="hrs-prev">&larr; Previous day</button><button type="button" class="lu-btn sm" id="hrs-today">Today</button><button type="button" class="lu-btn sm" id="hrs-next">Next day &rarr;</button></div>
 ${H.HOURS.map(sec).join("\n")}
 <p class="lu-muted">The Liturgy of the Hours (USA calendar) is shown here by <a href="https://universalis.com/" rel="noopener">Universalis</a> using the <a href="https://universalis.com/n-iframe.htm" rel="noopener">iframe method it provides for websites</a>. The text is theirs, &copy; Universalis Publishing Ltd; psalms and canticles are Universalis's own translation, readings from the Jerusalem Bible by permission.</p>
@@ -272,7 +277,7 @@ ${H.HOURS.map(sec).join("\n")}
 {const RV=GV;
 fs.mkdirSync(path.join(R,"readings"),{recursive:true});
 fs.writeFileSync(path.join(R,"readings","index.html"),shell("Mass Readings · Pio's Lost Sheep","../",`<section class="lu-panel" id="rd-app"><div class="lu-tabhead">Today's Mass Readings &middot; <span id="rd-date">today</span></div>
-<p>The readings of the day, updated automatically (New York time; the day changes at 6 AM). Nothing here needs a daily rebuild.</p>
+<p>The readings of the day, updated automatically (New York time; the day changes at 6 AM). Nothing here needs a daily rebuild.</p>${saintsLine("readings")}
 <div class="hrs-row"><button type="button" class="lu-btn sm" id="rd-prev">&larr; Previous day</button><button type="button" class="lu-btn sm" id="rd-today">Today</button><button type="button" class="lu-btn sm" id="rd-next">Next day &rarr;</button> <a class="lu-btn sm" id="rd-open" href="https://universalis.com/USA/" rel="noopener">Open on Universalis &nearr;</a></div>
 <iframe class="hrs-frame" id="rd-frame" title="Mass readings from Universalis" loading="lazy" referrerpolicy="no-referrer" width="100%"></iframe>
 <noscript><p><a class="lu-btn gold" href="https://universalis.com/USA/mass.htm" rel="noopener">Open today's Mass readings on Universalis (USA) &rarr;</a></p></noscript>
@@ -288,7 +293,7 @@ const afterShorts=`<section class="lu-panel" id="front-today"><p><a class="lu-bt
 const homeShorts=(site.homeShorts||[]).filter(s=>s&&/^[A-Za-z0-9_-]{11}$/.test(String(s.id||"")));
 const frontOpts={anchor:true,front:true,afterShorts};if(homeShorts.length){frontOpts.shorts=homeShorts;frontOpts.shortsNote="Newest Shorts on the channel.";}
 const epsAll=loadEpisodes(),LEP=(site.featured&&epsAll.find(e=>e.id===site.featured))||epsAll[0],latestBlock=LEP?'<div id="latest-episode">'+episodeHtml(LEP,"",frontOpts)+'</div>':"";
-fs.writeFileSync(path.join(R,"index.html"),shell("Pio's Lost Sheep","",`${latestBlock}<section class="lu-panel lu-hero">${slidesHtml()}<div class="lu-hero-text"><div class="lu-kicker">Welcome, Lost Sheep</div><h1>Pio's Lost Sheep</h1><p>Pray, read Scripture one chapter a day, and gather with us live.</p>
+fs.writeFileSync(path.join(R,"index.html"),shell("Pio's Lost Sheep","",`${latestBlock}<section class="lu-panel lu-hero">${slidesHtml()}<div class="lu-hero-text"><div class="lu-kicker">Welcome, Lost Sheep</div><h1>Pio's Lost Sheep</h1><p>Pray, read Scripture one chapter a day, and gather with us live.</p>${saintsLine("home")}
 <p><a class="lu-btn" href="novena/">54 Day Rosary Novena</a></p></div></section>
 <section class="lu-panel" id="channels"><div class="lu-tabhead">Channels</div><div class="lu-channels">
 <a class="lu-tile c-rosary" href="novena/"><i><svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true"><g fill="#fff"><circle cx="20" cy="3.5" r="2.2"/><circle cx="14" cy="5.5" r="2.2"/><circle cx="26" cy="5.5" r="2.2"/><circle cx="20" cy="11" r="2.6"/></g><path d="M18 14h4v6h6v4h-6v13h-4V24h-6v-4h6z" fill="#ffe27a" stroke="#fff" stroke-width="1.2" stroke-linejoin="round"/></svg></i><b>54 Day Novena</b><span>Prayers, mysteries, whole Bible</span></a>
