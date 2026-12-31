@@ -110,7 +110,9 @@ for(const d of fs.readdirSync(path.join(__dirname,"day")).filter(x=>/^\d{4}-\d\d
      const ok=kn&&dec.length===5&&k>i('id="pray"')&&k<dec[0]&&mid>dec[2]&&mid<dec[3]&&clo>dec[4]&&clo<ros&&!h.includes('<section class="lu-panel" id="undoer-knots">')&&(h.match(/id="undoer-knots"/g)||[]).length===1&&h.includes("Mary, Undoer of Knots Novena &middot; Day "+kn+" of 9");
      t(kn?ok:k<0,`${d} Undoer of Knots interleaved: opening before Decade 1, meditation after Decade 3, closing after Decade 5`);
    } else t(kn?(k>i('id="surrender"')&&k<h.length&&h.includes("Mary, Undoer of Knots Novena &middot; Day "+kn+" of 9")):k<0,`${d} Undoer of Knots: ${kn?"Day "+kn+" of 9 after Surrender, before Scripture":"none before 2026-11-29"}`);
-   const K=require("./data/undoer_knots.json"),ki=i('id="knots-intentions"'),cr=i("The Apostles\u2019 Creed"),ib=i('id="intentions"');
+   const KC=require("./data/undoer_knots.json"),KO=KC.beforeExpansion;
+   const KH=d<KC.expandedIntentionsFrom?{...KC,intentionNote:KO.intentionNote,intentionsOpening:KO.intentionsOpening,intentions:KC.intentions.filter(x=>x!==KC.workStudyIntention),shortPrayer:KC.shortPrayer.map((x,j)=>j===1?KO.shortPrayer:x)}:KC;
+   const K=KH,ki=i('id="knots-intentions"'),cr=i("The Apostles\u2019 Creed"),ib=i('id="intentions"');
    const focus=((L.diffDays("2026-10-23",d)%K.intentions.length)+K.intentions.length)%K.intentions.length;
    t(ki>0&&(ib<0||ki>ib)&&ki<cr&&[K.intentionsTitle,K.intentionsOpening,K.focusNote,K.shortPrayerTitle,...K.intentions,...K.shortPrayer,K.shortPrayerNote].every(x=>h.includes(esc(x)))&&h.includes('class="knot-today"')&&h.includes(esc(K.intentions[focus])),`${d}: Intentions to Mary, Undoer of Knots block with original prayer, after Prayer of Intentions, before the Creed`);}
   {const sn=L.saintsNovenaDay(d),s=i('id="saints-novena"'),SN=require("./data/saints_novena.json");
@@ -386,6 +388,21 @@ t(/href="https:\/\/nathanpburson.github.io\/novena\/rewind\/\?obs=1"/.test(fs.re
   if(d>=FROM){const ib=h.indexOf('id="intentions"'),fb=h.indexOf('id="family-focus"');
    t(ib>=0&&h.includes(esc(READY))&&h.includes(esc(CAREERS))&&h.includes(esc(VOC))&&(fb<0||h.slice(fb,h.indexOf("</div>",fb)).includes(esc(READY))),`${d} Prayer of Intentions and family block include the ready/provider line, and keep the careers and vocation lines`);}
   else if(d<L.todayNY())t(!h.includes(esc(READY)),`${d} past page keeps earlier Prayer of Intentions (untouched)`);}}
+// Dec 31 2026: equal, general Undoer of Knots intentions for work, study, and learning.
+{const K=require('./data/undoer_knots.json');
+ const W="For all who carry anxiety about work, study, and learning, that Mary, Undoer of Knots, may undo those knots, and that peace, patience, and trust may take their place.";
+ t(K.workStudyIntention===W&&K.intentions.filter(x=>x===W).length===1&&K.intentions[K.intentions.indexOf(W)-1].startsWith("For all whose relationships have been broken"),"Undoer of Knots: general work, study, and learning intention beside broken relationships");
+ for(const d of fs.readdirSync(path.join(__dirname,'day')).filter(x=>/^\d{4}-\d\d-\d\d$/.test(x)&&x>=K.expandedIntentionsFrom)){
+  const h=fs.readFileSync(path.join(__dirname,'day',d,'index.html'),'utf8');
+  const main=x=>'<p class="lu-intent"><span class="lu-chip">Intention</span> <i>'+esc(x)+'</i></p>';
+  t(h.includes(main(K.intention)+main(W))&&h.includes(esc(K.intentionNote))&&(h.includes('<li>'+esc(W)+'</li>')||h.includes('<li class="knot-today"><span class="lu-chip">Today</span> '+esc(W)+'</li>')),d+' Undoer of Knots presents both intentions equally');
+  t([...K.saintsIntercessions,...K.prayerPageSaints.surrender,...K.prayerPageSaints.scripture,...K.prayerPageSaints.night].every(x=>h.includes(esc(x))),d+' additional St. Joan of Arc and St. Pio of Pietrelcina intercessions');
+ }
+ for(const [f,key] of [['index.html','home'],['hours/index.html','hours'],['readings/index.html','readings']]){
+  const h=fs.readFileSync(path.join(__dirname,f),'utf8');
+  t(K.prayerPageSaints[key].every(x=>h.includes(esc(x))),f+' additional saint intercessions');
+ }
+}
 console.log("NY today:",L.todayNY());process.exit(ok?0:1);
 
 

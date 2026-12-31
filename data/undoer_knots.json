@@ -1,9 +1,9 @@
 {
-  "_comment": "Traditional Novena to Mary, Undoer of Knots (Nihil Obstat/Imprimatur noted by the source). Text verified 2026-11-29 against https://www.theholyrosary.org/maryundoerknots/ (Days 1-6, 8-9, closing prayer, Act of Contrition); Day 7 from https://www.triparishes.org/documents/2019/5/Novena%20to%20Our%20Lady%20Undoer%20of%20Knots%20with%20Rosary%20Guide.pdf and https://marianprayersinlatin.com/prayers/ourladyundoerofknots/ (theholyrosary.org repeats Day 6 as Day 7). Continual: Day 1 = 2026-11-29, loops every 9 days (js/logic.js knotsDay). Intention is selfless and plural; no names. Added Dec 2 2026: original short prayer and general intentions for the healing of spiritual trauma; existing novena text and broken-relationships intention are unchanged.",
+  "_comment": "Traditional Novena to Mary, Undoer of Knots (Nihil Obstat/Imprimatur noted by the source). Text verified 2026-11-29 against https://www.theholyrosary.org/maryundoerknots/ (Days 1-6, 8-9, closing prayer, Act of Contrition); Day 7 from https://www.triparishes.org/documents/2019/5/Novena%20to%20Our%20Lady%20Undoer%20of%20Knots%20with%20Rosary%20Guide.pdf and https://marianprayersinlatin.com/prayers/ourladyundoerofknots/ (theholyrosary.org repeats Day 6 as Day 7). Continual: Day 1 = 2026-11-29, loops every 9 days (js/logic.js knotsDay). Intention is selfless and plural; no names. Added Dec 2 2026: original short prayer and general intentions for the healing of spiritual trauma; existing novena text and broken-relationships intention are unchanged. Added Dec 31 2026: a general intention for anxiety about work, study, and learning, equal in presentation and daily rotation to the broken-relationships intention, from 2026-12-31 on.",
   "startDate": "2026-11-29",
   "title": "Mary, Undoer of Knots Novena",
   "intention": "For the healing of all broken relationships: we entrust this knot to Our Lady for all of us, all the lost sheep.",
-  "intentionNote": "Wherever the prayer says “this knot…”, we offer this intention.",
+  "intentionNote": "Wherever the prayer says “this knot…”, we offer both of these intentions together.",
   "steps": [
     "Make the Sign of the Cross.",
     "Say the Act of Contrition.",
@@ -78,11 +78,12 @@
     "Mary, Undoer of Knots, pray for me."
   ],
   "intentionsTitle": "Intentions to Mary, Undoer of Knots",
-  "intentionsOpening": "We entrust to Mary, Undoer of Knots, these intentions for the healing of spiritual trauma — for all of us lost sheep, and for all who carry such knots.",
+  "intentionsOpening": "We entrust to Mary, Undoer of Knots, these intentions for the healing of spiritual trauma and of broken relationships, and for peace amid anxiety about work, study, and learning — for all of us lost sheep, and for all who carry such knots.",
   "focusNote": "Each day one intention is marked for special prayer; all are offered together.",
   "intentions": [
     "For all who carry the knots of spiritual trauma, that Mary, Undoer of Knots, may place these wounds in the hands of her Son, and that He may give healing, peace, and freedom.",
     "For all whose relationships have been broken, and for all who still bear the fallout and the scars they leave, that those knots may be undone, and that mercy, forgiveness, and true peace may take their place.",
+    "For all who carry anxiety about work, study, and learning, that Mary, Undoer of Knots, may undo those knots, and that peace, patience, and trust may take their place.",
     "For all who desire the vocation of holy marriage, and who wait upon the Lord for a faithful spouse and a Christian home, that they may trust His timing and not lose hope.",
     "For all who feel crazy or wrong, or who doubt their own worth, that they may know they are known and loved by God, and that confusion may give way to clarity and peace of heart.",
     "For all who, after years of trying to follow the Lord, feel fear or anxiety toward God, and who have been scarred by wandering with no clear direction, that the knots of fear may be loosened, and that they may learn again to trust the Father who never abandoned them.",
@@ -91,9 +92,50 @@
   "shortPrayerTitle": "A Prayer to Mary, Undoer of Knots",
   "shortPrayer": [
     "Holy Mary, Mother of God and our Mother, you are called Undoer of Knots. By your obedience the knot of our first parents' disobedience began to be loosed, and in your hands no tangle is beyond the mercy of your Son.",
-    "We come to you as lost sheep, carrying knots we cannot untie: the knots of spiritual trauma and of broken relationships, and the scars they have left; the desire for marriage and the long waiting; the fear that we are crazy or wrong; the anxiety we sometimes feel toward God after years of seeking Him and losing our way; and the hard knots of distrust and delay.",
+    "We come to you as lost sheep, carrying knots we cannot untie: the knots of spiritual trauma and of broken relationships, and the scars they have left; the anxiety we carry about work, study, and learning; the desire for marriage and the long waiting; the fear that we are crazy or wrong; the anxiety we sometimes feel toward God after years of seeking Him and losing our way; and the hard knots of distrust and delay.",
     "Virgin Mother, take the ribbon of our lives into your hands. Undo these knots, one by one, in the time and the manner God wills. Obtain for us healing of heart, a child's trust in the Father, and the grace to wait in hope. Lead us always to Jesus, who is our peace.",
     "Mary, Undoer of Knots, pray for us. Amen."
   ],
-  "shortPrayerNote": "This short prayer is original to this site. The devotion to Mary, Undoer of Knots, honors the image kept in the Church of Saint Peter am Perlach in Augsburg. Saint Irenaeus taught that the knot of Eve's disobedience was loosed by the obedience of Mary. Pope Francis helped to spread this devotion throughout the Church."
+  "shortPrayerNote": "This short prayer is original to this site. The devotion to Mary, Undoer of Knots, honors the image kept in the Church of Saint Peter am Perlach in Augsburg. Saint Irenaeus taught that the knot of Eve's disobedience was loosed by the obedience of Mary. Pope Francis helped to spread this devotion throughout the Church.",
+  "expandedIntentionsFrom": "2026-12-31",
+  "workStudyIntention": "For all who carry anxiety about work, study, and learning, that Mary, Undoer of Knots, may undo those knots, and that peace, patience, and trust may take their place.",
+  "beforeExpansion": {
+    "intentionNote": "Wherever the prayer says “this knot…”, we offer this intention.",
+    "intentionsOpening": "We entrust to Mary, Undoer of Knots, these intentions for the healing of spiritual trauma — for all of us lost sheep, and for all who carry such knots.",
+    "shortPrayer": "We come to you as lost sheep, carrying knots we cannot untie: the knots of spiritual trauma and of broken relationships, and the scars they have left; the desire for marriage and the long waiting; the fear that we are crazy or wrong; the anxiety we sometimes feel toward God after years of seeking Him and losing our way; and the hard knots of distrust and delay."
+  },
+  "saintsIntercessions": [
+    "St. Joan of Arc, intercede with Jesus for all who carry anxiety about work, study, or learning, and help us to take each step with courage and trust. St. Joan of Arc, pray for us.",
+    "St. Pio of Pietrelcina, pray for all who suffer from broken relationships, and lead us, with Mary, to the merciful heart of Jesus. St. Pio of Pietrelcina, pray for us."
+  ],
+  "prayerPageSaints": {
+    "surrender": [
+      "St. Joan of Arc, help us to entrust ourselves to God and to do His will with courage. St. Joan of Arc, pray for us.",
+      "St. Pio of Pietrelcina, help us to offer our daily work and our worries to Jesus. St. Pio of Pietrelcina, pray for us."
+    ],
+    "scripture": [
+      "St. Joan of Arc, pray for us, that we may listen faithfully to the Word of God.",
+      "St. Pio of Pietrelcina, pray for us, that the Word of God may bear fruit in our lives."
+    ],
+    "night": [
+      "As this day draws to a close, St. Joan of Arc, pray for us, that we may rest in God's fidelity.",
+      "St. Pio of Pietrelcina, pray for us, and help us entrust everyone we love to Jesus before we sleep."
+    ],
+    "rosary": [
+      "St. Joan of Arc, pray with us as we begin the Rosary, and help us to follow Jesus faithfully. St. Joan of Arc, pray for us.",
+      "St. Pio of Pietrelcina, pray with us as we begin the Rosary, and help us to keep our hearts fixed on Jesus. St. Pio of Pietrelcina, pray for us."
+    ],
+    "hours": [
+      "St. Joan of Arc, pray for us, that we may be faithful in prayer throughout the day.",
+      "St. Pio of Pietrelcina, pray for us, that we may remain close to Jesus in each hour."
+    ],
+    "readings": [
+      "St. Joan of Arc, pray for us, that we may hear God's Word with humble hearts.",
+      "St. Pio of Pietrelcina, pray for us, that we may love Jesus ever more in the Holy Eucharist."
+    ],
+    "home": [
+      "St. Joan of Arc, pray for us, and help us to live today with courage and faith.",
+      "St. Pio of Pietrelcina, pray for us, and help us to offer today to Jesus with trust."
+    ]
+  }
 }
