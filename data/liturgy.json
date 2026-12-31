@@ -1,0 +1,194 @@
+{
+ "2026-12-30": {
+  "name": "The Sixth Day in the Octave of Christmas",
+  "note": "Christmas Time.",
+  "readings": [
+   {
+    "label": "Reading 1",
+    "ref": "1 John 2:12–17"
+   },
+   {
+    "label": "Responsorial Psalm",
+    "ref": "Psalm 96:7–8a, 8b–9, 10"
+   },
+   {
+    "label": "Alleluia",
+    "ref": "A holy day has dawned upon us"
+   },
+   {
+    "label": "Gospel",
+    "ref": "Luke 2:36–40"
+   }
+  ],
+  "url": "https://bible.usccb.org/bible/readings/123026.cfm"
+ },
+ "2026-12-31": {
+  "name": "The Seventh Day in the Octave of Christmas",
+  "note": "Christmas Time.",
+  "readings": [
+   {
+    "label": "Reading 1",
+    "ref": "1 John 2:18–21"
+   },
+   {
+    "label": "Responsorial Psalm",
+    "ref": "Psalm 96:1–2, 11–12, 13"
+   },
+   {
+    "label": "Alleluia",
+    "ref": "John 1:14a, 12a"
+   },
+   {
+    "label": "Gospel",
+    "ref": "John 1:1–18"
+   }
+  ],
+  "url": "https://bible.usccb.org/bible/readings/123126.cfm"
+ },
+ "2027-01-01": {
+  "name": "Solemnity of Mary, the Holy Mother of God",
+  "note": "The Octave Day of the Nativity of the Lord. A holy day of obligation in the United States.",
+  "readings": [
+   {
+    "label": "Reading 1",
+    "ref": "Numbers 6:22–27"
+   },
+   {
+    "label": "Responsorial Psalm",
+    "ref": "Psalm 67:2–3, 5, 6, 8"
+   },
+   {
+    "label": "Reading 2",
+    "ref": "Galatians 4:4–7"
+   },
+   {
+    "label": "Alleluia",
+    "ref": "Hebrews 1:1–2"
+   },
+   {
+    "label": "Gospel",
+    "ref": "Luke 2:16–21"
+   }
+  ],
+  "url": "https://bible.usccb.org/bible/readings/010127.cfm"
+ },
+ "2027-01-02": {
+  "name": "Memorial of Saints Basil the Great and Gregory Nazianzen, Bishops and Doctors of the Church",
+  "note": "Christmas Time.",
+  "readings": [
+   {
+    "label": "Reading 1",
+    "ref": "1 John 2:22–28"
+   },
+   {
+    "label": "Responsorial Psalm",
+    "ref": "Psalm 98:1, 2–3ab, 3cd–4"
+   },
+   {
+    "label": "Alleluia",
+    "ref": "Hebrews 1:1–2"
+   },
+   {
+    "label": "Gospel",
+    "ref": "John 1:19–28"
+   }
+  ],
+  "url": "https://bible.usccb.org/bible/readings/010227.cfm"
+ },
+ "2027-01-03": {
+  "name": "The Epiphany of the Lord",
+  "note": "Solemnity, celebrated in the United States on this Sunday. The Sunday obligation to attend Mass applies.",
+  "readings": [
+   {
+    "label": "Reading 1",
+    "ref": "Isaiah 60:1–6"
+   },
+   {
+    "label": "Responsorial Psalm",
+    "ref": "Psalm 72:1–2, 7–8, 10–11, 12–13"
+   },
+   {
+    "label": "Reading 2",
+    "ref": "Ephesians 3:2–3a, 5–6"
+   },
+   {
+    "label": "Alleluia",
+    "ref": "Matthew 2:2"
+   },
+   {
+    "label": "Gospel",
+    "ref": "Matthew 2:1–12"
+   }
+  ],
+  "url": "https://bible.usccb.org/bible/readings/010327.cfm"
+ },
+ "2027-01-04": {
+  "name": "Memorial of Saint Elizabeth Ann Seton, Religious",
+  "note": "Christmas Time.",
+  "readings": [
+   {
+    "label": "Reading 1",
+    "ref": "1 John 3:22–4:6"
+   },
+   {
+    "label": "Responsorial Psalm",
+    "ref": "Psalm 2:7bc–8, 10–12a"
+   },
+   {
+    "label": "Alleluia",
+    "ref": "See Matthew 4:23"
+   },
+   {
+    "label": "Gospel",
+    "ref": "Matthew 4:12–17, 23–25"
+   }
+  ],
+  "url": "https://bible.usccb.org/bible/readings/010427.cfm"
+ },
+ "2027-01-05": {
+  "name": "Memorial of Saint John Neumann, Bishop",
+  "note": "Christmas Time.",
+  "readings": [
+   {
+    "label": "Reading 1",
+    "ref": "1 John 4:7–10"
+   },
+   {
+    "label": "Responsorial Psalm",
+    "ref": "Psalm 72:1–2, 3–4, 7–8"
+   },
+   {
+    "label": "Alleluia",
+    "ref": "Luke 4:18"
+   },
+   {
+    "label": "Gospel",
+    "ref": "Mark 6:34–44"
+   }
+  ],
+  "url": "https://bible.usccb.org/bible/readings/010527.cfm"
+ },
+ "2027-01-06": {
+  "name": "Wednesday after Epiphany",
+  "note": "Christmas Time. In the United States the Epiphany was celebrated on Sunday, January 3; January 6 is the traditional date of the Epiphany in many other countries.",
+  "readings": [
+   {
+    "label": "Reading 1",
+    "ref": "1 John 4:11–18"
+   },
+   {
+    "label": "Responsorial Psalm",
+    "ref": "Psalm 72:1–2, 10, 12–13"
+   },
+   {
+    "label": "Alleluia",
+    "ref": "1 Timothy 3:16"
+   },
+   {
+    "label": "Gospel",
+    "ref": "Mark 6:45–52"
+   }
+  ],
+  "url": "https://bible.usccb.org/bible/readings/010627.cfm"
+ }
+}
