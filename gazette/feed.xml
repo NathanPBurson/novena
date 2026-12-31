@@ -11,7 +11,7 @@
     <itunes:type>episodic</itunes:type>
     <atom:link href="https://nathanpburson.github.io/novena/gazette/feed.xml" rel="self" type="application/rss+xml" />
     <itunes:image href="https://nathanpburson.github.io/novena/images/channel_avatar.jpg" />
-    <itunes:category>Religion &amp; Spirituality</itunes:category>
+    <itunes:category text="Religion &amp; Spirituality" />
     <image>
       <url>https://nathanpburson.github.io/novena/images/channel_avatar.jpg</url>
       <title>The Gazette (Pio's Lost Sheep)</title>
