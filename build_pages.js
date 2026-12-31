@@ -179,6 +179,7 @@ const FAMILY_FOCUS={
   "For families to come back together, against the evils of divorce.",
   "That every relationship may go as God wills and as God wants, and that love may reign supreme.",
   "For career guidance, wise direction, and steady work for all of us, our guests, and our viewers, so that we may be able to support our families, and for the success and growth of this channel.",
+  "For all of us, that we may be ready, and that we may become providers for the right person, the one God intends.",
   "For freedom from all forms of sexual sin, and for healing of the wounds that cause or produce it.",
   "For all who wonder whether they have heard the voice of God: true clarity, discernment, truth, and peace."]};
 const familyFocusBox=date=>date<LAYOUT27_FROM?"":'<div class="lu-prayer" id="family-focus" style="border-left:5px solid #f6c42b;padding-left:12px"><h4>'+esc(FAMILY_FOCUS.title)+'</h4><p class="well-citation" data-john4="1"><i>'+esc(FAMILY_FOCUS.well)+'</i></p><ul>'+FAMILY_FOCUS.items.map(x=>"<li>"+esc(x)+"</li>").join("")+"</ul></div>";

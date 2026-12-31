@@ -373,6 +373,19 @@ t(/href="https:\/\/nathanpburson.github.io\/novena\/rewind\/\?obs=1"/.test(fs.re
  for(const d of fs.readdirSync(path.join(__dirname,"day")).filter(x=>/^\d{4}-\d\d-\d\d$/.test(x))){const h=fs.readFileSync(path.join(__dirname,"day",d,"index.html"),"utf8");
   if(d>=FROM)t(h.includes(esc(CHANNEL))&&h.includes(esc(CAREERS))&&KEEP.every(x=>h.includes(esc(x))),`${d} Prayer of Intentions includes the channel and careers lines, and keeps the existing channel/career and discernment lines`);
   else t(!h.includes(esc(CHANNEL))&&!h.includes(esc(CAREERS)),`${d} past page keeps earlier Prayer of Intentions (untouched)`);}}
+// Ready / provider intention (Nathan, live, Dec 31 2026 1:21 AM ET): one permanent general Prayer of Intentions line, also carried in the family intentions block. Existing items stay. Day pages from 2026-12-31 on; past pages untouched.
+{const I=require("./data/intentions.json");
+ const CAREERS="For all of our guests' and viewers' careers, for good work, open doors, discernment, stability, and God's blessing over the livelihoods and careers of every guest and viewer.";
+ const READY="For all of us, that we may be ready, and that we may become providers for the right person, the one God intends.";
+ const VOC="For all our vocations — to the priesthood, religious life, or marriage — and for the safety and holiness of our future spouses and families.";
+ const KEEP=I.items.filter(x=>x!==READY);
+ t(I.items.includes(READY)&&I.items.indexOf(READY)===I.items.indexOf(CAREERS)+1&&I.items.indexOf(VOC)===I.items.indexOf(READY)+1&&KEEP.length===I.items.length-1&&KEEP.every(x=>I.items.includes(x))&&!/Genevieve|Genny|Jenny|Nathan/i.test(READY),"ready/provider intention: one general, nameless Prayer of Intentions line after the careers intentions; existing items unchanged");
+ t(/FAMILY_FOCUS[\s\S]*career guidance[\s\S]*become providers for the right person, the one God intends/.test(fs.readFileSync(path.join(__dirname,"build_pages.js"),"utf8")),"family intentions block carries the ready/provider line near the career-guidance item");
+ const FROM="2026-12-31";
+ for(const d of fs.readdirSync(path.join(__dirname,"day")).filter(x=>/^\d{4}-\d\d-\d\d$/.test(x))){const h=fs.readFileSync(path.join(__dirname,"day",d,"index.html"),"utf8");
+  if(d>=FROM){const ib=h.indexOf('id="intentions"'),fb=h.indexOf('id="family-focus"');
+   t(ib>=0&&h.includes(esc(READY))&&h.includes(esc(CAREERS))&&h.includes(esc(VOC))&&(fb<0||h.slice(fb,h.indexOf("</div>",fb)).includes(esc(READY))),`${d} Prayer of Intentions and family block include the ready/provider line, and keep the careers and vocation lines`);}
+  else if(d<L.todayNY())t(!h.includes(esc(READY)),`${d} past page keeps earlier Prayer of Intentions (untouched)`);}}
 console.log("NY today:",L.todayNY());process.exit(ok?0:1);
 
 
