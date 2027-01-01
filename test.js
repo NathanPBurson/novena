@@ -284,6 +284,28 @@ t(/href="https:\/\/nathanpburson.github.io\/novena\/rewind\/\?obs=1"/.test(fs.re
  t(fs.existsSync(path.join(__dirname,"images/header.jpg"))&&/header\.jpg/.test(css)&&!fs.readdirSync(path.join(__dirname,"images")).some(f=>/ai[-_]|generated/i.test(f)),"Fisk public-domain art kept, no AI images added");
 }
 
+// Mobile navigation is shared by every page that uses the site header.
+{const vm=require("vm"),headerPages=[];
+ const walk=dir=>{for(const e of fs.readdirSync(path.join(__dirname,dir),{withFileTypes:true})){
+   if(e.name.startsWith(".")||e.name==="_source_snapshot"||e.name==="node_modules")continue;
+   const rel=path.join(dir,e.name);
+   if(e.isDirectory())walk(rel);else if(e.name.endsWith(".html"))headerPages.push(rel);
+ }};
+ walk("");
+ const escaped="<"+String.fromCharCode(92)+"/script>";
+ const missing=headerPages.filter(f=>{const h=fs.readFileSync(path.join(__dirname,f),"utf8");
+   return h.includes('<div class="lu-hud-top app-bar')&&(!h.includes("js/appbar.js")||!h.includes("css/lu.css")||h.includes(escaped));});
+ t(missing.length===0,"every shared site header loads the mobile navigation script and styles"+(missing.length?": "+missing.join(", "):""));
+ const script=fs.readFileSync(path.join(__dirname,"js/appbar.js"),"utf8");
+ let compiles=true;try{new vm.Script(script)}catch(e){compiles=false}
+ t(compiles&&script.includes("aria-expanded")&&script.includes("aria-controls")&&script.includes("max-width:760px"),"mobile navigation script compiles and exposes an accessible disclosure menu");
+ const style=fs.readFileSync(path.join(__dirname,"css/lu.css"),"utf8");
+ t(style.includes("@media screen and (max-width:760px){")&&style.includes(".mobile-nav-ready.mobile-nav-open > .lu-nav"),"mobile navigation styles apply only to narrow screens");
+ const generator=fs.readFileSync(path.join(__dirname,"build_pages.js"),"utf8");
+ const expected="<script src="+'"'+String.fromCharCode(36)+"{root}js/appbar.js?v="+String.fromCharCode(36)+'{GV}"></script><main class="lu-wrap">';
+ t(generator.includes(expected),"generated home and inner pages load mobile navigation");
+}
+
 // v4: web-app bar, manifest, cache bust, slideshow
 {const GVh=require("child_process").execSync("git rev-parse --short HEAD",{cwd:__dirname}).toString().trim();
  const pages=["index.html","readings/index.html","hours/index.html","novena/index.html",...fs.readdirSync(path.join(__dirname,"day")).filter(d=>/^\d{4}-/.test(d)&&d>=CUT).slice(0,3).map(d=>"day/"+d+"/index.html")];
