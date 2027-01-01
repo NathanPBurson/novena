@@ -208,11 +208,11 @@ PAGE = """<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><link rel="manifest" href="../manifest.webmanifest"><meta name="theme-color" content="#0a1030"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Lost Sheep">
 <title>From the Discord · Pio's Lost Sheep</title><meta name="description" content="Joan's latest posts from the Pio's Lost Sheep Discord: Gazette Feed stories, announcements, the Liturgy of the Hours and prayer."><link rel="canonical" href="@@SITE@@discord/">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Pio's Lost Sheep"><meta property="og:title" content="From the Discord · Pio's Lost Sheep"><meta property="og:description" content="Joan's latest posts from the Pio's Lost Sheep Discord: Gazette Feed stories, announcements, the Liturgy of the Hours and prayer."><meta property="og:url" content="@@SITE@@discord/"><meta property="og:image" content="@@SITE@@images/header.jpg"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png"><link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png"><link rel="stylesheet" href="../css/lu.css"><link rel="stylesheet" href="../css/share.css?v=1">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png"><link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png"><link rel="stylesheet" href="../css/lu.css?v=mobilenav20270101"><link rel="stylesheet" href="../css/share.css?v=1">
 <style>.df-list{list-style:none;padding:0}.df-item{padding:12px 0;border-bottom:1px solid #ffffff22}.df-meta{font-size:13px;opacity:.9}.df-title{margin:.3em 0;font-size:19px}.df-title a{color:#ffd47a;text-decoration:none}.df-excerpt{margin:.2em 0;white-space:pre-line}.df-link{margin:.2em 0;font-size:14px}.df-filters{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}.df-filters button{cursor:pointer}</style></head>
 <body class="lu"><div class="lu-hud-top app-bar"><a class="app-btn" id="app-back" href="../" aria-label="Back">&#8249; Back</a><a class="app-btn" href="../" aria-label="Home">&#8962; Home</a><a class="lu-brand" href="../"><img class="lu-avatar" src="../images/channel_avatar_96.png" alt="" width="32" height="32" style="width:32px;height:32px;border-radius:50%;object-fit:cover;vertical-align:middle;margin-right:8px">Pio's Lost Sheep</a>
-<span class="lu-clock" id="lu-clock" aria-hidden="true"></span><nav class="lu-nav"><a href="../">Home</a><a href="../novena/">Novena</a><a href="../day/">Daily Pages</a><a href="../readings/">Mass Readings</a><a href="../hours/">Liturgy of the Hours</a><a href="../language/">Language School</a><a href="../episodes/">Episodes</a><a href="https://www.youtube.com/channel/UCSadxDY_Q3o_ELwXacDTP6A/live" rel="noopener">Live</a><a class="nav-myspace" href="../p-3614753af323c33dbbf24ebd/" rel="nofollow">&#128274; Account</a></nav></div><script>(function(){var c=document.getElementById("lu-clock");function t(){c.textContent=new Date().toLocaleString("en-US",{timeZone:"America/New_York",weekday:"short",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})}t();setInterval(t,30000)})()<\/script>
-<script src="../js/appbar.js"><\/script>
+<span class="lu-clock" id="lu-clock" aria-hidden="true"></span><nav class="lu-nav"><a href="../">Home</a><a href="../novena/">Novena</a><a href="../day/">Daily Pages</a><a href="../readings/">Mass Readings</a><a href="../hours/">Liturgy of the Hours</a><a href="../language/">Language School</a><a href="../episodes/">Episodes</a><a href="https://www.youtube.com/channel/UCSadxDY_Q3o_ELwXacDTP6A/live" rel="noopener">Live</a><a class="nav-myspace" href="../p-3614753af323c33dbbf24ebd/" rel="nofollow">&#128274; Account</a></nav></div><script>(function(){var c=document.getElementById("lu-clock");function t(){c.textContent=new Date().toLocaleString("en-US",{timeZone:"America/New_York",weekday:"short",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})}t();setInterval(t,30000)})()</script>
+<script src="../js/appbar.js?v=mobilenav20270101"></script>
 <main class="lu-wrap">
 <section class="lu-panel" data-share-slot>
   <div class="lu-tabhead">From the Discord</div>
@@ -226,7 +226,7 @@ PAGE = """<!DOCTYPE html>
 </section>
 </main>
 <footer class="lu-foot">Fan-made devotional site; not affiliated with any game or toy company. Ad Jesum per Mariam.</footer>
-<script src="../js/share.js?v=1" defer><\/script>
+<script src="../js/share.js?v=1" defer></script>
 <script>
 (function(){
   var feed=document.getElementById("df-feed"), filters=document.getElementById("df-filters"), upd=document.getElementById("df-updated");
@@ -250,7 +250,7 @@ PAGE = """<!DOCTYPE html>
     draw(d.items,"");
   }).catch(function(){});
 })();
-<\/script>
+</script>
 </body></html>
 """
 
