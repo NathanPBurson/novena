@@ -3,7 +3,7 @@
   "title": "Gazette Word of the Day",
   "language": "French · Latin · Spanish · Japanese",
   "description": "Every word from Joan's daily Word of the Day cards in the Gazette, gathered into one deck.",
-  "generated": "2026-12-31T14:44:08.942Z",
+  "generated": "2027-01-01T14:53:59.374Z",
   "source": "/workspace/feed_merge/language_lessons.json",
   "note": "",
   "cards": [
@@ -182,6 +182,17 @@
       "joke": "Rush Limbot tried to declare the year over before lunch; the pigeon kept the calendar open until midnight.",
       "date": "2026-12-31",
       "language": "Japanese"
+    },
+    {
+      "id": "wotd-french-rafale",
+      "group": "French",
+      "front": "rafale",
+      "meaning": "a sudden gust of wind; also a sudden shower or flurry (feminine noun, la rafale; plural les rafales)",
+      "pronunciation": "rah-FAHL (/ʁa.fal/)",
+      "example": "Attention, une rafale ! (Careful, a gust!)",
+      "joke": "One rafale wrapped Rush Limbot in a parish blanket; he called it being upholstered.",
+      "date": "2027-01-01",
+      "language": "French"
     }
   ]
 }
