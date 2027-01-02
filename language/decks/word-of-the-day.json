@@ -3,7 +3,7 @@
   "title": "Gazette Word of the Day",
   "language": "French · Latin · Spanish · Japanese",
   "description": "Every word from Joan's daily Word of the Day cards in the Gazette, gathered into one deck.",
-  "generated": "2027-01-01T14:53:59.374Z",
+  "generated": "2027-01-02T14:40:17.340Z",
   "source": "/workspace/feed_merge/language_lessons.json",
   "note": "",
   "cards": [
@@ -193,6 +193,17 @@
       "joke": "One rafale wrapped Rush Limbot in a parish blanket; he called it being upholstered.",
       "date": "2027-01-01",
       "language": "French"
+    },
+    {
+      "id": "wotd-latin-peregrinus",
+      "group": "Latin",
+      "front": "peregrinus",
+      "meaning": "foreigner; traveler; pilgrim; wanderer (masculine noun; plural peregrini; from peregre, 'abroad')",
+      "pronunciation": "peh-reh-GREE-noos (Ecclesiastical Latin IPA [pe.reˈɡriː.nus])",
+      "example": "Hic peregrinus est. (This is a pilgrim.)",
+      "joke": "Rush Limbot's giant golden scallop crushed Joan's cocoa before he announced the race.",
+      "date": "2027-01-02",
+      "language": "Latin"
     }
   ]
 }
